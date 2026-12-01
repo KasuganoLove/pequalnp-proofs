@@ -1,0 +1,6 @@
+'PEqualNP.Research.DualCircuitResearch.monotone' depends on axioms: [propext, Quot.sound]
+'PEqualNP.Research.DualCircuitResearch.readsBack' depends on axioms: [propext]
+'PEqualNP.Research.DualCircuitResearch.size' does not depend on any axioms
+'PEqualNP.Research.DualCircuitResearch.outputsInRange' does not depend on any axioms
+'PEqualNP.Research.DualCircuitResearch.represents' depends on axioms: [propext]
+'PEqualNP.Research.DualCircuitResearch.representsComplement' depends on axioms: [propext]

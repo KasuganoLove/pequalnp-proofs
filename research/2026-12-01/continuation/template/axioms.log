@@ -1,0 +1,7 @@
+'PEqualNP.UniformTemplateResearch.baseline11_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.UniformTemplateResearch.ordered9_grammar' does not depend on any axioms
+'PEqualNP.UniformTemplateResearch.ordered9_K2_counterexample' depends on axioms: [propext]
+'PEqualNP.UniformTemplateResearch.ordered9_other_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.UniformTemplateResearch.unordered10_grammar' does not depend on any axioms
+'PEqualNP.UniformTemplateResearch.unordered10_K2_counterexample' depends on axioms: [propext]
+'PEqualNP.UniformTemplateResearch.unordered10_other_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]

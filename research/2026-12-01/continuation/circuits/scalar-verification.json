@@ -1,0 +1,77 @@
+{
+  "status": "pass",
+  "witness_count": 7,
+  "checked_inputs": 175,
+  "results": [
+    {
+      "official_task": "L-meta-19527",
+      "mask": 3187468,
+      "checked_inputs": 25,
+      "actual_gate_count": 11,
+      "official_gate_bound": 10,
+      "meets_official_gate_bound": false,
+      "agrees_with_lean_definition": true,
+      "status": "pass"
+    },
+    {
+      "official_task": "L-meta-19679",
+      "mask": 11700309,
+      "checked_inputs": 25,
+      "actual_gate_count": 11,
+      "official_gate_bound": 10,
+      "meets_official_gate_bound": false,
+      "agrees_with_lean_definition": true,
+      "status": "pass"
+    },
+    {
+      "official_task": "L-meta-19703",
+      "mask": 7865809,
+      "checked_inputs": 25,
+      "actual_gate_count": 11,
+      "official_gate_bound": 10,
+      "meets_official_gate_bound": false,
+      "agrees_with_lean_definition": true,
+      "status": "pass"
+    },
+    {
+      "official_task": "L-meta-19517",
+      "mask": 7876468,
+      "checked_inputs": 25,
+      "actual_gate_count": 12,
+      "official_gate_bound": 10,
+      "meets_official_gate_bound": false,
+      "agrees_with_lean_definition": true,
+      "status": "pass"
+    },
+    {
+      "official_task": "L-meta-19519",
+      "mask": 3675834,
+      "checked_inputs": 25,
+      "actual_gate_count": 12,
+      "official_gate_bound": 10,
+      "meets_official_gate_bound": false,
+      "agrees_with_lean_definition": true,
+      "status": "pass"
+    },
+    {
+      "official_task": "L-meta-19524",
+      "mask": 12063829,
+      "checked_inputs": 25,
+      "actual_gate_count": 12,
+      "official_gate_bound": 10,
+      "meets_official_gate_bound": false,
+      "agrees_with_lean_definition": true,
+      "status": "pass"
+    },
+    {
+      "official_task": "L-meta-19673",
+      "mask": 3249493,
+      "checked_inputs": 25,
+      "actual_gate_count": 12,
+      "official_gate_bound": 10,
+      "meets_official_gate_bound": false,
+      "agrees_with_lean_definition": true,
+      "status": "pass"
+    }
+  ]
+}

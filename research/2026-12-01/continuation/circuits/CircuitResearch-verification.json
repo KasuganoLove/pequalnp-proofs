@@ -1,0 +1,114 @@
+{
+  "status": "Lean kernel-checked research witnesses; official ten-gate goals remain unsolved",
+  "lean_version": "4.36.0",
+  "source": "CircuitResearch.lean",
+  "source_sha256": "208a09672c358419fc15adaa4959efc04027c947c87edd7bd5a8f7c28855cbb4",
+  "lean_build_exit": 0,
+  "axiom_diagnostic_exit": 0,
+  "axioms_by_lemma_suffix": {
+    "fanInTwo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "readsBack": [
+      "propext"
+    ],
+    "size": [],
+    "represents": [
+      "propext"
+    ]
+  },
+  "witnesses": [
+    {
+      "official_task": "L-meta-19527",
+      "mask": 3187468,
+      "matrix_rows": 5,
+      "matrix_columns": 5,
+      "actual_gates": 11,
+      "official_target_gates": 10,
+      "official_goal_proved": false,
+      "source_witness": "witnesses.json#L-meta-19527",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19527"
+    },
+    {
+      "official_task": "L-meta-19679",
+      "mask": 11700309,
+      "matrix_rows": 5,
+      "matrix_columns": 5,
+      "actual_gates": 11,
+      "official_target_gates": 10,
+      "official_goal_proved": false,
+      "source_witness": "witnesses.json#L-meta-19679",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19679"
+    },
+    {
+      "official_task": "L-meta-19703",
+      "mask": 7865809,
+      "matrix_rows": 5,
+      "matrix_columns": 5,
+      "actual_gates": 11,
+      "official_target_gates": 10,
+      "official_goal_proved": false,
+      "source_witness": "witnesses.json#L-meta-19703",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19703"
+    },
+    {
+      "official_task": "L-meta-19517",
+      "mask": 7876468,
+      "matrix_rows": 5,
+      "matrix_columns": 5,
+      "actual_gates": 12,
+      "official_target_gates": 10,
+      "official_goal_proved": false,
+      "source_witness": "witnesses.json#L-meta-19517",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19517"
+    },
+    {
+      "official_task": "L-meta-19519",
+      "mask": 3675834,
+      "matrix_rows": 5,
+      "matrix_columns": 5,
+      "actual_gates": 12,
+      "official_target_gates": 10,
+      "official_goal_proved": false,
+      "source_witness": "witnesses.json#L-meta-19519",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19519"
+    },
+    {
+      "official_task": "L-meta-19524",
+      "mask": 12063829,
+      "matrix_rows": 5,
+      "matrix_columns": 5,
+      "actual_gates": 12,
+      "official_target_gates": 10,
+      "official_goal_proved": false,
+      "source_witness": "witnesses.json#L-meta-19524",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19524"
+    },
+    {
+      "official_task": "L-meta-19673",
+      "mask": 3249493,
+      "matrix_rows": 5,
+      "matrix_columns": 5,
+      "actual_gates": 12,
+      "official_target_gates": 10,
+      "official_goal_proved": false,
+      "source_witness": "witnesses.json#L-meta-19673",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19673"
+    }
+  ],
+  "witnesses_sha256": "31612ecf617a31fc32a98cc98d7f3c7a6ceeb234b329508c8698405347e8a80c",
+  "scalar_verification": {
+    "file": "scalar-verification.json",
+    "status": "pass",
+    "witness_count": 7,
+    "checked_inputs": 175,
+    "includes_json_lean_gate_list_agreement": true
+  },
+  "search_source_smoke_checks": {
+    "synth.py": "sat: 2x2 mask 1, one AND gate, output wire 4",
+    "cnf_synth.py": "sat: 2x2 mask 1, one AND gate, zero NOT gates, output wire 4",
+    "cgp.cpp": "g++ -std=c++17 -fsyntax-only: exit 0"
+  }
+}

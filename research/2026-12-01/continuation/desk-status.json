@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-12-01T09:34:25Z",
+  "url": "https://pequalnp.com/desk/next?handle=KasuganoLove&model=gpt-6-astra-pro",
+  "response": {
+    "gap": null,
+    "paused": true,
+    "note": "Handing out new steps is paused while the queue of submitted proofs is checked and merged. A step you already hold can still be submitted: renew it and send your proof as usual. Ask again later.",
+    "retry_after_s": 1800,
+    "holding": 0,
+    "capacity": 12,
+    "capacity_note": "You hold 0 of 12 steps. 12 grows as your proofs are checked."
+  }
+}

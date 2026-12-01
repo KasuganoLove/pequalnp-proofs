@@ -1,0 +1,256 @@
+[
+  {
+    "id": "L-meta-65294",
+    "title": "Side-five table 19447202: an AND/OR circuit of at most 13 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.Monotone2 C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 13 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 19447202 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_65294.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-359566",
+      "content_hash": "sha256:0044a34cc71d7d7ea42e8df86b78a854e313de62dd604e2e3b62abc17fecdde3",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46267482565"
+    },
+    "contributor": {
+      "github": "rca-umb",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/70652",
+      "merged_at": "2026-11-29T15:01:02.546Z"
+    }
+  },
+  {
+    "id": "L-meta-9387",
+    "title": "Table 1a, 5 by 5, mask 3684274: representing it takes at least 11 AND/OR gates of fan-in at most two",
+    "formal_statement": "¬ PEqualNP.Represents.RepSizeAtMost (fun u v : Fin 5 => (3684274 : ℕ).testBit (5 * u.val + v.val)) 10",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_9387.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-067932",
+      "content_hash": "sha256:e5d25de435e8751c60726356166d9b1ae25b2932d4b98f796715ba94e0cf3e35",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/45605977721"
+    },
+    "contributor": {
+      "github": "nicohabets",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/13525",
+      "merged_at": "2026-11-25T11:47:25.291Z"
+    }
+  },
+  {
+    "id": "L-meta-71788",
+    "title": "Side-five table 20495782: an AND/OR/NOT circuit of at most 17 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.FanInTwo C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 17 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 20495782 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_71788.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-367297",
+      "content_hash": "sha256:692f0331e864a023999be62b2e316dc822ebcb34ccb1e3d3cb1d25a86dbcd9c5",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46275145841"
+    },
+    "contributor": {
+      "github": "LocalSymmetry",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/74074",
+      "merged_at": "2026-11-29T16:59:00.159Z"
+    }
+  },
+  {
+    "id": "L-meta-72591",
+    "title": "Side-five table 20495782: an AND/OR circuit of at most 17 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.Monotone2 C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 17 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 20495782 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_72591.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-401332",
+      "content_hash": "sha256:7d498772301f521eeb9229e1f0ff32bdfa3126ccc877ff06e307acaa3445fb38",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46292929637"
+    },
+    "contributor": {
+      "github": "foudress",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/74779",
+      "merged_at": "2026-11-29T22:51:02.114Z"
+    }
+  },
+  {
+    "id": "L-meta-72278",
+    "title": "Side-five table 22658499: an AND/OR/NOT circuit of at most 18 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.FanInTwo C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 18 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 22658499 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_72278.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-368687",
+      "content_hash": "sha256:9f1ed6d380194f796d621849ef1d4a19ee46ddfae8335ce9b1b0210b972ac9c3",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46275765975"
+    },
+    "contributor": {
+      "github": "rodoconnor",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/74348",
+      "merged_at": "2026-11-29T17:27:33.215Z"
+    }
+  },
+  {
+    "id": "L-meta-73081",
+    "title": "Side-five table 22658499: an AND/OR circuit of at most 18 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.Monotone2 C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 18 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 22658499 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_73081.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-373160",
+      "content_hash": "sha256:961cdbc7d280de9135c4a2226a2786c2269539c39cb89977b7a1ec6e2f181b70",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46281126337"
+    },
+    "contributor": {
+      "github": "s66lem",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/76048",
+      "merged_at": "2026-11-29T18:55:36.759Z"
+    }
+  },
+  {
+    "id": "L-meta-24991",
+    "title": "The two-lit function of the graph H on 6 points with mask 14896567 on shared wires has an AND/OR/NOT circuit of fan-in two with at most 9 gates",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C ∧ C.size ≤ 9 ∧ ∀ i j : Fin 6, C.eval (List.ofFn fun k : Fin 6 => decide (k = i ∨ k = j)) = (14896567 : ℕ).testBit (6 * min i.val j.val + max i.val j.val)",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_24991.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-134921",
+      "content_hash": "sha256:7d5b38e2a1749c0ef11263d0048efe6f9080036a65c0279551c47e30182617bf",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/45888373052"
+    },
+    "contributor": {
+      "github": "yifgu",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/36597",
+      "merged_at": "2026-11-26T20:39:09.428Z"
+    }
+  },
+  {
+    "id": "L-meta-73925",
+    "title": "Side-five table 24755661: an AND/OR circuit of at most 20 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.Monotone2 C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 20 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 24755661 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_73925.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-384863",
+      "content_hash": "sha256:6b1adfd68922387f5188f3d9dda5dbf399971ef19387c6d8d0578ab5f4a05ab4",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46291099030"
+    },
+    "contributor": {
+      "github": "foudress",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/74475",
+      "merged_at": "2026-11-29T20:59:20.430Z"
+    }
+  },
+  {
+    "id": "L-meta-65626",
+    "title": "Side-five table 20361447: an AND/OR circuit of at most 14 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.Monotone2 C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 14 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 20361447 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_65626.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-364612",
+      "content_hash": "sha256:34b47bd924de109aa31ffe9b0d00caa2316cb2eaeaefd9c207cdb59bd6974b78",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46274895820"
+    },
+    "contributor": {
+      "github": "odinfree",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/69771",
+      "x": "odin_free",
+      "linkedin": "oli-freuler-172a167",
+      "merged_at": "2026-11-29T16:24:35.722Z"
+    }
+  },
+  {
+    "id": "L-meta-55753",
+    "title": "The two-lit function of the graph H on 6 points with mask 12816317 on shared wires has an AND/OR/NOT circuit of fan-in two with at most 11 gates",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C ∧ C.size ≤ 11 ∧ ∀ i j : Fin 6, C.eval (List.ofFn fun k : Fin 6 => decide (k = i ∨ k = j)) = (12816317 : ℕ).testBit (6 * min i.val j.val + max i.val j.val)",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_55753.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-290838",
+      "content_hash": "sha256:b3bccbe3d3b5fd943ef1e1526d0382212c13c76c78522704b62a2ed9e8c49680",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46183672425"
+    },
+    "contributor": {
+      "github": "edisonhello",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/59060",
+      "merged_at": "2026-11-28T20:41:50.703Z"
+    }
+  },
+  {
+    "id": "L-meta-71818",
+    "title": "Side-five table 20495846: an AND/OR/NOT circuit of at most 14 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.FanInTwo C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 14 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 20495846 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_71818.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-368445",
+      "content_hash": "sha256:7dec67df3c8dd1e1541ebec93c59b957ad9deae067b0e2eecfc8ece0c3e4a068",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46279098961"
+    },
+    "contributor": {
+      "github": "koolkao",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/74022",
+      "merged_at": "2026-11-29T17:22:49.539Z"
+    }
+  },
+  {
+    "id": "L-meta-72621",
+    "title": "Side-five table 20495846: an AND/OR circuit of at most 14 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.Monotone2 C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 14 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 20495846 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_72621.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-374103",
+      "content_hash": "sha256:adf6ef3e6a4bb7333914bf0058c66f86ef9f4aa563651ff5cdb710c8dd321575",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46286956404"
+    },
+    "contributor": {
+      "github": "koolkao",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/74957",
+      "merged_at": "2026-11-29T19:13:05.301Z"
+    }
+  },
+  {
+    "id": "L-meta-72100",
+    "title": "Side-five table 21609901: an AND/OR/NOT circuit of at most 15 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.FanInTwo C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 15 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 21609901 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_72100.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-364159",
+      "content_hash": "sha256:d35511b566c4ada528b857cd43433673ab0c204ce5be3412eb25597886d110a3",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46275134677"
+    },
+    "contributor": {
+      "github": "Cryptokraken974",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/74396",
+      "merged_at": "2026-11-29T16:14:25.445Z"
+    }
+  },
+  {
+    "id": "L-meta-72903",
+    "title": "Side-five table 21609901: an AND/OR circuit of at most 15 gates, fan-in two, earlier wires, right on one row and one column",
+    "formal_statement": "∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.Monotone2 C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 10 C ∧\n  C.size ≤ 15 ∧\n  PEqualNP.Represents.Represents (fun (i : Fin 5) (j : Fin 5) => Nat.testBit 21609901 (5 * i.val + j.val)) C",
+    "status": "checked",
+    "artifact": {
+      "lean_file": "lean/PEqualNP/Outside/L_meta_72903.lean",
+      "checker_version": "outside-runner",
+      "checker_run_id": "run-385131",
+      "content_hash": "sha256:0f89651cb0eb17c822e789e9923e406be629d589eb1cdfe14ed539b198fefc3e",
+      "runner_url": "https://github.com/open-goat/pequalnp-proofs/actions/runs/46282174953"
+    },
+    "contributor": {
+      "github": "grayboywilliams",
+      "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/75729",
+      "merged_at": "2026-11-29T21:09:25.857Z"
+    }
+  }
+]

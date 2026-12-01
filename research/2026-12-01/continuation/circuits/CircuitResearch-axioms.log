@@ -1,0 +1,28 @@
+'PEqualNP.Research.CircuitResearch.witness19527_fanInTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.CircuitResearch.witness19527_readsBack' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19527_size' does not depend on any axioms
+'PEqualNP.Research.CircuitResearch.witness19527_represents' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19679_fanInTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.CircuitResearch.witness19679_readsBack' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19679_size' does not depend on any axioms
+'PEqualNP.Research.CircuitResearch.witness19679_represents' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19703_fanInTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.CircuitResearch.witness19703_readsBack' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19703_size' does not depend on any axioms
+'PEqualNP.Research.CircuitResearch.witness19703_represents' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19517_fanInTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.CircuitResearch.witness19517_readsBack' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19517_size' does not depend on any axioms
+'PEqualNP.Research.CircuitResearch.witness19517_represents' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19519_fanInTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.CircuitResearch.witness19519_readsBack' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19519_size' does not depend on any axioms
+'PEqualNP.Research.CircuitResearch.witness19519_represents' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19524_fanInTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.CircuitResearch.witness19524_readsBack' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19524_size' does not depend on any axioms
+'PEqualNP.Research.CircuitResearch.witness19524_represents' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19673_fanInTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.CircuitResearch.witness19673_readsBack' depends on axioms: [propext]
+'PEqualNP.Research.CircuitResearch.witness19673_size' does not depend on any axioms
+'PEqualNP.Research.CircuitResearch.witness19673_represents' depends on axioms: [propext]

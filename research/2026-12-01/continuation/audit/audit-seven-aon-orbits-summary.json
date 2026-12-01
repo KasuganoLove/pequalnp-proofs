@@ -1,0 +1,118 @@
+{
+  "audited_at_utc": "2026-12-01T09:40:45.512061+00:00",
+  "scope": "Seven specified 5x5 matrix targets only. Exhaustive row permutations, column permutations and transposition for each original and complement matrix; deduplicated exact masks matched against every applicable official numeric search shard.",
+  "search_index_url": "https://data.pequalnp.com/data/search/index.09925b6bfd72.json",
+  "atlas_url": "https://data.pequalnp.com/data/atlas.ae2c2d9b5cdf.json",
+  "atlas_content": {
+    "checked": [],
+    "computed": []
+  },
+  "original_total_distinct_masks": 129600,
+  "complement_total_distinct_masks": 129600,
+  "original_checked_statement_count": 30,
+  "complement_checked_statement_count": 14,
+  "conclusion": "No checked <=10 AON witness in the indexed original 5x5 equivalence classes. No checked <=9 AO or AON witness in their indexed complement equivalence classes. All matching same-model original positive statements are AO bounds >=11; all seven originals have checked AO lower bounds excluding <=10. This does not disprove the AON<=10 target statements.",
+  "stronger_negative_for_19517": {
+    "statement": "The complement is row/column-equivalent to mask 3684274, whose AO size is >10 by checked L-meta-9387. Therefore the specific <=9 AO followed by one final NOT construction cannot work. Internal NOT constructions are not excluded.",
+    "rows": [
+      2,
+      3,
+      0,
+      1,
+      4
+    ],
+    "columns": [
+      3,
+      4,
+      0,
+      1,
+      2
+    ],
+    "transpose": false,
+    "matched_mask": 3684274,
+    "pr_url": "https://github.com/open-goat/pequalnp-proofs/pull/13525"
+  },
+  "transformation_definition": {
+    "no_transpose": "N[i,j] = M[rows[i],columns[j]]",
+    "transpose": "N[i,j] = M[columns[j],rows[i]]",
+    "rows_columns_indexing": "0-based",
+    "matrix_bit_index": "5*i+j"
+  },
+  "model_collision_warning": "Numeric matches for Fin5/Fin6 shared-wire two-lit graphs use min/max and a single shared input list. These are not the separate-row/column one-each Represents semantics, and were excluded after inspecting formal statements.",
+  "best_indexed_original_declared_ao_upper_bounds": {
+    "19517": {
+      "lemma": 65704,
+      "bound": 13
+    },
+    "19519": {
+      "lemma": 19394,
+      "bound": 12
+    },
+    "19524": {
+      "lemma": 64264,
+      "bound": 13
+    },
+    "19527": {
+      "lemma": 64144,
+      "bound": 11
+    },
+    "19673": {
+      "lemma": 64496,
+      "bound": 12
+    },
+    "19679": {
+      "lemma": 65444,
+      "bound": 12
+    },
+    "19703": {
+      "lemma": 64334,
+      "bound": 11
+    }
+  },
+  "lowest_read_complement_actual_gate_counts": {
+    "19517": {
+      "lemma": 65294,
+      "count": 13,
+      "ops": "AO"
+    },
+    "19519": {
+      "lemma": 72591,
+      "count": 14,
+      "ops": "AO"
+    },
+    "19524": {
+      "lemma": 73081,
+      "count": 16,
+      "ops": "AO"
+    },
+    "19527": {
+      "lemma": 73925,
+      "count": 16,
+      "ops": "AO"
+    },
+    "19673": {
+      "lemma": 65626,
+      "count": 14,
+      "ops": "AO"
+    },
+    "19679": {
+      "lemma": 71818,
+      "count": 13,
+      "ops": "AO"
+    },
+    "19703": {
+      "lemma": 72100,
+      "count": 13,
+      "ops": "AON"
+    }
+  },
+  "evidence_files": [
+    "audit-aon-original-matches.json",
+    "audit-aon-complement-matches.json",
+    "audit-original-checked-statements.json",
+    "audit-complement-checked-statements.json",
+    "complement-witness-evaluation.json"
+  ],
+  "limits": "This is a bounded scan of the current official public search index and cited checked artifacts, not a download or exhaustive text search of the entire Outside source tree, and not a new lower-bound proof for AON circuits.",
+  "stop_condition": "All seven specified original and complement orbits covered; no new targets opened and no lease acquired."
+}

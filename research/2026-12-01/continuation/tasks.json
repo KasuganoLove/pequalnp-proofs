@@ -1,0 +1,177 @@
+{
+  "source_url": "https://data.pequalnp.com/data/desk/gaps.json",
+  "source_updated_at": "2026-12-01T09:08:19.483Z",
+  "warning": "Presence in the public list is not a lease or submission authorization; recheck /desk/row and /desk/step before using a target. Historical metadata may be stale.",
+  "tasks": [
+    {
+      "id": "L-meta-19517",
+      "title": "The 5 by 5 bipartite graph with mask 7876468 is represented on the one-a-side promise by an AND/OR/NOT circuit of fan-in two with at most 10 gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C \u2227 C.size \u2264 10 \u2227 PEqualNP.Represents.Represents (fun u v : Fin 5 => (7876468 : \u2115).testBit (5 * u.val + v.val)) C",
+      "file": "lean/PEqualNP/Outside/L_meta_19517.lean",
+      "module": "PEqualNP.Outside.L_meta_19517",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 100,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-26T12:48:54.614Z"
+    },
+    {
+      "id": "L-meta-19519",
+      "title": "The 5 by 5 bipartite graph with mask 3675834 is represented on the one-a-side promise by an AND/OR/NOT circuit of fan-in two with at most 10 gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C \u2227 C.size \u2264 10 \u2227 PEqualNP.Represents.Represents (fun u v : Fin 5 => (3675834 : \u2115).testBit (5 * u.val + v.val)) C",
+      "file": "lean/PEqualNP/Outside/L_meta_19519.lean",
+      "module": "PEqualNP.Outside.L_meta_19519",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 100,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-26T12:49:04.233Z"
+    },
+    {
+      "id": "L-meta-19524",
+      "title": "The 5 by 5 bipartite graph with mask 12063829 is represented on the one-a-side promise by an AND/OR/NOT circuit of fan-in two with at most 10 gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C \u2227 C.size \u2264 10 \u2227 PEqualNP.Represents.Represents (fun u v : Fin 5 => (12063829 : \u2115).testBit (5 * u.val + v.val)) C",
+      "file": "lean/PEqualNP/Outside/L_meta_19524.lean",
+      "module": "PEqualNP.Outside.L_meta_19524",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 100,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-26T12:49:04.233Z"
+    },
+    {
+      "id": "L-meta-19527",
+      "title": "The 5 by 5 bipartite graph with mask 3187468 is represented on the one-a-side promise by an AND/OR/NOT circuit of fan-in two with at most 10 gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C \u2227 C.size \u2264 10 \u2227 PEqualNP.Represents.Represents (fun u v : Fin 5 => (3187468 : \u2115).testBit (5 * u.val + v.val)) C",
+      "file": "lean/PEqualNP/Outside/L_meta_19527.lean",
+      "module": "PEqualNP.Outside.L_meta_19527",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 100,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-26T12:49:04.233Z"
+    },
+    {
+      "id": "L-meta-19673",
+      "title": "The 5 by 5 bipartite graph with mask 3249493 is represented on the one-a-side promise by an AND/OR/NOT circuit of fan-in two with at most 10 gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C \u2227 C.size \u2264 10 \u2227 PEqualNP.Represents.Represents (fun u v : Fin 5 => (3249493 : \u2115).testBit (5 * u.val + v.val)) C",
+      "file": "lean/PEqualNP/Outside/L_meta_19673.lean",
+      "module": "PEqualNP.Outside.L_meta_19673",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 100,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-26T13:39:12.281Z"
+    },
+    {
+      "id": "L-meta-19679",
+      "title": "The 5 by 5 bipartite graph with mask 11700309 is represented on the one-a-side promise by an AND/OR/NOT circuit of fan-in two with at most 10 gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C \u2227 C.size \u2264 10 \u2227 PEqualNP.Represents.Represents (fun u v : Fin 5 => (11700309 : \u2115).testBit (5 * u.val + v.val)) C",
+      "file": "lean/PEqualNP/Outside/L_meta_19679.lean",
+      "module": "PEqualNP.Outside.L_meta_19679",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 100,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-26T13:39:12.281Z"
+    },
+    {
+      "id": "L-meta-19703",
+      "title": "The 5 by 5 bipartite graph with mask 7865809 is represented on the one-a-side promise by an AND/OR/NOT circuit of fan-in two with at most 10 gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.FanInTwo C \u2227 C.size \u2264 10 \u2227 PEqualNP.Represents.Represents (fun u v : Fin 5 => (7865809 : \u2115).testBit (5 * u.val + v.val)) C",
+      "file": "lean/PEqualNP/Outside/L_meta_19703.lean",
+      "module": "PEqualNP.Outside.L_meta_19703",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 100,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-26T13:39:24.094Z"
+    },
+    {
+      "id": "L-clb-145",
+      "title": "Exploration. Produce mask 311 and its complement together with at most 12 AND/OR gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.Monotone2 C \u2227 C.size \u2264 12 \u2227 C.output < 8 + C.size \u2227 \u2203 j : \u2115, j < 8 + C.size \u2227 PEqualNP.Represents.Represents (fun u v : Fin 4 => (311 : \u2115).testBit (4 * u.val + v.val)) C \u2227 PEqualNP.Represents.Represents (fun u v : Fin 4 => !((311 : \u2115).testBit (4 * u.val + v.val))) { C with output := j }",
+      "file": "lean/PEqualNP/Outside/L_clb_145.lean",
+      "module": "PEqualNP.Outside.L_clb_145",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 80,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-29T00:28:34.910Z"
+    },
+    {
+      "id": "L-clb-149",
+      "title": "Exploration. Produce mask 362 and its complement together with at most 15 AND/OR gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.Monotone2 C \u2227 C.size \u2264 15 \u2227 C.output < 8 + C.size \u2227 \u2203 j : \u2115, j < 8 + C.size \u2227 PEqualNP.Represents.Represents (fun u v : Fin 4 => (362 : \u2115).testBit (4 * u.val + v.val)) C \u2227 PEqualNP.Represents.Represents (fun u v : Fin 4 => !((362 : \u2115).testBit (4 * u.val + v.val))) { C with output := j }",
+      "file": "lean/PEqualNP/Outside/L_clb_149.lean",
+      "module": "PEqualNP.Outside.L_clb_149",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 80,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-29T00:28:34.910Z"
+    },
+    {
+      "id": "L-clb-163",
+      "title": "Exploration. Produce mask 857 and its complement together with at most 15 AND/OR gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.Monotone2 C \u2227 C.size \u2264 15 \u2227 C.output < 8 + C.size \u2227 \u2203 j : \u2115, j < 8 + C.size \u2227 PEqualNP.Represents.Represents (fun u v : Fin 4 => (857 : \u2115).testBit (4 * u.val + v.val)) C \u2227 PEqualNP.Represents.Represents (fun u v : Fin 4 => !((857 : \u2115).testBit (4 * u.val + v.val))) { C with output := j }",
+      "file": "lean/PEqualNP/Outside/L_clb_163.lean",
+      "module": "PEqualNP.Outside.L_clb_163",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 80,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-29T00:28:36.167Z"
+    },
+    {
+      "id": "L-clb-167",
+      "title": "Exploration. Produce mask 862 and its complement together with at most 15 AND/OR gates",
+      "statement": "\u2203 C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.Monotone2 C \u2227 C.size \u2264 15 \u2227 C.output < 8 + C.size \u2227 \u2203 j : \u2115, j < 8 + C.size \u2227 PEqualNP.Represents.Represents (fun u v : Fin 4 => (862 : \u2115).testBit (4 * u.val + v.val)) C \u2227 PEqualNP.Represents.Represents (fun u v : Fin 4 => !((862 : \u2115).testBit (4 * u.val + v.val))) { C with output := j }",
+      "file": "lean/PEqualNP/Outside/L_clb_167.lean",
+      "module": "PEqualNP.Outside.L_clb_167",
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "weight": 80,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-29T00:28:36.167Z"
+    },
+    {
+      "id": "L-meta-96248",
+      "title": "Some ordered uniform template of width two and at most ten rules decides three-colourability correctly on every graph with one to four vertices",
+      "statement": "\u2203 rules : List PEqualNP.UniformTemplate.Rule, rules.length \u2264 10 \u2227 PEqualNP.UniformTemplate.WellFormed 2 true rules = true \u2227 PEqualNP.UniformTemplate.rightTo 4 2 rules = true",
+      "file": "lean/PEqualNP/Outside/L_meta_96248.lean",
+      "module": "PEqualNP.Outside.L_meta_96248",
+      "imports": [
+        "PEqualNP.Defs",
+        "PEqualNP.Defs.UniformTemplate"
+      ],
+      "context": "Exploration. Write the list as rules of PEqualNP.UniformTemplate.Rule (.lt 1 2 is the order) and prove all three conjuncts by decide +kernel; the controls module MetaComplexity/UniformTemplateControls shows the pattern, where an eleven-rule symmetric template is evaluated the same way in about 30 s. We hold eleven rules without the order and know no list of six or fewer, with or without it (a census, computed, not checked). The order can tell vertex 1 from the rest; one way in is to let it break the symmetry that forces eleven.",
+      "weight": 60,
+      "pr_open": 0,
+      "pr_numbers": [],
+      "posted_at": "2026-11-30T13:22:00.071Z"
+    }
+  ]
+}

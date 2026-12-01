@@ -1,0 +1,18 @@
+{
+  "upstream_base_commit": "fcd3876308b3b3cfef834dd1ef336f6888a770f8",
+  "lean_version": "4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "source_file": "DualCircuitResearch.lean",
+  "source_sha256": "5d7361f2b1f6a89e1a455ab777f140231747bf91eab95b8db7ae82790427a1f7",
+  "compile_exit_code": 0,
+  "axiom_diagnostic_exit_code": 0,
+  "actual_gates": 16,
+  "official_bound": 15,
+  "original_output": 22,
+  "complement_output": 23,
+  "original_mask": 862,
+  "complement_mask": 64673,
+  "theorem_count": 6,
+  "contains_sorryAx": false,
+  "claims_official_target_proved": false
+}

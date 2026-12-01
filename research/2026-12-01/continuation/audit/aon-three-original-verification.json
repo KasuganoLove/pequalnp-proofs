@@ -1,0 +1,365 @@
+{
+  "L-meta-19527": {
+    "original_witness": {
+      "official_task": "L-meta-19527",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19527",
+      "n": 5,
+      "m": 5,
+      "mask": 3187468,
+      "official_gate_bound": 10,
+      "actual_gate_count": 11,
+      "source": {
+        "method": "CPU Cartesian genetic programming search",
+        "original_artifact": "19527-cgp-screen.json",
+        "original_artifact_sha256": "0501ac0ffce0ab6bfbfee0c6f2261d9a9a3a9eabbc4ca02b833d08f8e1f368f6"
+      },
+      "gates": [
+        [
+          "and",
+          [
+            0,
+            7
+          ]
+        ],
+        [
+          "or",
+          [
+            4,
+            3
+          ]
+        ],
+        [
+          "and",
+          [
+            1,
+            9
+          ]
+        ],
+        [
+          "or",
+          [
+            10,
+            8
+          ]
+        ],
+        [
+          "not",
+          [
+            11
+          ]
+        ],
+        [
+          "and",
+          [
+            14,
+            13
+          ]
+        ],
+        [
+          "and",
+          [
+            6,
+            4
+          ]
+        ],
+        [
+          "or",
+          [
+            16,
+            15
+          ]
+        ],
+        [
+          "and",
+          [
+            11,
+            5
+          ]
+        ],
+        [
+          "or",
+          [
+            17,
+            18
+          ]
+        ],
+        [
+          "or",
+          [
+            12,
+            19
+          ]
+        ]
+      ],
+      "output": 20
+    },
+    "truth_masks": [
+      31,
+      992,
+      31744,
+      1015808,
+      32505856,
+      1082401,
+      2164802,
+      4329604,
+      8659208,
+      17318416,
+      4,
+      33521664,
+      512,
+      8659212,
+      32767,
+      8460,
+      2097152,
+      2105612,
+      1081344,
+      3186956,
+      3187468
+    ],
+    "independently_evaluated_mask": 3187468,
+    "reachable_gate_count": 11,
+    "unique_truth_masks": 21
+  },
+  "L-meta-19679": {
+    "original_witness": {
+      "official_task": "L-meta-19679",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19679",
+      "n": 5,
+      "m": 5,
+      "mask": 11700309,
+      "official_gate_bound": 10,
+      "actual_gate_count": 11,
+      "source": {
+        "method": "CPU Cartesian genetic programming search",
+        "original_artifact": "19679-cgp-screen.json",
+        "original_artifact_sha256": "9ff28e8905463b49da85df597e37435f247e27356292e0dcdaf2bd7235483cec"
+      },
+      "gates": [
+        [
+          "or",
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          "or",
+          [
+            7,
+            10
+          ]
+        ],
+        [
+          "or",
+          [
+            7,
+            5
+          ]
+        ],
+        [
+          "or",
+          [
+            11,
+            9
+          ]
+        ],
+        [
+          "and",
+          [
+            0,
+            9
+          ]
+        ],
+        [
+          "not",
+          [
+            13
+          ]
+        ],
+        [
+          "or",
+          [
+            4,
+            6
+          ]
+        ],
+        [
+          "and",
+          [
+            12,
+            10
+          ]
+        ],
+        [
+          "and",
+          [
+            16,
+            15
+          ]
+        ],
+        [
+          "or",
+          [
+            18,
+            17
+          ]
+        ],
+        [
+          "or",
+          [
+            19,
+            14
+          ]
+        ]
+      ],
+      "output": 20
+    },
+    "truth_masks": [
+      31,
+      992,
+      31744,
+      1015808,
+      32505856,
+      1082401,
+      2164802,
+      4329604,
+      8659208,
+      17318416,
+      1015839,
+      5214367,
+      5412005,
+      22008479,
+      16,
+      11545952,
+      32573506,
+      163845,
+      11536448,
+      11700293,
+      11700309
+    ],
+    "independently_evaluated_mask": 11700309,
+    "reachable_gate_count": 11,
+    "unique_truth_masks": 21
+  },
+  "L-meta-19703": {
+    "original_witness": {
+      "official_task": "L-meta-19703",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19703",
+      "n": 5,
+      "m": 5,
+      "mask": 7865809,
+      "official_gate_bound": 10,
+      "actual_gate_count": 11,
+      "source": {
+        "method": "CPU Cartesian genetic programming search",
+        "original_artifact": "19703-cgp-screen.json",
+        "original_artifact_sha256": "ffc1e4841c9270eac95e5955cbd1077a24d1b5f43ce85337a6c0c6b97139dff9"
+      },
+      "gates": [
+        [
+          "or",
+          [
+            5,
+            4
+          ]
+        ],
+        [
+          "or",
+          [
+            3,
+            0
+          ]
+        ],
+        [
+          "or",
+          [
+            1,
+            8
+          ]
+        ],
+        [
+          "and",
+          [
+            12,
+            10
+          ]
+        ],
+        [
+          "or",
+          [
+            10,
+            1
+          ]
+        ],
+        [
+          "or",
+          [
+            9,
+            13
+          ]
+        ],
+        [
+          "or",
+          [
+            3,
+            15
+          ]
+        ],
+        [
+          "and",
+          [
+            11,
+            9
+          ]
+        ],
+        [
+          "not",
+          [
+            16
+          ]
+        ],
+        [
+          "and",
+          [
+            18,
+            14
+          ]
+        ],
+        [
+          "or",
+          [
+            17,
+            19
+          ]
+        ]
+      ],
+      "output": 20
+    },
+    "truth_masks": [
+      31,
+      992,
+      31744,
+      1015808,
+      32505856,
+      1082401,
+      2164802,
+      4329604,
+      8659208,
+      17318416,
+      32539681,
+      1015839,
+      8659944,
+      8388640,
+      32540641,
+      25707056,
+      26198576,
+      524304,
+      7355855,
+      7341505,
+      7865809
+    ],
+    "independently_evaluated_mask": 7865809,
+    "reachable_gate_count": 11,
+    "unique_truth_masks": 21
+  }
+}

@@ -1,0 +1,9 @@
+import TemplateResearch
+
+#print axioms PEqualNP.UniformTemplateResearch.baseline11_verified
+#print axioms PEqualNP.UniformTemplateResearch.ordered9_grammar
+#print axioms PEqualNP.UniformTemplateResearch.ordered9_K2_counterexample
+#print axioms PEqualNP.UniformTemplateResearch.ordered9_other_graphs
+#print axioms PEqualNP.UniformTemplateResearch.unordered10_grammar
+#print axioms PEqualNP.UniformTemplateResearch.unordered10_K2_counterexample
+#print axioms PEqualNP.UniformTemplateResearch.unordered10_other_graphs

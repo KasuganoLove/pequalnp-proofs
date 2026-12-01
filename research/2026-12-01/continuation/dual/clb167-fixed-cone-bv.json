@@ -1,0 +1,8 @@
+{
+  "scope": "Fixed nine-gate negative cone, at most six additional AO gates; repeated operands allowed to pad shorter witnesses.",
+  "mode": "bv",
+  "seed": 2,
+  "status": "unsat",
+  "seconds": 1.5293963140002234,
+  "reason": ""
+}

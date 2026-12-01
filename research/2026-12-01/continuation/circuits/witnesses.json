@@ -1,0 +1,687 @@
+{
+  "schema_version": 1,
+  "status": "Research witnesses; all official ten-gate goals remain unproved by these artifacts.",
+  "wire_convention": "Inputs 0..n-1 are row one-hot bits; inputs n..n+m-1 are column one-hot bits; gate j writes wire n+m+j.",
+  "mask_convention": "Bit m*i+j is the required output for row i and column j.",
+  "witnesses": [
+    {
+      "official_task": "L-meta-19527",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19527",
+      "n": 5,
+      "m": 5,
+      "mask": 3187468,
+      "official_gate_bound": 10,
+      "actual_gate_count": 11,
+      "source": {
+        "method": "CPU Cartesian genetic programming search",
+        "original_artifact": "19527-cgp-screen.json",
+        "original_artifact_sha256": "0501ac0ffce0ab6bfbfee0c6f2261d9a9a3a9eabbc4ca02b833d08f8e1f368f6"
+      },
+      "gates": [
+        [
+          "and",
+          [
+            0,
+            7
+          ]
+        ],
+        [
+          "or",
+          [
+            4,
+            3
+          ]
+        ],
+        [
+          "and",
+          [
+            1,
+            9
+          ]
+        ],
+        [
+          "or",
+          [
+            10,
+            8
+          ]
+        ],
+        [
+          "not",
+          [
+            11
+          ]
+        ],
+        [
+          "and",
+          [
+            14,
+            13
+          ]
+        ],
+        [
+          "and",
+          [
+            6,
+            4
+          ]
+        ],
+        [
+          "or",
+          [
+            16,
+            15
+          ]
+        ],
+        [
+          "and",
+          [
+            11,
+            5
+          ]
+        ],
+        [
+          "or",
+          [
+            17,
+            18
+          ]
+        ],
+        [
+          "or",
+          [
+            12,
+            19
+          ]
+        ]
+      ],
+      "output": 20
+    },
+    {
+      "official_task": "L-meta-19679",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19679",
+      "n": 5,
+      "m": 5,
+      "mask": 11700309,
+      "official_gate_bound": 10,
+      "actual_gate_count": 11,
+      "source": {
+        "method": "CPU Cartesian genetic programming search",
+        "original_artifact": "19679-cgp-screen.json",
+        "original_artifact_sha256": "9ff28e8905463b49da85df597e37435f247e27356292e0dcdaf2bd7235483cec"
+      },
+      "gates": [
+        [
+          "or",
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          "or",
+          [
+            7,
+            10
+          ]
+        ],
+        [
+          "or",
+          [
+            7,
+            5
+          ]
+        ],
+        [
+          "or",
+          [
+            11,
+            9
+          ]
+        ],
+        [
+          "and",
+          [
+            0,
+            9
+          ]
+        ],
+        [
+          "not",
+          [
+            13
+          ]
+        ],
+        [
+          "or",
+          [
+            4,
+            6
+          ]
+        ],
+        [
+          "and",
+          [
+            12,
+            10
+          ]
+        ],
+        [
+          "and",
+          [
+            16,
+            15
+          ]
+        ],
+        [
+          "or",
+          [
+            18,
+            17
+          ]
+        ],
+        [
+          "or",
+          [
+            19,
+            14
+          ]
+        ]
+      ],
+      "output": 20
+    },
+    {
+      "official_task": "L-meta-19703",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19703",
+      "n": 5,
+      "m": 5,
+      "mask": 7865809,
+      "official_gate_bound": 10,
+      "actual_gate_count": 11,
+      "source": {
+        "method": "CPU Cartesian genetic programming search",
+        "original_artifact": "19703-cgp-screen.json",
+        "original_artifact_sha256": "ffc1e4841c9270eac95e5955cbd1077a24d1b5f43ce85337a6c0c6b97139dff9"
+      },
+      "gates": [
+        [
+          "or",
+          [
+            5,
+            4
+          ]
+        ],
+        [
+          "or",
+          [
+            3,
+            0
+          ]
+        ],
+        [
+          "or",
+          [
+            1,
+            8
+          ]
+        ],
+        [
+          "and",
+          [
+            12,
+            10
+          ]
+        ],
+        [
+          "or",
+          [
+            10,
+            1
+          ]
+        ],
+        [
+          "or",
+          [
+            9,
+            13
+          ]
+        ],
+        [
+          "or",
+          [
+            3,
+            15
+          ]
+        ],
+        [
+          "and",
+          [
+            11,
+            9
+          ]
+        ],
+        [
+          "not",
+          [
+            16
+          ]
+        ],
+        [
+          "and",
+          [
+            18,
+            14
+          ]
+        ],
+        [
+          "or",
+          [
+            17,
+            19
+          ]
+        ]
+      ],
+      "output": 20
+    },
+    {
+      "official_task": "L-meta-19517",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19517",
+      "n": 5,
+      "m": 5,
+      "mask": 7876468,
+      "official_gate_bound": 10,
+      "actual_gate_count": 12,
+      "source": {
+        "method": "CPU Cartesian genetic programming search",
+        "original_artifact": "19517-cgp.json",
+        "original_artifact_sha256": "30cd1b5395ad756785588efd20f6af06f6292c8f89a6717dc302592a61e1fa0c"
+      },
+      "gates": [
+        [
+          "or",
+          [
+            4,
+            0
+          ]
+        ],
+        [
+          "and",
+          [
+            10,
+            7
+          ]
+        ],
+        [
+          "and",
+          [
+            4,
+            8
+          ]
+        ],
+        [
+          "or",
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          "or",
+          [
+            13,
+            7
+          ]
+        ],
+        [
+          "or",
+          [
+            13,
+            1
+          ]
+        ],
+        [
+          "or",
+          [
+            14,
+            12
+          ]
+        ],
+        [
+          "and",
+          [
+            9,
+            15
+          ]
+        ],
+        [
+          "or",
+          [
+            16,
+            9
+          ]
+        ],
+        [
+          "not",
+          [
+            18
+          ]
+        ],
+        [
+          "or",
+          [
+            17,
+            19
+          ]
+        ],
+        [
+          "or",
+          [
+            20,
+            11
+          ]
+        ]
+      ],
+      "output": 21
+    },
+    {
+      "official_task": "L-meta-19519",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19519",
+      "n": 5,
+      "m": 5,
+      "mask": 3675834,
+      "official_gate_bound": 10,
+      "actual_gate_count": 12,
+      "source": {
+        "method": "CPU Cartesian genetic programming search",
+        "original_artifact": "19519-cgp-screen.json",
+        "original_artifact_sha256": "c475d468c6eeb152d465f7bfafb479897ae445db0878f7d2501c5bf3d3da8135"
+      },
+      "gates": [
+        [
+          "or",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          "or",
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          "or",
+          [
+            7,
+            5
+          ]
+        ],
+        [
+          "and",
+          [
+            10,
+            4
+          ]
+        ],
+        [
+          "and",
+          [
+            9,
+            11
+          ]
+        ],
+        [
+          "not",
+          [
+            12
+          ]
+        ],
+        [
+          "or",
+          [
+            12,
+            0
+          ]
+        ],
+        [
+          "or",
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          "or",
+          [
+            17,
+            15
+          ]
+        ],
+        [
+          "and",
+          [
+            18,
+            16
+          ]
+        ],
+        [
+          "or",
+          [
+            19,
+            13
+          ]
+        ],
+        [
+          "or",
+          [
+            20,
+            14
+          ]
+        ]
+      ],
+      "output": 21
+    },
+    {
+      "official_task": "L-meta-19524",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19524",
+      "n": 5,
+      "m": 5,
+      "mask": 12063829,
+      "official_gate_bound": 10,
+      "actual_gate_count": 12,
+      "source": {
+        "method": "CPU Cartesian genetic programming search",
+        "original_artifact": "19524-cgp-screen.json",
+        "original_artifact_sha256": "18cd1f8c645f4d20fec9207b6b6b6a72caa38b33a8ec3e945d70bd3d9547a970"
+      },
+      "gates": [
+        [
+          "or",
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          "or",
+          [
+            9,
+            4
+          ]
+        ],
+        [
+          "or",
+          [
+            7,
+            9
+          ]
+        ],
+        [
+          "or",
+          [
+            7,
+            5
+          ]
+        ],
+        [
+          "not",
+          [
+            12
+          ]
+        ],
+        [
+          "or",
+          [
+            0,
+            14
+          ]
+        ],
+        [
+          "and",
+          [
+            10,
+            13
+          ]
+        ],
+        [
+          "or",
+          [
+            3,
+            15
+          ]
+        ],
+        [
+          "and",
+          [
+            17,
+            11
+          ]
+        ],
+        [
+          "and",
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          "or",
+          [
+            18,
+            16
+          ]
+        ],
+        [
+          "or",
+          [
+            19,
+            20
+          ]
+        ]
+      ],
+      "output": 21
+    },
+    {
+      "official_task": "L-meta-19673",
+      "lean_name": "PEqualNP.Research.CircuitResearch.witness19673",
+      "n": 5,
+      "m": 5,
+      "mask": 3249493,
+      "official_gate_bound": 10,
+      "actual_gate_count": 12,
+      "source": {
+        "method": "CPU Cartesian genetic programming search",
+        "original_artifact": "19673-cgp-screen.json",
+        "original_artifact_sha256": "9ca5692b0adfeac583efb7e4810bc7e6b8ff13fe9cd5ab42f9ec47f62c8fac3c"
+      },
+      "gates": [
+        [
+          "or",
+          [
+            6,
+            8
+          ]
+        ],
+        [
+          "or",
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          "or",
+          [
+            10,
+            1
+          ]
+        ],
+        [
+          "not",
+          [
+            12
+          ]
+        ],
+        [
+          "or",
+          [
+            0,
+            5
+          ]
+        ],
+        [
+          "and",
+          [
+            1,
+            10
+          ]
+        ],
+        [
+          "and",
+          [
+            14,
+            13
+          ]
+        ],
+        [
+          "and",
+          [
+            11,
+            6
+          ]
+        ],
+        [
+          "or",
+          [
+            15,
+            16
+          ]
+        ],
+        [
+          "and",
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          "or",
+          [
+            18,
+            17
+          ]
+        ],
+        [
+          "or",
+          [
+            19,
+            20
+          ]
+        ]
+      ],
+      "output": 21
+    }
+  ]
+}

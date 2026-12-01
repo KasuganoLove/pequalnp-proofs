@@ -1,0 +1,38 @@
+{
+  "target": "L-meta-96248",
+  "status": "No ten-rule witness found; not a proof of impossibility",
+  "baseline11": {
+    "rules": "[.E 1 2, .eq 1 2, .or 1 2, .prev 10, .prev 4, .prev 5, .prev 6, .not 7, .ex 1 8, .and 3 9, .ex 2 9]",
+    "matches": "All 75 graphs, now formally verified by Lean 4.36.0 (see TemplateResearch.lean and verification.json)"
+  },
+  "ordered9": {
+    "rules": "[.E 1 2, .prev 7, .lt 2 1, .and 2 1, .not 4, .and 5 3, .ex 2 6, .ex 1 7, .or 5 8]",
+    "errors": [
+      {
+        "n": 2,
+        "m": 1,
+        "output_mask": 13,
+        "full_mask": 15
+      }
+    ],
+    "formal_verification": "Grammar, K2 counterexample, and all other 74 graphs verified"
+  },
+  "unordered10": {
+    "rules": "[.E 1 2, .eq 1 2, .or 2 1, .prev 9, .ex 1 4, .ex 2 5, .and 3 5, .prev 7, .not 8, .or 1 6]",
+    "errors": [
+      {
+        "n": 2,
+        "m": 1,
+        "output_mask": 6,
+        "full_mask": 15
+      }
+    ],
+    "formal_verification": "Grammar, K2 counterexample, and all other 74 graphs verified"
+  },
+  "static_ordered8": {
+    "rules": "[.E 1 2, .lt 2 1, .ex 1 2, .ex 2 2, .and 4 1, .and 5 3, .not 6, .or 7 2]",
+    "behavior": "Accept all n<=3. On n=4 reject iff edge(1,2) exists; thus 31 false negatives excluding K4."
+  },
+  "insertion_search": "Ordered9: 10 insertion positions, 605 added-rule choices using E12, eq12, lt12, lt21 plus valid prev/not/ex/and/or; one/two incoming rewires or same-source rewires; no solution in this family. Constant false/true atoms were not included in this insertion enumeration.",
+  "limitations": "Search is bounded and heuristic. The research results are now Lean-verified, but no <=10-rule witness for the target was found. No official PR submitted."
+}

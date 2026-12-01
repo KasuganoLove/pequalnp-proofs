@@ -1,0 +1,389 @@
+{
+  "checked_at_utc": "2026-12-01T09:46:39.533196+00:00",
+  "target": "L-clb-167",
+  "mask": 862,
+  "complement_mask": 64673,
+  "required_total_gate_bound": 15,
+  "source_file": "clb167-cgp.json",
+  "original_witness": {
+    "gates": [
+      [
+        "and",
+        [
+          5,
+          2
+        ]
+      ],
+      [
+        "or",
+        [
+          4,
+          8
+        ]
+      ],
+      [
+        "or",
+        [
+          0,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          7,
+          6
+        ]
+      ],
+      [
+        "or",
+        [
+          5,
+          2
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          6
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          1
+        ]
+      ],
+      [
+        "and",
+        [
+          12,
+          14
+        ]
+      ],
+      [
+        "and",
+        [
+          0,
+          9
+        ]
+      ],
+      [
+        "or",
+        [
+          13,
+          10
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          16
+        ]
+      ],
+      [
+        "or",
+        [
+          12,
+          14
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          20,
+          18
+        ]
+      ],
+      [
+        "and",
+        [
+          17,
+          19
+        ]
+      ],
+      [
+        "or",
+        [
+          21,
+          15
+        ]
+      ]
+    ],
+    "output": 22,
+    "complement_output": 23
+  },
+  "independent_truth_table": [
+    {
+      "row": 0,
+      "column": 0,
+      "target": false,
+      "output22": false,
+      "output23": true
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "target": true,
+      "output22": true,
+      "output23": false
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "target": true,
+      "output22": true,
+      "output23": false
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "target": true,
+      "output22": true,
+      "output23": false
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "target": true,
+      "output22": true,
+      "output23": false
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "target": false,
+      "output22": false,
+      "output23": true
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "target": true,
+      "output22": true,
+      "output23": false
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "target": false,
+      "output22": false,
+      "output23": true
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "target": true,
+      "output22": true,
+      "output23": false
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "target": true,
+      "output22": true,
+      "output23": false
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "target": false,
+      "output22": false,
+      "output23": true
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "target": false,
+      "output22": false,
+      "output23": true
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "target": false,
+      "output22": false,
+      "output23": true
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "target": false,
+      "output22": false,
+      "output23": true
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "target": false,
+      "output22": false,
+      "output23": true
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "target": false,
+      "output22": false,
+      "output23": true
+    }
+  ],
+  "wire_truth_masks": [
+    15,
+    240,
+    3840,
+    61440,
+    4369,
+    8738,
+    17476,
+    34952,
+    512,
+    4881,
+    4895,
+    52428,
+    12066,
+    64,
+    52476,
+    3104,
+    1,
+    4959,
+    61441,
+    61438,
+    128,
+    61569,
+    862,
+    64673
+  ],
+  "all_gate_inputs_are_earlier": true,
+  "all_gates_reachable_from_outputs": true,
+  "reachable_gate_count": 16,
+  "semantics": "Separate row wires 0..3 and column wires 4..7, exactly one of each is true. These checks exhaust all 16 promised inputs; they are not a Lean proof.",
+  "input_names": {
+    "a": 0,
+    "b": 1,
+    "c": 2,
+    "d": 3,
+    "w": 4,
+    "x": 5,
+    "y": 6,
+    "z": 7
+  },
+  "structure": {
+    "target_rows_as_column_masks": [
+      14,
+      5,
+      3,
+      0
+    ],
+    "complement_rows_as_column_masks": [
+      1,
+      10,
+      12,
+      15
+    ],
+    "shared_U": "x OR c = gate12",
+    "shared_V": "b OR y OR z = gate14, constructed using gate11=(y OR z)",
+    "positive": "(a OR w OR (c AND x) OR (b AND y)) AND (U OR V)",
+    "negative": "d OR (a AND w) OR (b AND z) OR (U AND V)",
+    "valid_one_hot_simplification": "gate16 = a AND (w OR (c AND x)) = a AND w, since a AND c = false on the promise.",
+    "cost_accounting": "After simplifying gate16, the positive cone uses 10 gates, the negative cone 9 gates, sharing gate11, gate12 and gate14, hence 10+9-3=16.",
+    "bounded_next_rewrite_problem": "Keep the explicit 9-gate negative cone below as free intermediate values and seek the positive target using at most 6 additional AO gates. Existing construction uses 7 additional gates. This is a concrete local synthesis problem, not solved by this audit."
+  },
+  "standalone_negative9": {
+    "gates": [
+      [
+        "or",
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          2,
+          5
+        ]
+      ],
+      [
+        "or",
+        [
+          1,
+          8
+        ]
+      ],
+      [
+        "and",
+        [
+          9,
+          10
+        ]
+      ],
+      [
+        "and",
+        [
+          0,
+          4
+        ]
+      ],
+      [
+        "or",
+        [
+          3,
+          12
+        ]
+      ],
+      [
+        "and",
+        [
+          1,
+          7
+        ]
+      ],
+      [
+        "or",
+        [
+          13,
+          14
+        ]
+      ],
+      [
+        "or",
+        [
+          11,
+          15
+        ]
+      ]
+    ],
+    "output": 16,
+    "evaluated_mask": 64673
+  },
+  "local_rewrite_searches": [
+    {
+      "scope": "Delete one original intermediate truth-mask value; derive both outputs from remaining original truth-mask values using any binary AND/OR decomposition and any acyclic order.",
+      "result": "No <=15-gate rewrite."
+    },
+    {
+      "scope": "Delete two non-output original intermediate values and add one new truth-mask from the 206 distinct nonconstant pairwise AND/OR combinations of the original 24 wire masks. Exhaustive semantic-closure search.",
+      "cases": 18746,
+      "result": "No <=15-gate rewrite."
+    },
+    {
+      "scope": "Delete three non-output original intermediate values and add two distinct values from the same 206-element pool. All binary AND/OR decompositions among the allowed masks, in any acyclic order.",
+      "cases": 7685860,
+      "result": "No <=15-gate rewrite.",
+      "reproducible_source": "clb167_local_rewrite.cpp"
+    }
+  ],
+  "limitations": "The local searches are exhaustive only inside the described restricted semantic value pools. They do not establish an AO gate lower bound, exclude other 15-gate circuits, or justify a negative theorem submission.",
+  "result": "Verified genuine 16-gate witness; no 15-gate witness found within the requested bounded independent audit."
+}

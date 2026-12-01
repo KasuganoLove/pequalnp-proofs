@@ -1,0 +1,51 @@
+{
+  "audited_at_utc": "2026-12-01T09:49:25.978720+00:00",
+  "source_witnesses_file": "../circuits/witnesses.json",
+  "source_witnesses_sha256": "31612ecf617a31fc32a98cc98d7f3c7a6ceeb234b329508c8698405347e8a80c",
+  "search_source": "aon_local_rewrite.cpp",
+  "search_source_sha256": "f33ed1bd70ed90eee9e6c03ada1aaf077a6fb125f59474f9368dcf184462479b",
+  "gate_model": "Binary AND/OR and unary NOT; NOT is complement within the 25-bit promise truth table. No new external inputs or axioms.",
+  "candidate_pool": "For each original 21-wire witness: every unary NOT of an original wire and every pairwise AND/OR of original wire values, minus values already present. Constants are retained if generated this way.",
+  "search_semantics": "For every removal/addition set, start from the 10 original inputs; repeatedly derive any allowed mask expressible as AND/OR of two known masks or NOT of one known mask. This reaches the maximal acyclic computable closure, independent of operation order. Original output mask is retained.",
+  "successful_extraction_rule": "A successful closure would be pruned recursively to the output cone, gate indices renumbered, and required to use <=10 reachable gates. No successful closure was found.",
+  "cases": {
+    "19527": {
+      "verified_output_mask": 3187468,
+      "original_reachable_gate_count": 11,
+      "independently_verified_promise_inputs": 25,
+      "distinct_original_wire_truth_masks": 21,
+      "extra_mask_pool_size": 202,
+      "delete_one_cases": 10,
+      "delete_two_add_one_cases": 9090,
+      "delete_three_add_two_cases": 2436120,
+      "result": "No circuit using at most 10 reachable gates found within these finite local rewrite families.",
+      "raw_output": "NO_REWRITE extra_pool 202 delete1 10 delete2_add1 9090 delete3_add2 2436120"
+    },
+    "19679": {
+      "verified_output_mask": 11700309,
+      "original_reachable_gate_count": 11,
+      "independently_verified_promise_inputs": 25,
+      "distinct_original_wire_truth_masks": 21,
+      "extra_mask_pool_size": 223,
+      "delete_one_cases": 10,
+      "delete_two_add_one_cases": 10035,
+      "delete_three_add_two_cases": 2970360,
+      "result": "No circuit using at most 10 reachable gates found within these finite local rewrite families.",
+      "raw_output": "NO_REWRITE extra_pool 223 delete1 10 delete2_add1 10035 delete3_add2 2970360"
+    },
+    "19703": {
+      "verified_output_mask": 7865809,
+      "original_reachable_gate_count": 11,
+      "independently_verified_promise_inputs": 25,
+      "distinct_original_wire_truth_masks": 21,
+      "extra_mask_pool_size": 237,
+      "delete_one_cases": 10,
+      "delete_two_add_one_cases": 10665,
+      "delete_three_add_two_cases": 3355920,
+      "result": "No circuit using at most 10 reachable gates found within these finite local rewrite families.",
+      "raw_output": "NO_REWRITE extra_pool 237 delete1 10 delete2_add1 10665 delete3_add2 3355920"
+    }
+  },
+  "scope_limits": "Exhaustive only for deletion of one original intermediate mask, deletion of two with one pool addition, and deletion of three with two distinct pool additions. This does not exclude circuits using different masks, more extensive replacements, or alternate 10-gate circuits. No lower-bound theorem has been established.",
+  "repository_changes": "The audit originally ran in scratch; its source and results are now preserved in this research checkpoint."
+}

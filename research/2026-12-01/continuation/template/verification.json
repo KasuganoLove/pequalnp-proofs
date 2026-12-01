@@ -1,0 +1,48 @@
+{
+  "status": "verified",
+  "verified_at_utc": "2026-12-01T09:43:21.597818+00:00",
+  "source": "TemplateResearch.lean",
+  "source_sha256": "9f52b71feeaf06072977ff8716d137f7d5184cb4a0accea713ad6b22a06a13d0",
+  "lean_version": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "project_commit": "fcd3876308b3b3cfef834dd1ef336f6888a770f8",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "compilation": {
+    "exit_code": 0,
+    "threads": 1,
+    "olean_generated": true,
+    "approach": "Fin case split, decide +kernel for each small graph, List.all_eq_true aggregation",
+    "log_note": "The successful compiler log was empty and is omitted from this checkpoint; exit_code is the observed execution result."
+  },
+  "axiom_diagnostic": {
+    "exit_code": 0,
+    "source": "TemplateAxioms.lean",
+    "log": "axioms.log",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "output": [
+      "'PEqualNP.UniformTemplateResearch.baseline11_verified' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'PEqualNP.UniformTemplateResearch.ordered9_grammar' does not depend on any axioms",
+      "'PEqualNP.UniformTemplateResearch.ordered9_K2_counterexample' depends on axioms: [propext]",
+      "'PEqualNP.UniformTemplateResearch.ordered9_other_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'PEqualNP.UniformTemplateResearch.unordered10_grammar' does not depend on any axioms",
+      "'PEqualNP.UniformTemplateResearch.unordered10_K2_counterexample' depends on axioms: [propext]",
+      "'PEqualNP.UniformTemplateResearch.unordered10_other_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "claims": [
+    "baseline11 has exactly 11 rules, is width-two unordered well-formed, and rightTo 4 2 baseline11 = true",
+    "ordered9 has exactly 9 rules, is width-two ordered well-formed, rejects the 3-colourable K2 graph n=2,m=1, and agrees on every other graph with one to four vertices",
+    "unordered10 has exactly 10 rules, is width-two unordered well-formed, rejects the 3-colourable K2 graph n=2,m=1, and agrees on every other graph with one to four vertices"
+  ],
+  "initial_resource_failure": {
+    "exit_code": 137,
+    "resolution": "Split evaluations by graph and compile with -j1. Final compile succeeded without changing rules or verification claims.",
+    "log_note": "The initial compiler log was empty and is omitted from this checkpoint."
+  },
+  "scope": "Research checkpoint only. Not a solution of L-meta-96248 or L-meta-115651; no official PR submitted by this task.",
+  "reproduce": "bash research/2026-12-01/continuation/template/verify.sh"
+}
