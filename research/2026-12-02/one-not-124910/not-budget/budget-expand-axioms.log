@@ -1,0 +1,4 @@
+'PEqualNP.Research.NotBudgetSoundness.expand_refuteN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.all_take_drop_merge' depends on axioms: [propext]
+'PEqualNP.Research.NotBudgetSoundness.all_drop_take_merge' depends on axioms: [propext]
+'PEqualNP.Research.NotBudgetSoundness.all_drop_of_length_le' depends on axioms: [propext]

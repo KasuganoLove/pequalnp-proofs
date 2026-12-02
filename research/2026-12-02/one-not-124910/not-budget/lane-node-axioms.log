@@ -1,0 +1,6 @@
+'PEqualNP.Research.NotBudgetSoundness.prove_submatNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.prove_nodeNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.buildN_to_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.SubRefuteN_of_SubRefute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

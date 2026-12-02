@@ -1,0 +1,3 @@
+'PEqualNP.Outside.NotBudgetResearch.laneInvN_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.NotBudgetResearch.laneInvN_binary_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.NotBudgetResearch.laneInvN_unary_step' depends on axioms: [propext, Classical.choice, Quot.sound]

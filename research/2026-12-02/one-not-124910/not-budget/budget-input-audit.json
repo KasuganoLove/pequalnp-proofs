@@ -1,0 +1,18 @@
+{
+  "exit_code": 0,
+  "seconds": 3.6171422149991486,
+  "files": {
+    "BudgetInputDefs.lean": {
+      "bytes": 3656,
+      "sha256": "ff25431224cdf92bcdc16252649b529e95cb2e56074eee0878eb992e9786638f"
+    },
+    "BudgetInputNode.lean": {
+      "bytes": 9726,
+      "sha256": "a391b65342518e2120b9c9856b2e15a68639e49c8570da13ab511b7d0769acd0"
+    },
+    "BudgetInputTransport.lean": {
+      "bytes": 1437,
+      "sha256": "f17e0ee13766353b8a0d09a8bc11a8c4a15ff4764e9ee66c83b41e87eecb42d9"
+    }
+  }
+}

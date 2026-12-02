@@ -1,0 +1,17 @@
+{
+  "axiom_audit_exit_code": 0,
+  "files": [
+    {
+      "file": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetLaneNode.lean",
+      "bytes": 10337,
+      "sha256": "5a8eba93857df06f1718229f71f21b374c90372761d25098695cadbdd3c76c63",
+      "olean_exists": true
+    },
+    {
+      "file": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetRowSymmetry.lean",
+      "bytes": 3122,
+      "sha256": "ca9a529ad61f09cde0fe503ce630d0908f88c95bf1647e05b50559aea54973c1",
+      "olean_exists": true
+    }
+  ]
+}

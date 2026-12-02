@@ -1,0 +1,12 @@
+{
+  "candidate_sha256": "a799582afebc633c940a50dd56f9ceb8963af4a2b0048fc3d0c022cbc986ba26",
+  "full_build_exit_code": 0,
+  "flat_module_axiom_audit_exit_code": 0,
+  "helper_parameters": [
+    "hNewLanes",
+    "hBoolean"
+  ],
+  "next_generation_projected_bytes": 447043,
+  "next_generation_addition": "BudgetRowSymmetry; current compiled 443971-byte candidate remains unchanged",
+  "flat_row_extension_build_exit_code": 0
+}

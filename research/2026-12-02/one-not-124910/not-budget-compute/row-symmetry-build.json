@@ -1,0 +1,21 @@
+{
+  "exit": 0,
+  "elapsed_sec": 4.720611350000581,
+  "source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/RowSymmetry.lean",
+  "sha256": "05920c39e737dcf97a9286868cf15c7e80a486510710c7aa0c4c091048603d7e",
+  "command": [
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/build.sh",
+    "--lake",
+    "env",
+    "lean",
+    "-j1",
+    "--root=/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute",
+    "-o",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/RowSymmetry.olean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/RowSymmetry.lean"
+  ],
+  "olean": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/RowSymmetry.olean",
+  "axioms_exit": 0,
+  "axioms_elapsed_sec": 3.7988186799993855,
+  "axioms_log": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/row-symmetry-axioms.log"
+}

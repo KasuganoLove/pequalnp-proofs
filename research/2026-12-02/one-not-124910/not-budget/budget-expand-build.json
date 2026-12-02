@@ -1,0 +1,16 @@
+{
+  "module": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetExpand.lean",
+  "exit_code": 0,
+  "seconds": 11.732208606999848,
+  "command": [
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/build.sh",
+    "--lake",
+    "env",
+    "lean",
+    "-j1",
+    "--root=/workspace/scratch/911358bbbac2/pnp-dec2/not-budget",
+    "-o",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetExpand.olean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetExpand.lean"
+  ]
+}

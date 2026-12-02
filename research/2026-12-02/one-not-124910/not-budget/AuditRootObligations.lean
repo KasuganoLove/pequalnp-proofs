@@ -1,0 +1,6 @@
+import BudgetRootObligations
+#print axioms PEqualNP.Research.NotBudgetSoundness.prove_submatNI_root_obligations
+#print axioms PEqualNP.Research.NotBudgetSoundness.buildNI_refuted_of_root_obligations
+#print axioms PEqualNP.Research.NotBudgetSoundness.buildN_refuted_of_root_obligations
+#check PEqualNP.Research.NotBudgetSoundness.buildN_refuted_of_root_obligations
+#check PEqualNP.Research.NotBudgetSoundness.buildNI_refuted_of_root_obligations

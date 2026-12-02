@@ -1,0 +1,28 @@
+'PEqualNP.Research.NotBudgetSoundness.noptNN_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.noptNN_complete_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.step_kidsNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+PEqualNP.Research.NotBudgetSoundness.noptNN_complete {M target B : ℕ} {avM_fn : ℕ → Finset ℕ}
+  {pairs lanes : List (ℕ × ℕ)} (strongZero : Bool) (ht0 : target ≠ 0) (ht1 : target ≠ M)
+  (hp :
+    ∀ pq ∈ pairs,
+      M.testBit pq.1 = true ∧ target.testBit pq.1 = true ∧ M.testBit pq.2 = true ∧ target.testBit pq.2 = false)
+  (hL_ok :
+    ∀ p ∈ lanes,
+      p.1 &&& M = p.1 ∧
+        target &&& p.1 ≠ 0 ∧
+          target &&& p.1 ≠ p.1 ∧
+            1 ≤ p.2 ∧
+              ¬PEqualNP.Outside.NotBudgetResearch.buildN (PEqualNP.Outside.V_meta_125422__k13_aux.bopM p.1)
+                  (PEqualNP.Outside.V_meta_125422__k13_aux.uopM p.1) (target &&& p.1) (p.2 - 1) B (avM_fn p.1))
+  (k budget ls pz : ℕ) (zs : List ℕ) (ws : List PEqualNP.Outside.V_meta_125422__k13_aux.W) :
+  budget ≤ B →
+    (List.map PEqualNP.Outside.V_meta_125422__k13_aux.W.tt ws).Nodup →
+      (∀ w ∈ ws, PEqualNP.Outside.V_meta_125422__k13_aux.WWF M pairs lanes w) →
+        PEqualNP.Outside.NotBudgetResearch.LaneInvN avM_fn lanes B budget k pz ws →
+          PEqualNP.Outside.NotBudgetResearch.livePorN (PEqualNP.Outside.V_meta_125422__k13_aux.bopM M)
+              (PEqualNP.Outside.V_meta_125422__k13_aux.uopM M) target ls zs budget
+              (List.map PEqualNP.Outside.V_meta_125422__k13_aux.W.tt ws).toFinset →
+            zs.length ≤ k →
+              PEqualNP.Research.NotBudgetCompute.noptN strongZero M target (M ^^^ target) (2 ^ pairs.length - 1)
+                  (PEqualNP.Outside.V_meta_125422__k13_aux.packedGuard lanes.length) k budget ls pz ws =
+                true

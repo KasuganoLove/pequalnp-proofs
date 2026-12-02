@@ -1,0 +1,21 @@
+{
+  "exit": 0,
+  "elapsed_sec": 24.22664821000035,
+  "source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetLaneSoundness.lean",
+  "sha256": "cb57bee0835f97bd69f2c4228cbe71791afd34878fb7ef1c7fab5031a254b534",
+  "command": [
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/build.sh",
+    "--lake",
+    "env",
+    "lean",
+    "-j1",
+    "--root=/workspace/scratch/911358bbbac2/pnp-dec2/not-budget",
+    "-o",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetLaneSoundnessAxioms.olean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetLaneSoundnessAxioms.lean"
+  ],
+  "olean": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetLaneSoundness.olean",
+  "axioms_exit": 0,
+  "axioms_elapsed_sec": 3.133589698999458,
+  "axioms_log": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/budget-lane-soundness-axioms.log"
+}

@@ -1,0 +1,2 @@
+'PEqualNP.Research.NotBudgetSoundness.kidsN_budget_le' depends on axioms: [propext, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.step_kidsNN' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,5 @@
 {
-  "utf8_bytes": 419441,
+  "utf8_bytes": 443971,
   "limit_bytes": 524288,
   "within_size_limit": true,
   "imports": [
@@ -13,9 +13,11 @@
     "PEqualNP.Outside.V_meta_124910__k14_aux.Budget",
     "PEqualNP.Outside.V_meta_124910__k14_aux.Budget.NumericalZeroBudget",
     "PEqualNP.Outside.V_meta_124910__k14_aux.Compute",
+    "PEqualNP.Outside.V_meta_124910__k14_aux.RowSymmetry",
     "PEqualNP.Outside.V_meta_124910__k14_aux.Search"
   ],
   "foreign_namespaces": [],
+  "scope_errors": [],
   "non_scoped_or_unapproved_options": [],
   "option_count": 338,
   "forbidden_tokens": [],
@@ -23,8 +25,12 @@
   "official_final_theorem_present": false,
   "mode": "conditional helper only; no official final theorem",
   "static_checks_pass": true,
+  "official_plain_read": {
+    "exit_code": 0,
+    "output": "PLAIN: 7527 lines, declarations and proofs only (raw text, nothing stripped)\n"
+  },
   "candidate": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/V_meta_124910__k14.lean",
-  "candidate_sha256": "d9fc9ba16ae06aaa5cdd376f5653d79fb7c2cdcb020743838007eebb51fb97ac",
+  "candidate_sha256": "a799582afebc633c940a50dd56f9ceb8963af4a2b0048fc3d0c022cbc986ba26",
   "sources": [
     {
       "path": "/workspace/scratch/911358bbbac2/dec2-V_meta_125422__k13.lean",
@@ -75,10 +81,141 @@
       "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetNode.lean",
       "bytes": 10041,
       "sha256": "4ae130589b64a7c5e9525785dab7d45dd4fa54e576e90ca4317b7008b82ef32e"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetProjection.lean",
+      "bytes": 10866,
+      "sha256": "97b12f79b7ab976197c9327560e26ce84948fb11805b8cf389300a659f92b2e9"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetReachSnoc.lean",
+      "bytes": 1724,
+      "sha256": "c3d797b5892fbfbaee4a0c76bad5efdacd329a38990c53eb970b63dbf2c1760b"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetLaneInvariant.lean",
+      "bytes": 17944,
+      "sha256": "aca190c4d8dd777fcc0c35a780fbc2e9f2af7ea70c9c5e9db6adfa609ec9c4a3"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetLaneSoundness.lean",
+      "bytes": 39575,
+      "sha256": "cb57bee0835f97bd69f2c4228cbe71791afd34878fb7ef1c7fab5031a254b534"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetLaneSearch.lean",
+      "bytes": 5306,
+      "sha256": "7cfd37910770956aec92e2bffce106ab117fb5c8f32357f7599e5cda213b30b3"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetLaneNode.lean",
+      "bytes": 10337,
+      "sha256": "5a8eba93857df06f1718229f71f21b374c90372761d25098695cadbdd3c76c63"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/RowSymmetry.lean",
+      "bytes": 7782,
+      "sha256": "05920c39e737dcf97a9286868cf15c7e80a486510710c7aa0c4c091048603d7e"
     }
   ],
   "conditional_helper": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/ConditionalHelper.lean",
-  "explicit_helper_hypothesis": "runNodeN true CELL_FULL 13 1 allLanes = true",
+  "explicit_helper_hypotheses": [
+    "forall p in newLanes, SubRefuteN p.1 (p.2 - 1) 1",
+    "runNodeN true CELL_FULL 13 1 allLanes = true"
+  ],
+  "remaining_numerical_obligations": [
+    {
+      "mask": 68702961663,
+      "gate_bound_excluded": 12,
+      "not_budget": 1
+    },
+    {
+      "mask": 1073741823,
+      "gate_bound_excluded": 12,
+      "not_budget": 1
+    },
+    {
+      "mask": 33814345695,
+      "gate_bound_excluded": 12,
+      "not_budget": 1
+    },
+    {
+      "mask": 68719476735,
+      "gate_bound_excluded": 13,
+      "not_budget": 1
+    }
+  ],
+  "lane_selection": {
+    "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root2007-selected-lanes.json",
+    "sha256": "4fb659662759afa0a69cf7c283af3d36a535d103597538bd037505375936df84",
+    "old_lane_count": 49,
+    "new_lanes": [
+      [
+        68702961663,
+        13
+      ],
+      [
+        1073741823,
+        13
+      ],
+      [
+        33814345695,
+        13
+      ]
+    ],
+    "total_lane_count": 52,
+    "old_names": [
+      "sub_8",
+      "sub_9",
+      "sub_10",
+      "sub_12",
+      "sub_16",
+      "sub_19",
+      "sub_20",
+      "sub_21",
+      "sub_23",
+      "sub_24",
+      "sub_25",
+      "sub_26",
+      "sub_27",
+      "sub_31",
+      "sub_32",
+      "sub_33",
+      "sub_40",
+      "sub_41",
+      "sub_44",
+      "sub_49",
+      "sub_53",
+      "sub_60",
+      "sub_61",
+      "sub_65",
+      "sub_66",
+      "sub_67",
+      "sub_75",
+      "sub_78",
+      "sub_79",
+      "sub_80",
+      "sub_83",
+      "sub_85",
+      "sub_88",
+      "sub_92",
+      "sub_100",
+      "sub_105",
+      "sub_106",
+      "sub_107",
+      "sub_137",
+      "sub_138",
+      "sub_139",
+      "sub_140",
+      "sub_143",
+      "sub_144",
+      "sub_147",
+      "sub_149",
+      "sub_161",
+      "sub_164",
+      "sub_166"
+    ]
+  },
   "stripped_baseline_parts": [
     "section Wit",
     "old unrestricted exact13 final theorem"
@@ -88,5 +225,28 @@
     "167 checked submatrix nodes",
     "main_refute",
     "refute_core"
-  ]
+  ],
+  "assembly_only_transforms": [
+    "remove all comments",
+    "explicit gate-operation decidable equality",
+    "single outer helper namespace"
+  ],
+  "removed_obsolete_research_proofs": [
+    "step_kidsN",
+    "noptN_complete_core",
+    "noptN_complete",
+    "prove_submatN",
+    "prove_nodeN"
+  ],
+  "preserved_shared_research_declarations": [
+    "liveTraceN_to_old",
+    "kidsN",
+    "stepN_eq",
+    "SubRefuteN",
+    "oneNotLower14_of_refute"
+  ],
+  "compile": {
+    "exit_code": 0,
+    "seconds": 361.3180585710006
+  }
 }

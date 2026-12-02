@@ -1,0 +1,10 @@
+'PEqualNP.Outside.NotBudgetResearch.liveTrace_proj_submatN' depends on axioms: [propext, Classical.choice, Quot.sound]
+PEqualNP.Outside.NotBudgetResearch.liveTrace_proj_submatN {M M' target : ℕ} (hsub : M' &&& M = M')
+  (ht0 : target &&& M' ≠ 0) (ht1 : target &&& M' ≠ M') (zs : List ℕ) (budget : ℕ) (s av : Finset ℕ) :
+  PEqualNP.Outside.NotBudgetResearch.liveTraceN (PEqualNP.Outside.V_meta_125422__k13_aux.bopM M)
+      (PEqualNP.Outside.V_meta_125422__k13_aux.uopM M) target zs budget s →
+    (∀ w ∈ s, PEqualNP.Outside.V_meta_125422__k13_aux.inAvailM M' av (w &&& M')) →
+      ∃ m,
+        m + {w ∈ s | PEqualNP.Outside.V_meta_125422__k13_aux.isFlatOn M' w = true}.card ≤ zs.length ∧
+          PEqualNP.Outside.NotBudgetResearch.buildN (PEqualNP.Outside.V_meta_125422__k13_aux.bopM M')
+            (PEqualNP.Outside.V_meta_125422__k13_aux.uopM M') (target &&& M') m budget av

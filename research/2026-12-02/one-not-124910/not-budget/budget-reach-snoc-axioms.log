@@ -1,0 +1,4 @@
+'PEqualNP.Outside.NotBudgetResearch.reachAvN_budget_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.NotBudgetResearch.reachAvN_snoc_noop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.NotBudgetResearch.reachAvN_snoc_bop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.NotBudgetResearch.reachAvN_snoc_uop' depends on axioms: [propext, Classical.choice, Quot.sound]

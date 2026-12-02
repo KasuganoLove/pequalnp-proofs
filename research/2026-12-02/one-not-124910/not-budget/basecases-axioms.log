@@ -1,0 +1,6 @@
+'PEqualNP.Outside.NotBudgetResearch.liveTraceN_zero_mem_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.NotBudgetResearch.baseCases_four_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.NotBudgetResearch.reach1N_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.NotBudgetResearch.reach2N_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

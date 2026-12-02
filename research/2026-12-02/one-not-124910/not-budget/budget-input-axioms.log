@@ -1,0 +1,11 @@
+'PEqualNP.Research.NotBudgetSoundness.prove_submatNI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.prove_nodeNI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.avMI_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.runNodeNI_all' depends on axioms: [propext]
+'PEqualNP.Research.NotBudgetSoundness.avMI_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.SubRefuteNI_of_SubRefuteN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.SubRefuteNI_of_SubRefute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

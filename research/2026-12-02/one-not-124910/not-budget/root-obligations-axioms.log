@@ -1,0 +1,38 @@
+'PEqualNP.Research.NotBudgetSoundness.prove_submatNI_root_obligations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.buildNI_refuted_of_root_obligations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.buildN_refuted_of_root_obligations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PEqualNP.Research.NotBudgetSoundness.buildN_refuted_of_root_obligations {M K budget : ℕ} {lanes : List (ℕ × ℕ)}
+  (hchk : PEqualNP.Research.NotBudgetSoundness.checkRootNode M K lanes = true)
+  (hL : ∀ p ∈ lanes, PEqualNP.Research.NotBudgetSoundness.SubRefuteN p.1 (p.2 - 1) budget)
+  (hRoots :
+    ∀
+      s ∈
+        PEqualNP.Research.NotBudgetCompute.rootsN M (PEqualNP.Outside.V_meta_125422__k13_aux.TARGET_FULL &&& M) K lanes,
+      ∀ (zs : List ℕ),
+        zs.length ≤ K →
+          ¬PEqualNP.Outside.NotBudgetResearch.liveTraceN (PEqualNP.Outside.V_meta_125422__k13_aux.bopM M)
+              (PEqualNP.Outside.V_meta_125422__k13_aux.uopM M)
+              (PEqualNP.Outside.V_meta_125422__k13_aux.TARGET_FULL &&& M) zs budget
+              (List.map PEqualNP.Outside.V_meta_125422__k13_aux.W.tt s.ws).toFinset) :
+  PEqualNP.Research.NotBudgetSoundness.SubRefuteN M K budget
+PEqualNP.Research.NotBudgetSoundness.buildNI_refuted_of_root_obligations (I : List ℕ) {M K budget : ℕ}
+  {lanes : List (ℕ × ℕ)} (hchk : PEqualNP.Research.NotBudgetSoundness.checkRootNodeI I M K lanes = true)
+  (hL : ∀ p ∈ lanes, PEqualNP.Research.NotBudgetSoundness.SubRefuteNI I p.1 (p.2 - 1) budget)
+  (hRoots :
+    ∀
+      s ∈
+        PEqualNP.Research.NotBudgetSoundness.rootsNI I M (PEqualNP.Outside.V_meta_125422__k13_aux.TARGET_FULL &&& M) K
+          lanes,
+      ∀ (zs : List ℕ),
+        zs.length ≤ K →
+          ¬PEqualNP.Outside.NotBudgetResearch.liveTraceN (PEqualNP.Outside.V_meta_125422__k13_aux.bopM M)
+              (PEqualNP.Outside.V_meta_125422__k13_aux.uopM M)
+              (PEqualNP.Outside.V_meta_125422__k13_aux.TARGET_FULL &&& M) zs budget
+              (List.map PEqualNP.Outside.V_meta_125422__k13_aux.W.tt s.ws).toFinset) :
+  PEqualNP.Research.NotBudgetSoundness.SubRefuteNI I M K budget
