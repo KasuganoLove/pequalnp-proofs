@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "identity": {
+    "M": 51266908207,
+    "target": 13072601095,
+    "K": 11,
+    "budget": 1,
+    "available_input_mask": 2007,
+    "lanes": [
+      [
+        766955520,
+        8
+      ],
+      [
+        732868608,
+        7
+      ],
+      [
+        11448363,
+        7
+      ],
+      [
+        664694784,
+        7
+      ],
+      [
+        10383399,
+        7
+      ],
+      [
+        783810606,
+        9
+      ],
+      [
+        766771245,
+        9
+      ],
+      [
+        50478379055,
+        9
+      ]
+    ]
+  },
+  "status": "compile_failed",
+  "plan_complete": true,
+  "call_cap": 750,
+  "final_module": "NI2007CaseAll",
+  "modules_in_build_order": [
+    {
+      "module": "NI2007CaseBase",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseBase.lean",
+      "kind": "definitions",
+      "status": "kernel_checked",
+      "sha256": "0868e7cb2d1e7f856311e9a2f10dc96589b2584b2fc258f80fc8de0721ce22a9"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_0_0_6",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_0_0_6.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "467d36d203f7286b6ec57533fe60dbe3b8a8b2f450ac8092b7e80dc8b95d01e4"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_0_6_20",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_0_6_20.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "97ac2606edb38b773982aa46f8e552d0ec7b493938581bf7ebd80383a3ee1562"
+    },
+    {
+      "module": "NI2007CaseMergeR_0_0",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0_0.lean",
+      "kind": "merge",
+      "status": "kernel_checked",
+      "sha256": "5ea2bde7cf1646803d36740b1b5bf47dfe9203d858e9126e2c494c9f41a46ddc"
+    },
+    {
+      "module": "NI2007CaseLiftR_0_0",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0_0.lean",
+      "kind": "expansion",
+      "status": "kernel_checked",
+      "sha256": "f6016d559b8880ce119292ab69bb8bdcbe48a19b75f889315542b44ceefa7d03"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_1_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_1_2.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "307e28957d15b389d3be09898fb64b395f016ebb396bf78b9c1128918d62db45"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_3_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_3_1.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "8cde0282013c83843358d01cef2a47f79be33a5f9962ec294119d988dcbcd8a0"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_4_4",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_4_4.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "2c32985199f8f118f4aae2c3574be070374da6943488c7ed7b8dc61901fdfc0e"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_8_0_8",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_8_0_8.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "f01aeeb96e445d2dd66bea26c00381b317f933f32a4cc648ed004218b628abb3"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_8_8_16",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_8_8_16.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "2c1facf05088dc39d3ea6dbd94025e314b6b8e826e7d2da0c63ed3b3b660df7d"
+    },
+    {
+      "module": "NI2007CaseMergeR_0_8",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0_8.lean",
+      "kind": "merge",
+      "status": "kernel_checked",
+      "sha256": "19d06275e7b19c6310ec60d74e150bcd55630243dabbdae913a938ab836a9d3f"
+    },
+    {
+      "module": "NI2007CaseLiftR_0_8",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0_8.lean",
+      "kind": "expansion",
+      "status": "kernel_checked",
+      "sha256": "afde30d9e520d692152f754611b65104e4ebe2eb78246d8fd22c234f00faf531"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_9_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_9_1.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "5780ff7ec555773c880a8b58047734e23745571ad034717aed9998cb00135c7f"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_10_4",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_10_4.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "4ff418d9cc9f7f56b13f7d758488819c44bd5ae4b4db013e69d165fd9dcb8448"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_14_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_14_2.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "554499bb65a080a41c2d248dd347ea491c0c2497d19c73d48fa87f6048b96e8f"
+    },
+    {
+      "module": "NI2007CaseSliceR_0_16_11",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_16_11.lean",
+      "kind": "kernel_slice",
+      "status": "kernel_checked",
+      "sha256": "b80ba6094605f548d84ffd656cd12292394b3da7e818ad2a455913b7a4e1d072"
+    },
+    {
+      "module": "NI2007CaseMergeR_0",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0.lean",
+      "kind": "merge",
+      "status": "kernel_checked",
+      "sha256": "bbcad97e926251f86c38185c40b7b6e05ffd9a141ad4594f76ef8f7434f36a8f"
+    },
+    {
+      "module": "NI2007CaseLiftR_0",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0.lean",
+      "kind": "expansion",
+      "status": "kernel_checked",
+      "sha256": "ec6cf1e2dbec1f2c25fe123a9cdc7e1deed8cc372162257a9fd1f3596adcb6a8"
+    },
+    {
+      "module": "NI2007CaseMergeR",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR.lean",
+      "kind": "merge",
+      "status": "kernel_checked",
+      "sha256": "4e992508292dddfc817281839b0674cd5178444fd89edc1fa42fccc50fa54135"
+    },
+    {
+      "module": "NI2007CaseAll",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseAll.lean",
+      "kind": "final",
+      "status": "compile_failed",
+      "sha256": "27d9a8e9834e1f62d0430a434c1006e840a07f30d5633deb2489de974c3d3d6c"
+    }
+  ],
+  "kernel_slices": [
+    {
+      "path": [
+        0,
+        0
+      ],
+      "start": 0,
+      "count": 6,
+      "k": 9,
+      "calls": 630,
+      "candidates": 17325,
+      "module": "NI2007CaseSliceR_0_0_0_6"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "start": 6,
+      "count": 20,
+      "k": 9,
+      "calls": 586,
+      "candidates": 15263,
+      "module": "NI2007CaseSliceR_0_0_6_20"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 1,
+      "count": 2,
+      "k": 10,
+      "calls": 595,
+      "candidates": 14758,
+      "module": "NI2007CaseSliceR_0_1_2"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 3,
+      "count": 1,
+      "k": 10,
+      "calls": 522,
+      "candidates": 15289,
+      "module": "NI2007CaseSliceR_0_3_1"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 4,
+      "count": 4,
+      "k": 10,
+      "calls": 678,
+      "candidates": 16997,
+      "module": "NI2007CaseSliceR_0_4_4"
+    },
+    {
+      "path": [
+        0,
+        8
+      ],
+      "start": 0,
+      "count": 8,
+      "k": 9,
+      "calls": 727,
+      "candidates": 19623,
+      "module": "NI2007CaseSliceR_0_8_0_8"
+    },
+    {
+      "path": [
+        0,
+        8
+      ],
+      "start": 8,
+      "count": 16,
+      "k": 9,
+      "calls": 247,
+      "candidates": 7049,
+      "module": "NI2007CaseSliceR_0_8_8_16"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 9,
+      "count": 1,
+      "k": 10,
+      "calls": 661,
+      "candidates": 12332,
+      "module": "NI2007CaseSliceR_0_9_1"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 10,
+      "count": 4,
+      "k": 10,
+      "calls": 388,
+      "candidates": 10303,
+      "module": "NI2007CaseSliceR_0_10_4"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 14,
+      "count": 2,
+      "k": 10,
+      "calls": 635,
+      "candidates": 15607,
+      "module": "NI2007CaseSliceR_0_14_2"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 16,
+      "count": 11,
+      "k": 10,
+      "calls": 517,
+      "candidates": 12241,
+      "module": "NI2007CaseSliceR_0_16_11"
+    }
+  ],
+  "pending": [],
+  "notes": [
+    "All coverage uses actual Lean rootsNI/kidsN lists.",
+    "Native profiles affect scheduling only.",
+    "No numerical compilation was launched.",
+    "lowerBound retains explicit lane-certificate premises."
+  ]
+}

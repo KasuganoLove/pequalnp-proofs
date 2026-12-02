@@ -220,7 +220,8 @@ set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem runNodeN_main : runNodeN true CELL_FULL 13 1 lanes = true := by
   rw [runNodeN_eq_tagged]
-  exact Bool.and_eq_true.mpr ⟨checkNode_main, roots_refuted⟩
+  simp only [Bool.and_eq_true]
+  exact ⟨checkNode_main, roots_refuted⟩
 """
         return self.emit("All", [base, *imports], body, "final_merge")
 

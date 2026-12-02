@@ -1,0 +1,182 @@
+[
+  {
+    "module": "NI2007CaseBase",
+    "source_sha256": "0868e7cb2d1e7f856311e9a2f10dc96589b2584b2fc258f80fc8de0721ce22a9",
+    "exit_code": 0,
+    "seconds": 7.392668043999947,
+    "cpu_user": 4.158104,
+    "cpu_system": 2.28165,
+    "maxrss_kib_cumulative": 2913672
+  },
+  {
+    "module": "NI2007CaseSliceR_0_0_0_6",
+    "source_sha256": "467d36d203f7286b6ec57533fe60dbe3b8a8b2f450ac8092b7e80dc8b95d01e4",
+    "exit_code": 0,
+    "seconds": 9.936842193999837,
+    "cpu_user": 8.24104,
+    "cpu_system": 1.7006360000000003,
+    "maxrss_kib_cumulative": 3542716
+  },
+  {
+    "module": "NI2007CaseSliceR_0_0_6_20",
+    "source_sha256": "97ac2606edb38b773982aa46f8e552d0ec7b493938581bf7ebd80383a3ee1562",
+    "exit_code": 0,
+    "seconds": 9.472061456999654,
+    "cpu_user": 7.765537000000002,
+    "cpu_system": 1.6818489999999997,
+    "maxrss_kib_cumulative": 3591040
+  },
+  {
+    "module": "NI2007CaseMergeR_0_0",
+    "source_sha256": "5ea2bde7cf1646803d36740b1b5bf47dfe9203d858e9126e2c494c9f41a46ddc",
+    "exit_code": 0,
+    "seconds": 3.7827660420007305,
+    "cpu_user": 2.583518999999999,
+    "cpu_system": 1.191808,
+    "maxrss_kib_cumulative": 3591040
+  },
+  {
+    "module": "NI2007CaseLiftR_0_0",
+    "source_sha256": "f6016d559b8880ce119292ab69bb8bdcbe48a19b75f889315542b44ceefa7d03",
+    "exit_code": 0,
+    "seconds": 3.1875255149989243,
+    "cpu_user": 2.033528999999998,
+    "cpu_system": 1.1501549999999998,
+    "maxrss_kib_cumulative": 3591040
+  },
+  {
+    "module": "NI2007CaseSliceR_0_1_2",
+    "source_sha256": "307e28957d15b389d3be09898fb64b395f016ebb396bf78b9c1128918d62db45",
+    "exit_code": 0,
+    "seconds": 7.574729091000336,
+    "cpu_user": 6.4661100000000005,
+    "cpu_system": 1.0935769999999998,
+    "maxrss_kib_cumulative": 3591040
+  },
+  {
+    "module": "NI2007CaseSliceR_0_3_1",
+    "source_sha256": "8cde0282013c83843358d01cef2a47f79be33a5f9962ec294119d988dcbcd8a0",
+    "exit_code": 0,
+    "seconds": 6.680172426998979,
+    "cpu_user": 5.537226,
+    "cpu_system": 1.1202959999999997,
+    "maxrss_kib_cumulative": 3591040
+  },
+  {
+    "module": "NI2007CaseSliceR_0_4_4",
+    "source_sha256": "2c32985199f8f118f4aae2c3574be070374da6943488c7ed7b8dc61901fdfc0e",
+    "exit_code": 0,
+    "seconds": 8.117376077001609,
+    "cpu_user": 6.877817,
+    "cpu_system": 1.2056830000000005,
+    "maxrss_kib_cumulative": 3591040
+  },
+  {
+    "module": "NI2007CaseSliceR_0_8_0_8",
+    "source_sha256": "f01aeeb96e445d2dd66bea26c00381b317f933f32a4cc648ed004218b628abb3",
+    "exit_code": 0,
+    "seconds": 8.771237052000288,
+    "cpu_user": 7.395142999999997,
+    "cpu_system": 1.3753080000000004,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseSliceR_0_8_8_16",
+    "source_sha256": "2c1facf05088dc39d3ea6dbd94025e314b6b8e826e7d2da0c63ed3b3b660df7d",
+    "exit_code": 0,
+    "seconds": 5.189893291999397,
+    "cpu_user": 4.051499,
+    "cpu_system": 1.1196970000000004,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseMergeR_0_8",
+    "source_sha256": "19d06275e7b19c6310ec60d74e150bcd55630243dabbdae913a938ab836a9d3f",
+    "exit_code": 0,
+    "seconds": 3.1112537360004353,
+    "cpu_user": 2.0648100000000014,
+    "cpu_system": 1.0381429999999998,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseLiftR_0_8",
+    "source_sha256": "afde30d9e520d692152f754611b65104e4ebe2eb78246d8fd22c234f00faf531",
+    "exit_code": 0,
+    "seconds": 2.877384499999607,
+    "cpu_user": 1.9346010000000007,
+    "cpu_system": 0.927484999999999,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseSliceR_0_9_1",
+    "source_sha256": "5780ff7ec555773c880a8b58047734e23745571ad034717aed9998cb00135c7f",
+    "exit_code": 0,
+    "seconds": 6.750351254999259,
+    "cpu_user": 5.761420000000008,
+    "cpu_system": 0.9600229999999996,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseSliceR_0_10_4",
+    "source_sha256": "4ff418d9cc9f7f56b13f7d758488819c44bd5ae4b4db013e69d165fd9dcb8448",
+    "exit_code": 0,
+    "seconds": 6.209448756000711,
+    "cpu_user": 5.145966999999999,
+    "cpu_system": 1.0405599999999993,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseSliceR_0_14_2",
+    "source_sha256": "554499bb65a080a41c2d248dd347ea491c0c2497d19c73d48fa87f6048b96e8f",
+    "exit_code": 0,
+    "seconds": 8.693715163999514,
+    "cpu_user": 7.2671239999999955,
+    "cpu_system": 1.4064180000000022,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseSliceR_0_16_11",
+    "source_sha256": "b80ba6094605f548d84ffd656cd12292394b3da7e818ad2a455913b7a4e1d072",
+    "exit_code": 0,
+    "seconds": 8.309127384000021,
+    "cpu_user": 6.920641000000003,
+    "cpu_system": 1.3599069999999998,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseMergeR_0",
+    "source_sha256": "bbcad97e926251f86c38185c40b7b6e05ffd9a141ad4594f76ef8f7434f36a8f",
+    "exit_code": 0,
+    "seconds": 5.587468509000246,
+    "cpu_user": 3.9291359999999997,
+    "cpu_system": 1.6260459999999988,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseLiftR_0",
+    "source_sha256": "ec6cf1e2dbec1f2c25fe123a9cdc7e1deed8cc372162257a9fd1f3596adcb6a8",
+    "exit_code": 0,
+    "seconds": 3.7380942889994913,
+    "cpu_user": 2.6304719999999975,
+    "cpu_system": 1.0944990000000026,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseMergeR",
+    "source_sha256": "4e992508292dddfc817281839b0674cd5178444fd89edc1fa42fccc50fa54135",
+    "exit_code": 0,
+    "seconds": 3.458256997000717,
+    "cpu_user": 2.3370529999999974,
+    "cpu_system": 1.1949589999999972,
+    "maxrss_kib_cumulative": 3651728
+  },
+  {
+    "module": "NI2007CaseAll",
+    "source_sha256": "27d9a8e9834e1f62d0430a434c1006e840a07f30d5633deb2489de974c3d3d6c",
+    "exit_code": 1,
+    "seconds": 4.0714600939991215,
+    "cpu_user": 2.5078110000000002,
+    "cpu_system": 1.564033,
+    "maxrss_kib_cumulative": 3004124
+  }
+]

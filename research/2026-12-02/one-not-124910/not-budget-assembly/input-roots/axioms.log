@@ -1,0 +1,28 @@
+PEqualNP.Outside.V_meta_124910__k14_aux.exact14_of_input_refutations
+  (hInputs :
+    ∀ I ∈ PEqualNP.Outside.V_meta_124910__k14_aux.RootProjection.mainInputSets,
+      PEqualNP.Outside.V_meta_124910__k14_aux.RootProjection.RefutesInputN I
+        PEqualNP.Outside.V_meta_124910__k14_aux.Base.CELL_FULL 13 1) :
+  (∃ C,
+      PEqualNP.MetaComplexity.FanInTwo C ∧
+        PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧
+          PEqualNP.NotBracket.notCount C ≤ 1 ∧
+            C.size ≤ 14 ∧ PEqualNP.Represents.Represents (fun i j => Nat.testBit 13341038215 (6 * ↑i + ↑j)) C) ∧
+    ∀ (C : PEqualNP.CircuitLowerBounds.Circuit),
+      PEqualNP.MetaComplexity.FanInTwo C →
+        PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C →
+          PEqualNP.NotBracket.notCount C ≤ 1 →
+            PEqualNP.Represents.Represents (fun i j => Nat.testBit 13341038215 (6 * ↑i + ↑j)) C → 14 ≤ C.size
+'PEqualNP.Outside.V_meta_124910__k14_aux.exact14_of_input_refutations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.V_meta_124910__k14_aux.Search.prove_nodeNI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.V_meta_124910__k14_aux.Search.buildN_refuted_of_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.V_meta_124910__k14_aux.RootProjection.main_refuted_of_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.V_meta_124910__k14_aux.Budget.liveTrace_proj_submatN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

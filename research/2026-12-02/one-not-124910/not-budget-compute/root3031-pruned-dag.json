@@ -1,0 +1,604 @@
+{
+  "status": "frozen_pruned_native_DAG_not_yet_Lean",
+  "available_input_mask": 3031,
+  "target_M": 31146235741,
+  "target_K": 10,
+  "budget": 1,
+  "main": {
+    "I": 3031,
+    "M": 31146235741,
+    "target": 12888053253,
+    "K": 10,
+    "budget": 1,
+    "lanes": [
+      {
+        "M": 7722845,
+        "lower": 11,
+        "id": "root3031_I3031_7722845_k10"
+      }
+    ],
+    "dependencies": [
+      "root3031_I3031_7722845_k10"
+    ],
+    "native_receipt": {
+      "cell": 31146235741,
+      "allowed_input_mask": 3031,
+      "K": 10,
+      "budget": 1,
+      "strongZero": true,
+      "found": false,
+      "timeout": false,
+      "seconds": 2.1322e-05,
+      "roots": 0,
+      "roots_visited": 0,
+      "roots_tested": 0,
+      "root_filter": 0,
+      "calls": 0,
+      "candidates": 0,
+      "memo_hits": 0,
+      "memo_size": 0,
+      "exact_lane_start": -1,
+      "exact_cache_size": 0,
+      "guard": 0,
+      "binit": 0,
+      "calls_by_k": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gates": []
+    },
+    "native_calls": 0,
+    "native_candidates": 0,
+    "native_roots": 0
+  },
+  "new_nodes": [
+    {
+      "id": "root3031_I3031_5244160_k3",
+      "I": 3031,
+      "available_input_mask": 3031,
+      "M": 5244160,
+      "target": 1049600,
+      "K": 3,
+      "budget": 1,
+      "strongZero": true,
+      "lanes": [],
+      "dependencies": [],
+      "native_calls": 1,
+      "native_candidates": 4,
+      "native_roots": 1,
+      "numeric_proof_status": "native_only",
+      "native_receipt": {
+        "cell": 5244160,
+        "allowed_input_mask": 3031,
+        "K": 3,
+        "budget": 1,
+        "strongZero": true,
+        "found": false,
+        "timeout": false,
+        "seconds": 2.6125e-05,
+        "roots": 1,
+        "roots_visited": 1,
+        "roots_tested": 1,
+        "root_filter": 0,
+        "calls": 1,
+        "candidates": 4,
+        "memo_hits": 0,
+        "memo_size": 0,
+        "exact_lane_start": -1,
+        "exact_cache_size": 0,
+        "guard": 0,
+        "binit": 0,
+        "calls_by_k": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "gates": [],
+        "M": 5244160,
+        "requested_K": 3,
+        "available_input_mask": 3031,
+        "lane_ids": [],
+        "lanes": [],
+        "wall_seconds": 0.002024757000981481,
+        "command": [
+          "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/budget_search_allowed_wide",
+          "5244160",
+          "3",
+          "1",
+          "1",
+          "0.25",
+          "0"
+        ],
+        "exit_code": 0,
+        "candidate_ordinal": 89
+      }
+    },
+    {
+      "id": "root3031_I3031_5326080_k4",
+      "I": 3031,
+      "available_input_mask": 3031,
+      "M": 5326080,
+      "target": 1049600,
+      "K": 4,
+      "budget": 1,
+      "strongZero": true,
+      "lanes": [
+        {
+          "M": 5244160,
+          "lower": 4,
+          "id": "root3031_I3031_5244160_k3"
+        }
+      ],
+      "dependencies": [
+        "root3031_I3031_5244160_k3"
+      ],
+      "native_calls": 0,
+      "native_candidates": 0,
+      "native_roots": 0,
+      "numeric_proof_status": "native_only",
+      "native_receipt": {
+        "cell": 5326080,
+        "allowed_input_mask": 3031,
+        "K": 4,
+        "budget": 1,
+        "strongZero": true,
+        "found": false,
+        "timeout": false,
+        "seconds": 4.7929e-05,
+        "roots": 0,
+        "roots_visited": 0,
+        "roots_tested": 0,
+        "root_filter": 0,
+        "calls": 0,
+        "candidates": 0,
+        "memo_hits": 0,
+        "memo_size": 0,
+        "exact_lane_start": -1,
+        "exact_cache_size": 0,
+        "guard": 0,
+        "binit": 0,
+        "calls_by_k": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gates": [],
+        "M": 5326080,
+        "requested_K": 4,
+        "available_input_mask": 3031,
+        "lane_ids": [
+          "root3031_I3031_5244160_k3"
+        ],
+        "lanes": [
+          {
+            "M": 5244160,
+            "lower": 4,
+            "id": "root3031_I3031_5244160_k3"
+          }
+        ],
+        "wall_seconds": 0.002969808998386725,
+        "command": [
+          "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/budget_search_allowed_wide",
+          "5326080",
+          "4",
+          "1",
+          "1",
+          "0.25",
+          "0",
+          "5244160:4"
+        ],
+        "exit_code": 0,
+        "candidate_ordinal": 170
+      }
+    },
+    {
+      "id": "root3031_I3031_5506389_k6",
+      "I": 3031,
+      "available_input_mask": 3031,
+      "M": 5506389,
+      "target": 1049605,
+      "K": 6,
+      "budget": 1,
+      "strongZero": true,
+      "lanes": [
+        {
+          "M": 5244160,
+          "lower": 4,
+          "id": "root3031_I3031_5244160_k3"
+        }
+      ],
+      "dependencies": [
+        "root3031_I3031_5244160_k3"
+      ],
+      "native_calls": 7,
+      "native_candidates": 73,
+      "native_roots": 1,
+      "numeric_proof_status": "native_only",
+      "native_receipt": {
+        "cell": 5506389,
+        "allowed_input_mask": 3031,
+        "K": 6,
+        "budget": 1,
+        "strongZero": true,
+        "found": false,
+        "timeout": false,
+        "seconds": 5.6793e-05,
+        "roots": 1,
+        "roots_visited": 1,
+        "roots_tested": 1,
+        "root_filter": 0,
+        "calls": 7,
+        "candidates": 73,
+        "memo_hits": 0,
+        "memo_size": 0,
+        "exact_lane_start": -1,
+        "exact_cache_size": 0,
+        "guard": 0,
+        "binit": 0,
+        "calls_by_k": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          5,
+          1
+        ],
+        "gates": []
+      }
+    },
+    {
+      "id": "root3031_I3031_5592384_k7",
+      "I": 3031,
+      "available_input_mask": 3031,
+      "M": 5592384,
+      "target": 1053696,
+      "K": 7,
+      "budget": 1,
+      "strongZero": true,
+      "lanes": [
+        {
+          "M": 5244160,
+          "lower": 4,
+          "id": "root3031_I3031_5244160_k3"
+        }
+      ],
+      "dependencies": [
+        "root3031_I3031_5244160_k3"
+      ],
+      "native_calls": 61,
+      "native_candidates": 548,
+      "native_roots": 1,
+      "numeric_proof_status": "native_only",
+      "native_receipt": {
+        "cell": 5592384,
+        "allowed_input_mask": 3031,
+        "K": 7,
+        "budget": 1,
+        "strongZero": true,
+        "found": false,
+        "timeout": false,
+        "seconds": 0.000197908,
+        "roots": 1,
+        "roots_visited": 1,
+        "roots_tested": 1,
+        "root_filter": 0,
+        "calls": 61,
+        "candidates": 548,
+        "memo_hits": 0,
+        "memo_size": 0,
+        "exact_lane_start": -1,
+        "exact_cache_size": 0,
+        "guard": 0,
+        "binit": 0,
+        "calls_by_k": [
+          0,
+          0,
+          0,
+          2,
+          8,
+          32,
+          18,
+          1
+        ],
+        "gates": []
+      }
+    },
+    {
+      "id": "root3031_I3031_6657600_k5",
+      "I": 3031,
+      "available_input_mask": 3031,
+      "M": 6657600,
+      "target": 2102784,
+      "K": 5,
+      "budget": 1,
+      "strongZero": true,
+      "lanes": [],
+      "dependencies": [],
+      "native_calls": 2,
+      "native_candidates": 25,
+      "native_roots": 1,
+      "numeric_proof_status": "native_only",
+      "native_receipt": {
+        "cell": 6657600,
+        "allowed_input_mask": 3031,
+        "K": 5,
+        "budget": 1,
+        "strongZero": true,
+        "found": false,
+        "timeout": false,
+        "seconds": 4.3751e-05,
+        "roots": 1,
+        "roots_visited": 1,
+        "roots_tested": 1,
+        "root_filter": 0,
+        "calls": 2,
+        "candidates": 25,
+        "memo_hits": 0,
+        "memo_size": 0,
+        "exact_lane_start": -1,
+        "exact_cache_size": 0,
+        "guard": 0,
+        "binit": 0,
+        "calls_by_k": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "gates": []
+      }
+    },
+    {
+      "id": "root3031_I3031_7604061_k8",
+      "I": 3031,
+      "available_input_mask": 3031,
+      "M": 7604061,
+      "target": 3147269,
+      "K": 8,
+      "budget": 1,
+      "strongZero": true,
+      "lanes": [
+        {
+          "M": 5244160,
+          "lower": 4,
+          "id": "root3031_I3031_5244160_k3"
+        },
+        {
+          "M": 6555225,
+          "lower": 6,
+          "id": "mirror_sub_149"
+        },
+        {
+          "M": 5506389,
+          "lower": 7,
+          "id": "root3031_I3031_5506389_k6"
+        }
+      ],
+      "dependencies": [
+        "root3031_I3031_5244160_k3",
+        "mirror_sub_149",
+        "root3031_I3031_5506389_k6"
+      ],
+      "native_calls": 215,
+      "native_candidates": 2862,
+      "native_roots": 1,
+      "numeric_proof_status": "native_only",
+      "native_receipt": {
+        "cell": 7604061,
+        "allowed_input_mask": 3031,
+        "K": 8,
+        "budget": 1,
+        "strongZero": true,
+        "found": false,
+        "timeout": false,
+        "seconds": 0.000981207,
+        "roots": 1,
+        "roots_visited": 1,
+        "roots_tested": 1,
+        "root_filter": 0,
+        "calls": 215,
+        "candidates": 2862,
+        "memo_hits": 0,
+        "memo_size": 0,
+        "exact_lane_start": -1,
+        "exact_cache_size": 0,
+        "guard": 0,
+        "binit": 0,
+        "calls_by_k": [
+          0,
+          0,
+          0,
+          0,
+          10,
+          78,
+          105,
+          21,
+          1
+        ],
+        "gates": []
+      }
+    },
+    {
+      "id": "root3031_I3031_7720989_k7",
+      "I": 3031,
+      "available_input_mask": 3031,
+      "M": 7720989,
+      "target": 3149829,
+      "K": 7,
+      "budget": 1,
+      "strongZero": true,
+      "lanes": [],
+      "dependencies": [],
+      "native_calls": 55,
+      "native_candidates": 1081,
+      "native_roots": 1,
+      "numeric_proof_status": "native_only",
+      "native_receipt": {
+        "cell": 7720989,
+        "allowed_input_mask": 3031,
+        "K": 7,
+        "budget": 1,
+        "strongZero": true,
+        "found": false,
+        "timeout": false,
+        "seconds": 0.000288896,
+        "roots": 1,
+        "roots_visited": 1,
+        "roots_tested": 1,
+        "root_filter": 0,
+        "calls": 55,
+        "candidates": 1081,
+        "memo_hits": 0,
+        "memo_size": 0,
+        "exact_lane_start": -1,
+        "exact_cache_size": 0,
+        "guard": 0,
+        "binit": 0,
+        "calls_by_k": [
+          0,
+          0,
+          0,
+          6,
+          9,
+          21,
+          18,
+          1
+        ],
+        "gates": []
+      }
+    },
+    {
+      "id": "root3031_I3031_7722845_k10",
+      "I": 3031,
+      "available_input_mask": 3031,
+      "M": 7722845,
+      "target": 3151365,
+      "K": 10,
+      "budget": 1,
+      "strongZero": true,
+      "lanes": [
+        {
+          "M": 5326080,
+          "lower": 5,
+          "id": "root3031_I3031_5326080_k4"
+        },
+        {
+          "M": 6555225,
+          "lower": 6,
+          "id": "mirror_sub_149"
+        },
+        {
+          "M": 6657600,
+          "lower": 6,
+          "id": "root3031_I3031_6657600_k5"
+        },
+        {
+          "M": 7341852,
+          "lower": 6,
+          "id": "mirror_sub_148"
+        },
+        {
+          "M": 5592384,
+          "lower": 8,
+          "id": "root3031_I3031_5592384_k7"
+        },
+        {
+          "M": 7720989,
+          "lower": 8,
+          "id": "root3031_I3031_7720989_k7"
+        },
+        {
+          "M": 7604061,
+          "lower": 9,
+          "id": "root3031_I3031_7604061_k8"
+        }
+      ],
+      "dependencies": [
+        "root3031_I3031_5326080_k4",
+        "mirror_sub_149",
+        "root3031_I3031_6657600_k5",
+        "mirror_sub_148",
+        "root3031_I3031_5592384_k7",
+        "root3031_I3031_7720989_k7",
+        "root3031_I3031_7604061_k8"
+      ],
+      "native_calls": 1631,
+      "native_candidates": 32121,
+      "native_roots": 1,
+      "numeric_proof_status": "native_only",
+      "native_receipt": {
+        "cell": 7722845,
+        "allowed_input_mask": 3031,
+        "K": 10,
+        "budget": 1,
+        "strongZero": true,
+        "found": false,
+        "timeout": false,
+        "seconds": 0.00721856,
+        "roots": 1,
+        "roots_visited": 1,
+        "roots_tested": 1,
+        "root_filter": 0,
+        "calls": 1631,
+        "candidates": 32121,
+        "memo_hits": 0,
+        "memo_size": 0,
+        "exact_lane_start": -1,
+        "exact_cache_size": 0,
+        "guard": 0,
+        "binit": 0,
+        "calls_by_k": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          119,
+          619,
+          688,
+          182,
+          18,
+          1
+        ],
+        "gates": []
+      }
+    }
+  ],
+  "checked_global_refs": [
+    {
+      "M": 7341852,
+      "lower": 6,
+      "source": "sub_148",
+      "mirrored": true,
+      "id": "mirror_sub_148",
+      "kind": "checked_global"
+    },
+    {
+      "M": 6555225,
+      "lower": 6,
+      "source": "sub_149",
+      "mirrored": true,
+      "id": "mirror_sub_149",
+      "kind": "checked_global"
+    }
+  ],
+  "pending_pruning": [],
+  "prune_seconds": 2.232657344000472,
+  "prune_trials": 76,
+  "total_new_calls": 1972
+}

@@ -1,0 +1,364 @@
+{
+  "status": "native transport equalities verified; Lean by decide still required",
+  "source_id": "env_I2007_766771245_k8",
+  "source_manifest": "env-pruned-restricted-dag.json",
+  "transports": [
+    {
+      "swaps": [
+        [
+          11,
+          29
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          7,
+          24
+        ],
+        [
+          19,
+          26
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          7,
+          20
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "row_map": [
+        0,
+        3,
+        1,
+        4,
+        2,
+        5
+      ],
+      "column_map": [
+        1,
+        2,
+        0,
+        3,
+        4,
+        5
+      ],
+      "av_source": [
+        46,
+        524418,
+        1048836,
+        2097672,
+        12058624
+      ],
+      "av_target": [
+        45,
+        17039361,
+        68157444,
+        136314888,
+        754974720
+      ],
+      "mapped_av": [
+        45,
+        17039361,
+        68157444,
+        136314888,
+        754974720
+      ],
+      "av_equal": true,
+      "id": "six-projection-0",
+      "M": 12061614,
+      "I": 2045,
+      "K": 8,
+      "budget": 1,
+      "to_M": 766771245,
+      "to_I": 2007,
+      "source_id": "env_I2007_766771245_k8"
+    },
+    {
+      "swaps": [
+        [
+          23,
+          29
+        ],
+        [
+          21,
+          27
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          18,
+          26
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "row_map": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5
+      ],
+      "column_map": [
+        2,
+        1,
+        0,
+        3,
+        4,
+        5
+      ],
+      "av_source": [
+        45,
+        11796480,
+        17039361,
+        68157444,
+        136314888
+      ],
+      "av_target": [
+        45,
+        17039361,
+        68157444,
+        136314888,
+        754974720
+      ],
+      "mapped_av": [
+        45,
+        17039361,
+        68157444,
+        136314888,
+        754974720
+      ],
+      "av_equal": true,
+      "id": "six-projection-1",
+      "M": 766771245,
+      "I": 2031,
+      "K": 8,
+      "budget": 1,
+      "to_M": 766771245,
+      "to_I": 2007,
+      "source_id": "env_I2007_766771245_k8"
+    },
+    {
+      "swaps": [
+        [
+          18,
+          19
+        ],
+        [
+          11,
+          29
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          8,
+          26
+        ],
+        [
+          7,
+          24
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "row_map": [
+        0,
+        4,
+        1,
+        3,
+        2,
+        5
+      ],
+      "column_map": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "av_source": [
+        46,
+        2944,
+        524418,
+        1048836,
+        2097672
+      ],
+      "av_target": [
+        45,
+        17039361,
+        68157444,
+        136314888,
+        754974720
+      ],
+      "mapped_av": [
+        45,
+        17039361,
+        68157444,
+        136314888,
+        754974720
+      ],
+      "av_equal": true,
+      "id": "six-projection-2",
+      "M": 12061614,
+      "I": 2039,
+      "K": 8,
+      "budget": 1,
+      "to_M": 766771245,
+      "to_I": 2007,
+      "source_id": "env_I2007_766771245_k8"
+    },
+    {
+      "swaps": [
+        [
+          24,
+          27
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          0,
+          21
+        ]
+      ],
+      "row_map": [
+        3,
+        1,
+        2,
+        0,
+        4,
+        5
+      ],
+      "column_map": [
+        3,
+        1,
+        2,
+        0,
+        4,
+        5
+      ],
+      "av_source": [
+        11796480,
+        17039361,
+        68157444,
+        136314888,
+        754974720
+      ],
+      "av_target": [
+        45,
+        17039361,
+        68157444,
+        136314888,
+        754974720
+      ],
+      "mapped_av": [
+        45,
+        17039361,
+        68157444,
+        136314888,
+        754974720
+      ],
+      "av_equal": true,
+      "id": "six-projection-3",
+      "M": 766771245,
+      "I": 2046,
+      "K": 8,
+      "budget": 1,
+      "to_M": 766771245,
+      "to_I": 2007,
+      "source_id": "env_I2007_766771245_k8"
+    }
+  ],
+  "root_projection_mapping": [
+    {
+      "original_input_mask": 991,
+      "root_index": 6,
+      "pending": true,
+      "attempts": 250,
+      "direct_root_calls": 13735
+    },
+    {
+      "original_input_mask": 987,
+      "root_index": 3,
+      "pending": true,
+      "attempts": 250,
+      "direct_root_calls": 4298
+    },
+    {
+      "original_input_mask": 989,
+      "root_index": 4,
+      "certificate_id": "six-projection-0",
+      "M": 12061614,
+      "needed_K": 8,
+      "calls": 556
+    },
+    {
+      "original_input_mask": 975,
+      "root_index": 1,
+      "certificate_id": "six-projection-1",
+      "M": 766771245,
+      "needed_K": 8,
+      "calls": 541
+    },
+    {
+      "original_input_mask": 983,
+      "root_index": 2,
+      "certificate_id": "six-projection-2",
+      "M": 12061614,
+      "needed_K": 8,
+      "calls": 541
+    },
+    {
+      "original_input_mask": 990,
+      "root_index": 5,
+      "certificate_id": "six-projection-3",
+      "M": 766771245,
+      "needed_K": 8,
+      "calls": 591
+    }
+  ],
+  "remaining_direct_roots": [
+    3,
+    6
+  ],
+  "remaining_direct_calls": 18033
+}
