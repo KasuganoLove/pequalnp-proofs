@@ -1,0 +1,49 @@
+{
+  "equal_only": {
+    "original_nodes": 357,
+    "retained_nodes": 350,
+    "aliases": 7,
+    "original_calls": 27909,
+    "retained_calls": 27786,
+    "saved_calls": 123,
+    "saved_calls_fraction": 0.004407180479415242,
+    "original_candidates": 570581,
+    "retained_candidates": 569085,
+    "saved_candidates": 1496,
+    "saved_candidates_fraction": 0.0026218889167357482
+  },
+  "subset_cover": {
+    "original_nodes": 357,
+    "retained_nodes": 288,
+    "aliases": 69,
+    "original_calls": 27909,
+    "retained_calls": 26945,
+    "saved_calls": 964,
+    "saved_calls_fraction": 0.0345408291232219,
+    "original_candidates": 570581,
+    "retained_candidates": 555398,
+    "saved_candidates": 15183,
+    "saved_candidates_fraction": 0.026609718865507264
+  },
+  "subset_cover_and_closure": {
+    "original_nodes": 357,
+    "retained_nodes": 287,
+    "aliases": 69,
+    "original_calls": 27909,
+    "retained_calls": 26942,
+    "saved_calls": 967,
+    "saved_calls_fraction": 0.0346483213300369,
+    "original_candidates": 570581,
+    "retained_candidates": 555376,
+    "saved_candidates": 15205,
+    "saved_candidates_fraction": 0.02664827605545926
+  },
+  "status": "completed_analysis_not_applied_due_small_gain",
+  "total_numerical_calls": 90397,
+  "total_numerical_candidates": 2333106,
+  "saved_total_call_fraction": 0.01069725765235572,
+  "saved_total_candidate_fraction": 0.006517063519617197,
+  "source_memberships_and_build_hashes_validated": true,
+  "no_Lean_run": true,
+  "no_existing_proof_source_changed": true
+}

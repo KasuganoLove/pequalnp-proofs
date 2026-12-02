@@ -1,0 +1,4 @@
+STAGE module-data constants=48
+STAGE base-imported
+STAGE replay constants=48
+REPLAY module=I3927PrecomputeB constants=48 milliseconds=14939

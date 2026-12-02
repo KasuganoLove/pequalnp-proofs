@@ -1,0 +1,150 @@
+{
+  "status": "kernel_checked_complete",
+  "I": 2007,
+  "M": 33814345695,
+  "K": 12,
+  "budget": 1,
+  "lanes": [
+    [
+      6442451334,
+      5
+    ],
+    [
+      6543114246,
+      5
+    ],
+    [
+      10737418890,
+      5
+    ],
+    [
+      10905190410,
+      5
+    ],
+    [
+      15036055566,
+      5
+    ],
+    [
+      15036056448,
+      5
+    ],
+    [
+      15270936576,
+      5
+    ],
+    [
+      11995755200,
+      7
+    ],
+    [
+      20401173715,
+      7
+    ],
+    [
+      3993615,
+      8
+    ],
+    [
+      119275975,
+      8
+    ],
+    [
+      119304199,
+      8
+    ],
+    [
+      187478027,
+      8
+    ],
+    [
+      255591360,
+      8
+    ],
+    [
+      255651840,
+      8
+    ],
+    [
+      7633662400,
+      9
+    ],
+    [
+      24696157655,
+      9
+    ],
+    [
+      33294251999,
+      11
+    ],
+    [
+      494262109,
+      12
+    ]
+  ],
+  "native_calls": 15775,
+  "native_candidates": 402678,
+  "native_roots": 1,
+  "modules": 51,
+  "kernel_slices": 30,
+  "bundle": {
+    "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainBundle.lean",
+    "sha256": "9f99945bae781be19c3880b9aacab5a8f40eb09b32db56ed232835d69005293f",
+    "bytes": 35524
+  },
+  "final": {
+    "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainFinal.lean",
+    "sha256": "fe1de4374057244a1a40f388d8fb696e0becb8e98e63f3193c62e49116f48a42",
+    "bytes": 972
+  },
+  "export": "PEqualNP.Research.RestrictedI2007Col5.ni_main",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "modules_checked": [
+    {
+      "module": "Root4055MainBundle",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainBundle.lean",
+      "sha256": "9f99945bae781be19c3880b9aacab5a8f40eb09b32db56ed232835d69005293f",
+      "bytes": 35524,
+      "compile": {
+        "module": "Root4055MainBundle",
+        "exit_code": 0,
+        "seconds": 163.5314177220007,
+        "cpu_user": 143.018644,
+        "cpu_system": 16.51279,
+        "maxrss_kib": 3758088
+      }
+    },
+    {
+      "module": "Root4055MainFinal",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainFinal.lean",
+      "sha256": "fe1de4374057244a1a40f388d8fb696e0becb8e98e63f3193c62e49116f48a42",
+      "bytes": 972,
+      "compile": {
+        "module": "Root4055MainFinal",
+        "exit_code": 0,
+        "seconds": 3.590188195999872,
+        "cpu_user": 1.73618,
+        "cpu_system": 1.481633,
+        "maxrss_kib": 2918252
+      }
+    },
+    {
+      "module": "AuditRoot4055Main",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/AuditRoot4055Main.lean",
+      "sha256": "e4e713cc2cf590e5d32c6fedbfcebe18357074d7da63b932cd986c3172a2742e",
+      "bytes": 85,
+      "compile": {
+        "module": "AuditRoot4055Main",
+        "exit_code": 0,
+        "seconds": 2.9088107320003473,
+        "cpu_user": 1.520775,
+        "cpu_system": 1.391675,
+        "maxrss_kib": 2906792
+      }
+    }
+  ]
+}

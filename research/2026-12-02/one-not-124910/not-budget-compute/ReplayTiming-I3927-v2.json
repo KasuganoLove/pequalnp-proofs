@@ -1,0 +1,9 @@
+{
+  "module": "OfficialRestrictedI3927",
+  "purpose": "research-only individual-module kernel replay timing using one imported base environment",
+  "exit_code": 0,
+  "seconds": 23.82635035900057,
+  "cpu_user": 17.182676999999998,
+  "cpu_system": 5.05637,
+  "maxrss_kib": 6089344
+}

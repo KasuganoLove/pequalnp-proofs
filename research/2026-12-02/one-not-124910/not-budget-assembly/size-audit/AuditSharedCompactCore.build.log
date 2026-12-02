@@ -1,0 +1,9 @@
+'PEqualNP.Outside.V_meta_124910__k14_aux.Search.prove_submatNI' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.V_meta_124910__k14_aux.Search.prove_submatNI_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.V_meta_124910__k14_aux.RootProjection.main_refuted_of_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 from pathlib import Path
 
 import assemble124910_ni as ni
@@ -11,6 +12,8 @@ import compact_sources as compact
 
 ap = argparse.ArgumentParser(description=__doc__)
 ap.add_argument('--extra-root',action='append',default=[])
+ap.add_argument('--official-final',action='store_true',
+                help='Emit the exact official theorem using the assembled checked-certificate lemma')
 args = ap.parse_args()
 A = ni.shared
 P = ni.WORKSPACE / 'pnp-dec2'
@@ -96,8 +99,26 @@ shared_only = prefix+'\n'.join(compact.short_names(body,A.TARGET) for _,body in 
 fully_compact = compact.merge_chunk_scopes(shared_only,['NI2007Case','I2047DirectChunks','Budget95Chunks','Root4055Main'])
 variants = {'FullProposedRaw':raw,'FullProposedShortNames':short,'FullProposedMergedChunks':merged,
             'FullProposedSharedAndInlined':fully_compact}
+core_end = next(i for i,(name,_) in enumerate(compact_rendered)
+                if Path(name).stem == 'RootSmallCertificates')
+core = prefix+'\n'.join(compact.short_names(body,A.TARGET)
+                       for _,body in compact_rendered[:core_end])+suffix
+variants['SharedCompactCore124910'] = core
+if args.official_final:
+    final = (f'\ntheorem {A.MAIN} : {template} :=\n'
+             f'  {A.TARGET}.exact14_of_projection_certificates\n'
+             f'    {A.TARGET}.RootProjection.projection_certificates_checked\n')
+    variants['FinalCompact124910'] = fully_compact+final
 for name,body in variants.items():
     (OUT/(name+'.lean')).write_text(body)
+compliance = {}
+for name in ['SharedCompactCore124910','FullProposedSharedAndInlined']+(['FinalCompact124910'] if args.official_final else []):
+    check = A.compliance(variants[name],row['imports'],name == 'FinalCompact124910')
+    plain = subprocess.run(['python',str(ni.WORKSPACE/'pequalnp-proofs/tools/outside-read.py'),
+                            '--all',str(OUT/(name+'.lean'))],capture_output=True,text=True)
+    check['official_plain_read'] = {'exit_code':plain.returncode,'output':plain.stdout+plain.stderr}
+    check['static_checks_pass'] = check['static_checks_pass'] and plain.returncode == 0
+    compliance[name] = check
 report = {
     'status':'static source assembly only; no kernel claim',
     'roots':roots,'extra_modules_in_dependency_order':[str(p) for p in ordered],
@@ -105,8 +126,9 @@ report = {
     'components':[{'path':name,'bytes':len(body.encode()),'sha256':hashlib.sha256(body.encode()).hexdigest()} for name,body in rendered],
     'compact_components':[{'path':name,'bytes':len(body.encode())} for name,body in compact_rendered],
     'numeric_compaction':compact_metrics,
+    'static_compliance':compliance,
     'variants':{name:{'bytes':len(body.encode()),'headroom':524288-len(body.encode()),'sha256':hashlib.sha256(body.encode()).hexdigest()} for name,body in variants.items()},
-    'remaining_not_included':['official final exact14 theorem wrapper (approximately 1000 bytes)'],
+    'remaining_not_included':[] if args.official_final else ['official final exact14 theorem wrapper (approximately 1000 bytes)'],
 }
 (OUT/'source-size-report.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps({'modules':len(ordered),'variants':report['variants'],'remaining':report['remaining_not_included']},indent=2))

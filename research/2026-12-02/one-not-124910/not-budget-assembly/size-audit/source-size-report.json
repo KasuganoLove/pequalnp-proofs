@@ -1,0 +1,1237 @@
+{
+  "status": "static source assembly only; no kernel claim",
+  "roots": [
+    "RootSmallCertificates",
+    "OfficialRestrictedI3543",
+    "OfficialRestrictedI3927",
+    "EnvRestrictedI2007Case",
+    "I2047CriticalFinal",
+    "Root4055ScopedSubs",
+    "EnvBudget95Bundle",
+    "TenProjectionCertificates",
+    "FinalProjectionCertificates"
+  ],
+  "extra_modules_in_dependency_order": [
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/RootSmallCertificates.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/OfficialRestrictedI3543.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/OfficialRestrictedI3927.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2007ScopedOld137.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvRestrictedI2007Subs.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetExpand.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetInputExpand.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseBase.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_0_0_6.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_0_6_20.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0_0.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0_0.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_1_2.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_3_1.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_4_4.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_8_0_8.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_8_8_16.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0_8.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0_8.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_9_1.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_10_4.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_14_2.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_16_11.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseAll.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvRestrictedI2007Case.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/MixedInputRoots.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetRowSymmetry.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetInputPermutation.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalTransports.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalProjectionBase.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047TopProjection.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalSubs.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047SelectedBundle.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalFinal.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055ScopedSubs.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvBudget95Bundle.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/ProjectionCertificates.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/MainProjectionCertificates.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/TenProjectionCertificates.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainBundle.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainFinal.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/FinalProjectionCertificates.lean"
+  ],
+  "legacy_pruning": {
+    "declarations": {
+      "LaneInv": 476,
+      "laneInv_guard": 1529,
+      "laneInv_binary_step": 10425,
+      "laneInv_unary_step": 4848,
+      "step_kidsL": 35136,
+      "noptF_complete": 2334,
+      "prove_submat": 8590,
+      "prove_node": 318
+    },
+    "removed_bytes_before_remapping": 63656
+  },
+  "components": [
+    {
+      "path": "baseline",
+      "bytes": 169674,
+      "sha256": "5d60741f09976e587e72fea39a22d69c5983326d79b1a6caf6d3fc768c9cde30"
+    },
+    {
+      "path": "not-budget/NotBudget.lean",
+      "bytes": 27247,
+      "sha256": "d707cf4919f4b4707ee7f625a268c99317491aa1e5835b13542b9fdd9bf40ffd"
+    },
+    {
+      "path": "not-budget/ZeroBudget.lean",
+      "bytes": 1776,
+      "sha256": "50cca3e6a845cd53f38c4ead746f26e76c881a3de37d925321907a63e9c85aad"
+    },
+    {
+      "path": "not-budget/NumericalZeroBudget.lean",
+      "bytes": 1584,
+      "sha256": "16052f361a4aaa808cc6a0d3d69e45fafa9115582f083c19a70ba2afdfc05381"
+    },
+    {
+      "path": "not-budget/GateBudget.lean",
+      "bytes": 10890,
+      "sha256": "933c814ffe1a44699cff8946139d486b6ef506982ec98e94e95b86f5105a6bac"
+    },
+    {
+      "path": "not-budget-compute/BudgetCompute.lean",
+      "bytes": 3281,
+      "sha256": "ea5a9cc5709b981badb4cdae08e5abf706387707b7540343673d03620e80324e"
+    },
+    {
+      "path": "not-budget/NotBudgetBaseCases.lean",
+      "bytes": 6336,
+      "sha256": "0f390da90e068deca21f6e8033477d02d3525118c482e96601bfb0c0163e1f3b"
+    },
+    {
+      "path": "not-budget/BudgetSoundness.lean",
+      "bytes": 1436,
+      "sha256": "da5690976b2498e5998908269da6cee49edc6f677c51364d30e07443aa8e5eb1"
+    },
+    {
+      "path": "not-budget/BudgetSearch.lean",
+      "bytes": 698,
+      "sha256": "5a1d0a156fe2fa7c3617133d870cfd42bdd206ca861c6a40e8d73989d947a398"
+    },
+    {
+      "path": "not-budget/BudgetNode.lean",
+      "bytes": 911,
+      "sha256": "35e54894176c513f6fa5bd1497b0bd5f103dad8a098ec642d49b182e38c9918f"
+    },
+    {
+      "path": "not-budget/BudgetProjection.lean",
+      "bytes": 10775,
+      "sha256": "223af0993315ac471bb6a1bf300408a6d01b2d403b0bd1e493d5d599791af2d6"
+    },
+    {
+      "path": "not-budget/BudgetReachSnoc.lean",
+      "bytes": 1650,
+      "sha256": "95c8ee1ce90d49f9d65d21dcca6086b5148d328c83c4720489237d0164e01803"
+    },
+    {
+      "path": "not-budget/BudgetLaneInvariant.lean",
+      "bytes": 17806,
+      "sha256": "e42445985d6cb85aeb24b8a33bbd86dafd6738570dad93552798f598d15bc262"
+    },
+    {
+      "path": "not-budget/BudgetLaneSoundness.lean",
+      "bytes": 39481,
+      "sha256": "bb5787bf5d5bd7ef5747b0758ad877f5bf4c72912f5f24e1500088fdb66817da"
+    },
+    {
+      "path": "not-budget/BudgetLaneSearch.lean",
+      "bytes": 4957,
+      "sha256": "878766652437ca0fabdbdb9c7c8ae91b347ce6ca1cdf1fd2e0672fed2b860969"
+    },
+    {
+      "path": "not-budget/BudgetLaneNode.lean",
+      "bytes": 1101,
+      "sha256": "3a4f9c9f930f30e69015e65ec8c14373ef41e0517dc1fbbd1345da4571a57fa3"
+    },
+    {
+      "path": "not-budget/BudgetInputDefs.lean",
+      "bytes": 3457,
+      "sha256": "b7a6d12ec016b64ece6ed3bd68b7a0bf1337bbc8f0d303c82c98b518b86ecf54"
+    },
+    {
+      "path": "not-budget/BudgetInputNode.lean",
+      "bytes": 9494,
+      "sha256": "a9c3414779cbf87bb8666e3af1b2430fd7c614f88c1fd52bb4ebd75117b42742"
+    },
+    {
+      "path": "not-budget/BudgetInputTransport.lean",
+      "bytes": 1370,
+      "sha256": "cd9a91b0625542dacbfbdfd0af50b7152145be4cf921c3c8c49046061f460876"
+    },
+    {
+      "path": "not-budget/BudgetRootObligations.lean",
+      "bytes": 10464,
+      "sha256": "fd941a30d1c16248d880b5b1d45a511a2921a1f39fb9d39232d38242780d61a6"
+    },
+    {
+      "path": "not-budget/RootProjection.lean",
+      "bytes": 1471,
+      "sha256": "4bf86c0d42bee890c4d0258f25553c9ae22f542b2f2d911a5094590f9a759a2b"
+    },
+    {
+      "path": "not-budget/InputRootProjection.lean",
+      "bytes": 2099,
+      "sha256": "fd7521b9c99e827732bfc8c1d45c7ad44b71f79d984ae3feb5eaa3694a445e5b"
+    },
+    {
+      "path": "not-budget/MainRootLists.lean",
+      "bytes": 1391,
+      "sha256": "7fb2edba993b084fdacd2790e79b1cee325b6803c3187e8a95280ff1e17b0951"
+    },
+    {
+      "path": "not-budget-compute/RootSmallCertificates.lean",
+      "bytes": 23093,
+      "sha256": "bc87cf60fa117b8e9aa54e64b2be57a1d41525ababe3557cb33e5763b97662bf"
+    },
+    {
+      "path": "not-budget-compute/OfficialRestrictedI3543.lean",
+      "bytes": 8898,
+      "sha256": "ef9aa101601c3b677d0601bac953cc3a052bc03a09c50fe95520579f7cec7912"
+    },
+    {
+      "path": "not-budget-compute/OfficialRestrictedI3927.lean",
+      "bytes": 7614,
+      "sha256": "e98fcf2800055cde694fd811868f071476042906be20a304abcf1537869614a9"
+    },
+    {
+      "path": "not-budget-compute/I2007ScopedOld137.lean",
+      "bytes": 629,
+      "sha256": "1b6ed6d7d97a3b5ca6e9fb94f6c7de3e8b78de02dc8cb52d0c8a5e549add8e4f"
+    },
+    {
+      "path": "not-budget-compute/EnvRestrictedI2007Subs.lean",
+      "bytes": 5086,
+      "sha256": "a31f60af39f1dd22d589d833b602dee9895bb792eda9f05eb82d55474873e4ca"
+    },
+    {
+      "path": "not-budget/BudgetExpand.lean",
+      "bytes": 2323,
+      "sha256": "c8f1d21ebb5f8a33f34924b352c13d7ccb3304dc6f63e3dddd12e625d0c7d0c7"
+    },
+    {
+      "path": "not-budget/BudgetInputExpand.lean",
+      "bytes": 837,
+      "sha256": "67f6b09d1b0f99653007f699439f3f2f5917fc2c00b4c4b2835d0bad92915564"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseBase.lean",
+      "bytes": 1399,
+      "sha256": "8eff3047cabe6626101b03c86dacbf3bcc21447677499f27819738445bbd0d6a"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_0_0_6.lean",
+      "bytes": 361,
+      "sha256": "c21b6f54cbe859dc69f5d644bf2f05d70aea5833315488164e4b16bc4415634b"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_0_6_20.lean",
+      "bytes": 363,
+      "sha256": "1e67db4962aaac74af7af93dda356b80584873d936fcf4d1275e74ef2c3a03dd"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0_0.lean",
+      "bytes": 849,
+      "sha256": "e49c3e8fa68dcdb6e91e1658a4306b2ee0dc5269a871178afd2be8ce9704635b"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0_0.lean",
+      "bytes": 542,
+      "sha256": "1fa38f2ca81731c34239a268a4aa0f97ff50b9f3412ff429fbe62cfc7e873570"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_1_2.lean",
+      "bytes": 358,
+      "sha256": "11e0e34418b7062bfe00c2c8b3a8674a4aab7aa215897377cc2022907ac3c1a2"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_3_1.lean",
+      "bytes": 358,
+      "sha256": "135a2e169d9471ee29ca924203f7d567369ce2a506d4837e86be119659da9a28"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_4_4.lean",
+      "bytes": 358,
+      "sha256": "e35dbb853cd82719655ccd6de317855aae18f319ed806eb2150b5df0fcd0e29a"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_8_0_8.lean",
+      "bytes": 361,
+      "sha256": "524cb9d04104934d21a89a04f9ad04a41b4cf9bdf4f41c4a3e13ad51ddf23013"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_8_8_16.lean",
+      "bytes": 363,
+      "sha256": "feb8de0ce2d4407f4a08ca9df132ecdd8f0021c077747de1e66227db68b4caa5"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0_8.lean",
+      "bytes": 849,
+      "sha256": "948f6d95f89df8427e3197e888319d0994bfceaa1bd3083baa3f81b5d331aca2"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0_8.lean",
+      "bytes": 542,
+      "sha256": "23d5b0de615fa50608280e0bfc796b0a66b462ff7a94ce5f46429a3344eda2f6"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_9_1.lean",
+      "bytes": 358,
+      "sha256": "70bfe6a93d95f2b63ce9f63682a2c3457211eb4dbb0ee6311e7ab7447ee4c817"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_10_4.lean",
+      "bytes": 360,
+      "sha256": "096cf6a958e6b68cda877acec6d220f495309e8aa2e2319acf18db72b15e4b91"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_14_2.lean",
+      "bytes": 360,
+      "sha256": "74c79f144f9384a173dbd82dd2b0b2098e6007bfa95c13593bd8bed9f5e0770f"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_16_11.lean",
+      "bytes": 362,
+      "sha256": "23e3109ccaf0547f19bd6f83f3457116da3b36d07a5d2c0b26fca8d820ad8f87"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0.lean",
+      "bytes": 1770,
+      "sha256": "87fc3bf58da10c272d9cbeb178cecb30dae7d0ff2b0a8f8bebde9919e055ab45"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0.lean",
+      "bytes": 528,
+      "sha256": "5806a4970e2ef8507cbd85b17a2b69cf10a33f647b24890364c39e1eb5ab624c"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR.lean",
+      "bytes": 667,
+      "sha256": "43fd675769aa1105cf91a18fd6ef20f859740ce827a895b972f2cfffe448418e"
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseAll.lean",
+      "bytes": 1396,
+      "sha256": "8685e6bb9bf91890bb58de6d968df7dcab3cadc887cdbf85a7dba9920168c3b2"
+    },
+    {
+      "path": "not-budget-compute/EnvRestrictedI2007Case.lean",
+      "bytes": 247,
+      "sha256": "14d1eb4ff58e0b9f14875e9365d3b648e96aef2724e45328e2e5e333748e03c1"
+    },
+    {
+      "path": "not-budget-compute/MixedInputRoots.lean",
+      "bytes": 10385,
+      "sha256": "03fa77155ca956885bb8b7ac48ff42ae2eb4ccb33a5b6e642dff39da6e3c6273"
+    },
+    {
+      "path": "not-budget/BudgetRowSymmetry.lean",
+      "bytes": 1455,
+      "sha256": "39aad48cbc92aaddc8d3e026518234a20ec45ed8b54118af911149e0acd570f8"
+    },
+    {
+      "path": "not-budget/BudgetInputPermutation.lean",
+      "bytes": 4873,
+      "sha256": "8643827abe342a752f515c4e96701ee8e033e07e3add4a42f215d6a9c2a229ef"
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalTransports.lean",
+      "bytes": 5457,
+      "sha256": "a597d745fc913be5bb9ca6c7f12a35d5d3c9cdf23758e22ce9f681598cf645f0"
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalProjectionBase.lean",
+      "bytes": 4445,
+      "sha256": "3365476e112db6f1b01eb7fcca7a84409a417ef66227f94333bf8a2c36f0239c"
+    },
+    {
+      "path": "not-budget-compute/I2047TopProjection.lean",
+      "bytes": 1210,
+      "sha256": "5fbf44405e7b41f4b2547d9bc87cb369d78dd5a52d1834b64bb01f1ffc2fb18b"
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalSubs.lean",
+      "bytes": 25613,
+      "sha256": "cc762756c3e6e7f3c8d49bc5e8c6e35761ff787370377d2cc5266ef4e9dcd90d"
+    },
+    {
+      "path": "not-budget-compute/I2047SelectedBundle.lean",
+      "bytes": 35816,
+      "sha256": "6d8179a2098e204cb3f55241aace2622cc21090cb34f3011e39c141250c8f691"
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalFinal.lean",
+      "bytes": 2055,
+      "sha256": "57066c54908525657e4d685efd5c99ddcc626449867c8635c1458a2bd753ac29"
+    },
+    {
+      "path": "not-budget-compute/Root4055ScopedSubs.lean",
+      "bytes": 34532,
+      "sha256": "07ad2abad0bc4c939e7b9b456512908e0bed62875b38a7c86c98e61f821814d2"
+    },
+    {
+      "path": "not-budget-compute/EnvBudget95Bundle.lean",
+      "bytes": 33417,
+      "sha256": "8d25f46cab2c4535b48a78c67c7b3355d37e2341cc4b18b1b9cb81664236af61"
+    },
+    {
+      "path": "not-budget/ProjectionCertificates.lean",
+      "bytes": 1690,
+      "sha256": "f6f58922cafeb2dc4f6536ea8dd387e199517e8aa3fe97e0ed9731752a0f0809"
+    },
+    {
+      "path": "not-budget/MainProjectionCertificates.lean",
+      "bytes": 1132,
+      "sha256": "70d47d89765fc2c524b72ca0cf050a3add6b437e05a356f9d4dcdb6bbd1b1c00"
+    },
+    {
+      "path": "not-budget/TenProjectionCertificates.lean",
+      "bytes": 2955,
+      "sha256": "d2f3d39b8d9dd281a9096d180bc627fdad48294d2ab73bedb0ca82344452fb07"
+    },
+    {
+      "path": "not-budget-compute/Root4055MainBundle.lean",
+      "bytes": 31134,
+      "sha256": "3b4caa2a38ea6ae9a0d73849c2ce68889d1862ab572b27d3cae91322ad5251d0"
+    },
+    {
+      "path": "not-budget-compute/Root4055MainFinal.lean",
+      "bytes": 1133,
+      "sha256": "89719d2d50b2caf629c77d20b7a7b032c3aad364fa83a2cb87fa5ebeb339fe12"
+    },
+    {
+      "path": "not-budget-compute/FinalProjectionCertificates.lean",
+      "bytes": 701,
+      "sha256": "ec6355eada29065f6eceeffafa19d5a84c54ff90aec5871cc975b8dcaf689abf"
+    },
+    {
+      "path": "upper14",
+      "bytes": 924,
+      "sha256": "506f1ec0f4367e51cccc00950f70f1747bb6dbb9dd779deabdd447849e8d98d3"
+    },
+    {
+      "path": "conditional_exact14",
+      "bytes": 1216,
+      "sha256": "f92c55b74b91d1579e26dfb386a96ac317e095238c053e1257662214cd97eda0"
+    }
+  ],
+  "compact_components": [
+    {
+      "path": "baseline",
+      "bytes": 169674
+    },
+    {
+      "path": "not-budget/NotBudget.lean",
+      "bytes": 27247
+    },
+    {
+      "path": "not-budget/ZeroBudget.lean",
+      "bytes": 1776
+    },
+    {
+      "path": "not-budget/NumericalZeroBudget.lean",
+      "bytes": 1584
+    },
+    {
+      "path": "not-budget/GateBudget.lean",
+      "bytes": 10890
+    },
+    {
+      "path": "not-budget-compute/BudgetCompute.lean",
+      "bytes": 3281
+    },
+    {
+      "path": "not-budget/NotBudgetBaseCases.lean",
+      "bytes": 6336
+    },
+    {
+      "path": "not-budget/BudgetSoundness.lean",
+      "bytes": 1436
+    },
+    {
+      "path": "not-budget/BudgetSearch.lean",
+      "bytes": 698
+    },
+    {
+      "path": "not-budget/BudgetNode.lean",
+      "bytes": 911
+    },
+    {
+      "path": "not-budget/BudgetProjection.lean",
+      "bytes": 10775
+    },
+    {
+      "path": "not-budget/BudgetReachSnoc.lean",
+      "bytes": 1650
+    },
+    {
+      "path": "not-budget/BudgetLaneInvariant.lean",
+      "bytes": 17806
+    },
+    {
+      "path": "not-budget/BudgetLaneSoundness.lean",
+      "bytes": 39481
+    },
+    {
+      "path": "not-budget/BudgetLaneSearch.lean",
+      "bytes": 4957
+    },
+    {
+      "path": "not-budget/BudgetLaneNode.lean",
+      "bytes": 1101
+    },
+    {
+      "path": "not-budget/BudgetInputDefs.lean",
+      "bytes": 3457
+    },
+    {
+      "path": "SharedMixedCore",
+      "bytes": 9344
+    },
+    {
+      "path": "not-budget/BudgetInputNode.lean",
+      "bytes": 1346
+    },
+    {
+      "path": "not-budget/BudgetInputTransport.lean",
+      "bytes": 1370
+    },
+    {
+      "path": "not-budget/BudgetRootObligations.lean",
+      "bytes": 2572
+    },
+    {
+      "path": "not-budget/RootProjection.lean",
+      "bytes": 1471
+    },
+    {
+      "path": "not-budget/InputRootProjection.lean",
+      "bytes": 2099
+    },
+    {
+      "path": "not-budget/MainRootLists.lean",
+      "bytes": 1391
+    },
+    {
+      "path": "not-budget-compute/RootSmallCertificates.lean",
+      "bytes": 18148
+    },
+    {
+      "path": "not-budget-compute/OfficialRestrictedI3543.lean",
+      "bytes": 6274
+    },
+    {
+      "path": "not-budget-compute/OfficialRestrictedI3927.lean",
+      "bytes": 5378
+    },
+    {
+      "path": "not-budget-compute/I2007ScopedOld137.lean",
+      "bytes": 629
+    },
+    {
+      "path": "not-budget-compute/EnvRestrictedI2007Subs.lean",
+      "bytes": 3749
+    },
+    {
+      "path": "not-budget/BudgetExpand.lean",
+      "bytes": 2323
+    },
+    {
+      "path": "not-budget/BudgetInputExpand.lean",
+      "bytes": 837
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseBase.lean",
+      "bytes": 1399
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_0_0_6.lean",
+      "bytes": 361
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_0_6_20.lean",
+      "bytes": 363
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0_0.lean",
+      "bytes": 849
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0_0.lean",
+      "bytes": 542
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_1_2.lean",
+      "bytes": 358
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_3_1.lean",
+      "bytes": 358
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_4_4.lean",
+      "bytes": 358
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_8_0_8.lean",
+      "bytes": 361
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_8_8_16.lean",
+      "bytes": 363
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0_8.lean",
+      "bytes": 849
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0_8.lean",
+      "bytes": 542
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_9_1.lean",
+      "bytes": 358
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_10_4.lean",
+      "bytes": 360
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_14_2.lean",
+      "bytes": 360
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_16_11.lean",
+      "bytes": 362
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0.lean",
+      "bytes": 1770
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0.lean",
+      "bytes": 528
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR.lean",
+      "bytes": 667
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseAll.lean",
+      "bytes": 1396
+    },
+    {
+      "path": "not-budget-compute/EnvRestrictedI2007Case.lean",
+      "bytes": 247
+    },
+    {
+      "path": "not-budget-compute/MixedInputRoots.lean",
+      "bytes": 1314
+    },
+    {
+      "path": "not-budget/BudgetRowSymmetry.lean",
+      "bytes": 1455
+    },
+    {
+      "path": "not-budget/BudgetInputPermutation.lean",
+      "bytes": 4873
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalTransports.lean",
+      "bytes": 5457
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalProjectionBase.lean",
+      "bytes": 4445
+    },
+    {
+      "path": "not-budget-compute/I2047TopProjection.lean",
+      "bytes": 1210
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalSubs.lean",
+      "bytes": 17603
+    },
+    {
+      "path": "not-budget-compute/I2047SelectedBundle.lean",
+      "bytes": 35816
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalFinal.lean",
+      "bytes": 2055
+    },
+    {
+      "path": "not-budget-compute/Root4055ScopedSubs.lean",
+      "bytes": 23780
+    },
+    {
+      "path": "not-budget-compute/EnvBudget95Bundle.lean",
+      "bytes": 31331
+    },
+    {
+      "path": "not-budget/ProjectionCertificates.lean",
+      "bytes": 1690
+    },
+    {
+      "path": "not-budget/MainProjectionCertificates.lean",
+      "bytes": 1132
+    },
+    {
+      "path": "not-budget/TenProjectionCertificates.lean",
+      "bytes": 2955
+    },
+    {
+      "path": "not-budget-compute/Root4055MainBundle.lean",
+      "bytes": 31134
+    },
+    {
+      "path": "not-budget-compute/Root4055MainFinal.lean",
+      "bytes": 1133
+    },
+    {
+      "path": "not-budget-compute/FinalProjectionCertificates.lean",
+      "bytes": 701
+    },
+    {
+      "path": "upper14",
+      "bytes": 924
+    },
+    {
+      "path": "conditional_exact14",
+      "bytes": 1216
+    }
+  ],
+  "numeric_compaction": [
+    {
+      "path": "baseline",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/NotBudget.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/ZeroBudget.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/NumericalZeroBudget.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/GateBudget.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/BudgetCompute.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/NotBudgetBaseCases.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetSoundness.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetSearch.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetNode.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetProjection.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetReachSnoc.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetLaneInvariant.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetLaneSoundness.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetLaneSearch.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetLaneNode.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetInputDefs.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetInputNode.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetInputTransport.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetRootObligations.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/RootProjection.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/InputRootProjection.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/MainRootLists.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/RootSmallCertificates.lean",
+      "inlined_lane_definitions": 65,
+      "shared_node_namespaces": 6
+    },
+    {
+      "path": "not-budget-compute/OfficialRestrictedI3543.lean",
+      "inlined_lane_definitions": 29,
+      "shared_node_namespaces": 1
+    },
+    {
+      "path": "not-budget-compute/OfficialRestrictedI3927.lean",
+      "inlined_lane_definitions": 25,
+      "shared_node_namespaces": 1
+    },
+    {
+      "path": "not-budget-compute/I2007ScopedOld137.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/EnvRestrictedI2007Subs.lean",
+      "inlined_lane_definitions": 16,
+      "shared_node_namespaces": 1
+    },
+    {
+      "path": "not-budget/BudgetExpand.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetInputExpand.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseBase.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_0_0_6.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_0_6_20.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0_0.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0_0.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_1_2.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_3_1.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_4_4.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_8_0_8.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_8_8_16.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0_8.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0_8.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_9_1.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_10_4.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_14_2.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseSliceR_0_16_11.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR_0.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseLiftR_0.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseMergeR.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/env-i2007-main-chunks/NI2007CaseAll.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/EnvRestrictedI2007Case.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/MixedInputRoots.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetRowSymmetry.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/BudgetInputPermutation.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalTransports.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalProjectionBase.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/I2047TopProjection.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalSubs.lean",
+      "inlined_lane_definitions": 85,
+      "shared_node_namespaces": 1
+    },
+    {
+      "path": "not-budget-compute/I2047SelectedBundle.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/I2047CriticalFinal.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/Root4055ScopedSubs.lean",
+      "inlined_lane_definitions": 113,
+      "shared_node_namespaces": 1
+    },
+    {
+      "path": "not-budget-compute/EnvBudget95Bundle.lean",
+      "inlined_lane_definitions": 23,
+      "shared_node_namespaces": 1
+    },
+    {
+      "path": "not-budget/ProjectionCertificates.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/MainProjectionCertificates.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget/TenProjectionCertificates.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/Root4055MainBundle.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/Root4055MainFinal.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "not-budget-compute/FinalProjectionCertificates.lean",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "upper14",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    },
+    {
+      "path": "conditional_exact14",
+      "inlined_lane_definitions": 0,
+      "shared_node_namespaces": 0
+    }
+  ],
+  "static_compliance": {
+    "SharedCompactCore124910": {
+      "utf8_bytes": 320714,
+      "limit_bytes": 524288,
+      "within_size_limit": true,
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "unapproved_imports": [],
+      "late_imports": [],
+      "namespace_roots": [
+        "PEqualNP.Outside.V_meta_124910__k14_aux",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Base",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Budget",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Budget.NumericalZeroBudget",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Compute",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootProjection",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Search"
+      ],
+      "foreign_namespaces": [],
+      "scope_errors": [],
+      "non_scoped_or_unapproved_options": [],
+      "option_count": 4,
+      "forbidden_tokens": [],
+      "string_literal_marker_present": false,
+      "official_final_theorem_present": false,
+      "mode": "conditional helper only; no official final theorem",
+      "static_checks_pass": true,
+      "official_plain_read": {
+        "exit_code": 0,
+        "output": "PLAIN: 5923 lines, declarations and proofs only (raw text, nothing stripped)\n"
+      }
+    },
+    "FullProposedSharedAndInlined": {
+      "utf8_bytes": 503896,
+      "limit_bytes": 524288,
+      "within_size_limit": true,
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "unapproved_imports": [],
+      "late_imports": [],
+      "namespace_roots": [
+        "PEqualNP.Outside.V_meta_124910__k14_aux",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Base",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Budget",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Budget.NumericalZeroBudget",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Budget95",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Budget95Chunks",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Compute",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.CriticalI2047",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.I2047DirectChunks",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.InputPermutation",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.NI2007Case",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI2007",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI2007Col5",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI2047",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI3543",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI3927",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Root4055Main",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootProjection",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3031",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3055",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3063",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3071",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3799",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3991",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI4079",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RowSymmetry",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.ScopedI2007Old137",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Search"
+      ],
+      "foreign_namespaces": [],
+      "scope_errors": [],
+      "non_scoped_or_unapproved_options": [],
+      "option_count": 1260,
+      "forbidden_tokens": [],
+      "string_literal_marker_present": false,
+      "official_final_theorem_present": false,
+      "mode": "conditional helper only; no official final theorem",
+      "static_checks_pass": true,
+      "official_plain_read": {
+        "exit_code": 0,
+        "output": "PLAIN: 11152 lines, declarations and proofs only (raw text, nothing stripped)\n"
+      }
+    },
+    "FinalCompact124910": {
+      "utf8_bytes": 504738,
+      "limit_bytes": 524288,
+      "within_size_limit": true,
+      "imports": [
+        "PEqualNP.Defs"
+      ],
+      "unapproved_imports": [],
+      "late_imports": [],
+      "namespace_roots": [
+        "PEqualNP.Outside.V_meta_124910__k14_aux",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Base",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Budget",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Budget.NumericalZeroBudget",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Budget95",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Budget95Chunks",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Compute",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.CriticalI2047",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.I2047DirectChunks",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.InputPermutation",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.NI2007Case",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI2007",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI2007Col5",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI2047",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI3543",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI3927",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Root4055Main",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootProjection",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3031",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3055",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3063",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3071",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3799",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3991",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI4079",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.RowSymmetry",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.ScopedI2007Old137",
+        "PEqualNP.Outside.V_meta_124910__k14_aux.Search"
+      ],
+      "foreign_namespaces": [],
+      "scope_errors": [],
+      "non_scoped_or_unapproved_options": [],
+      "option_count": 1260,
+      "forbidden_tokens": [],
+      "string_literal_marker_present": false,
+      "official_final_theorem_present": true,
+      "mode": "certificate supplied",
+      "static_checks_pass": true,
+      "official_plain_read": {
+        "exit_code": 0,
+        "output": "PLAIN: 11167 lines, declarations and proofs only (raw text, nothing stripped)\n"
+      }
+    }
+  },
+  "variants": {
+    "FullProposedRaw": {
+      "bytes": 590910,
+      "headroom": -66622,
+      "sha256": "6c2d481f8a4d3d677fe1286b0f8b4ede82f576576a764db3738818bca2b5171f"
+    },
+    "FullProposedShortNames": {
+      "bytes": 564790,
+      "headroom": -40502,
+      "sha256": "417921259da265e617729c98dde2579f13346b9b36190b54f26b4598733de8ee"
+    },
+    "FullProposedMergedChunks": {
+      "bytes": 551772,
+      "headroom": -27484,
+      "sha256": "6a8b79e39ea12ee0293b45885d2b176bd484f7fb1f72707e3631bc3189dd49ac"
+    },
+    "FullProposedSharedAndInlined": {
+      "bytes": 503896,
+      "headroom": 20392,
+      "sha256": "68f67358784c7edf6a1573171ec8ff36c72a40101c33cff703d453819e45eee7"
+    },
+    "SharedCompactCore124910": {
+      "bytes": 320714,
+      "headroom": 203574,
+      "sha256": "46444f64526e108df2b2ecd1679960050eb56879d9bb217bdebf4cf9ee756f13"
+    },
+    "FinalCompact124910": {
+      "bytes": 504738,
+      "headroom": 19550,
+      "sha256": "7364c5f998e3b736f738a89d5ad94b8f0762c915dbd7fbd52c6c02b12a233580"
+    }
+  },
+  "remaining_not_included": []
+}

@@ -1,36 +1,57 @@
 {
-  "status": "research-only checkpoint; 14 of 15 projection certificates checked; Root4055 pending kernel checking",
+  "status": "research-only checkpoint; all fifteen modular projection certificates and the exact-value template kernel-checked; compact whole-file strict check pending",
   "task": "L-meta-124910",
   "candidate_value": 14,
-  "checkpoint_version": 4,
-  "checkpoint_utc": "2026-12-02T16:56:17.683869+00:00",
+  "checkpoint_version": 5,
+  "checkpoint_utc": "2026-12-02T17:18:45.591800+00:00",
   "official_pr_submitted": false,
-  "base_commit": "20c937937c1aa924b2939d438a82006703fbb5c7",
-  "base_tree": "02e86e0e515756e26c9d1024006015b1e170a791",
+  "base_commit": "3414a46fd68c1851fa843ed633310659f57bc7de",
+  "base_tree": "aeace4a6a882633e744bc7d8e2e44a2537e5ac54",
   "projection_certificates": {
     "total": 15,
-    "checked": 14,
-    "pending": [
-      "Root4055 / I2007 / M33814345695 / K12 / budget1"
+    "checked": 15,
+    "pending": []
+  },
+  "exact_template": {
+    "module": "ExactFinal124910",
+    "theorem": "PEqualNP.Research.OneNot124910.exact_minimum_fourteen",
+    "kernel_checked": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
+  "final_compact": {
+    "path": "not-budget-assembly/size-audit/FinalCompact124910.lean",
+    "bytes": 504738,
+    "sha256": "7364c5f998e3b736f738a89d5ad94b8f0762c915dbd7fbd52c6c02b12a233580",
+    "only_import": "PEqualNP.Defs",
+    "static_PLAIN_passed": true,
+    "full_single_file_compile_passed": false,
+    "full_strict_checker_passed": false
+  },
   "verified": [
-    "Generic NOT-budget, restricted-input, projection, and mixed-root soundness modules.",
-    "Enumeration of all 56 roots and their coverage by the conditional 15-certificate table.",
-    "I2007 main certificate; its last old numerical reference was replaced by a checked scoped certificate.",
-    "I3543, I3927, and the seven-case RootSmallCertificates bundle.",
-    "I2047 complete projection branch, including the four transports and both remaining direct roots.",
-    "Budget95 main M16106189775 K9 and row-swap mirror M3994575 K9, with NOT budget 1.",
-    "Budget95 and updated I2007 main/triangle axiom audits report only propext, Classical.choice, Quot.sound."
+    "All fifteen modular projection certificates and their full 56-root coverage.",
+    "Root4055 scoped dependencies, main bundle, final branch and standard-axiom audit.",
+    "FinalProjectionCertificates.no_thirteen_with_one_not and the exact posted template instantiated at 14.",
+    "ExactFinal124910 uses only propext, Classical.choice, Quot.sound.",
+    "The shared compact core and one transformed 29-node numerical module, with standard-axiom audits.",
+    "The 504738-byte complete candidate passes size, import, namespace, scoped-option and official static PLAIN checks."
   ],
   "pending": [
-    "Root4055 main-bundle kernel checking and final branch assembly; its scoped dependency receipt is included separately when available.",
-    "FinalProjectionCertificates and the final flattened official submission have not been certified in this snapshot.",
-    "Official PR submission and acceptance remain pending."
+    "Complete FinalCompact124910 single-file compilation.",
+    "Complete strict official checker, including kernel replay, within the resource limit.",
+    "Official PR submission and acceptance."
   ],
+  "completed_experiments": {
+    "I3927_precompute_AB": "both kernel checked; no total speedup; not generalized",
+    "proper_scope_reuse": "about 1.07 percent of total native calls; analysis only; not applied"
+  },
+  "runtime_risk": "Measured I3927 replay is nearly as expensive as its compile. Component compile success is not an official runtime guarantee; see runtime-risk-20261202.json.",
   "no_native_result_used_as_Lean_proof": true,
   "import_closure": {
-    "root": "not-budget-compute/FinalProjectionCertificates.lean",
+    "root": "not-budget-compute/ExactFinal124910.lean",
     "local_modules": [
       "not-budget-compute/Baseline125422.lean",
       "not-budget/NotBudget.lean",
@@ -100,23 +121,37 @@
       "not-budget-compute/Root4055ScopedSubs.lean",
       "not-budget-compute/Root4055MainBundle.lean",
       "not-budget-compute/Root4055MainFinal.lean",
-      "not-budget-compute/FinalProjectionCertificates.lean"
+      "not-budget-compute/FinalProjectionCertificates.lean",
+      "upper124910/Upper124910.lean",
+      "not-budget-compute/ExactFinal124910.lean"
     ],
     "external_imports": [
       "PEqualNP.Defs"
     ]
   },
-  "receipt_entries": [
-    "not-budget-compute/I2047-critical-completion.json",
-    "not-budget-compute/env-budget95-completion.json",
-    "not-budget-compute/env-i2007-scoped-replacement.json"
-  ],
+  "reconstruction": "Save one canonical full compact source plus source closure, assembler, compaction transformer, baseline pruner and public rebuild inputs. Large static variants and duplicate core source are omitted.",
   "excluded_stale_receipts": [],
   "files": [
     {
-      "path": "checkpoint/prepare_v4.py",
-      "bytes": 10950,
-      "sha256": "33470c9ef96c734c09d6792a434fae2b0896c43ebc50eea8f01dd18d77f93eee",
+      "path": "checkpoint/prepare_v5.py",
+      "bytes": 14494,
+      "sha256": "8725dec62c775305f7996c5d2c09a590b80eba6f27eac3815fad2c4c2a71705f",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "dependency-pruning/prune_baseline.py",
+      "bytes": 8505,
+      "sha256": "86c854ffb7658589938535f29b0cb4d133036162737d11180c86eab2816b4a84",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/REBUILD_CHECKPOINT_124910.md",
+      "bytes": 2476,
+      "sha256": "869da7d421cb85f8aaee5a422fde474a695f976494c5078551a851aaf44d36d5",
       "reasons": [
         "current proof receipt, frozen recipe, or generator"
       ]
@@ -131,16 +166,173 @@
     },
     {
       "path": "not-budget-assembly/assemble124910_ni.py",
-      "bytes": 15952,
-      "sha256": "09d89167dcc716951c2dca4528a8d69739ae2106f1dd112b3f3e859842eae2ec",
+      "bytes": 16108,
+      "sha256": "d228b2717650ea84281510881a2d30e6c8b93007c3e28707c6584f35dda28844",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/compact_sources.py",
+      "bytes": 6134,
+      "sha256": "cecae7a30021849a387afff430c32eca60be86061d185ab4f03841a6f2f10afc",
       "reasons": [
         "current proof receipt, frozen recipe, or generator"
       ]
     },
     {
       "path": "not-budget-assembly/measure_complete_sources.py",
-      "bytes": 5326,
-      "sha256": "3e0e34ca368a15b211fd1e4e370beaf0812654087704de72a039d3b66bcd00d6",
+      "bytes": 6787,
+      "sha256": "0644148c72876201474ddad548b6137408a5b8241dc9c2c17a585955b7fcd973",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/rebuild-inputs124910.json",
+      "bytes": 1240,
+      "sha256": "0c328eaff1e4a425562f95517e1b918fba8b993ace455f9c840ed8a1dd8f7ddf",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/AuditCompactNumeric3543.build.json",
+      "bytes": 276,
+      "sha256": "91a6c695fbaf1556f9f9a6dec3bc2dfbf736cf18228f462af15d5753711f95c3",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator",
+        "current successful Lean build receipt"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/AuditCompactNumeric3543.build.log",
+      "bytes": 107,
+      "sha256": "c20625153f078b9e2e051dbcfb55282f429b3c29111f35e885c913c7d44eebd3",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator",
+        "actual axiom audit output"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/AuditCompactNumeric3543.lean",
+      "bytes": 86,
+      "sha256": "b2cb053ac768a6ce1d55862b4d7a41f9905670ea8d8fd08da807a72e6d7ade1a",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/AuditSharedCompactCore.build.json",
+      "bytes": 275,
+      "sha256": "6d2a7dd46010bb6f1b57263ee43b5232dbfb22cc819a0520585f4db2f3121087",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator",
+        "current successful Lean build receipt"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/AuditSharedCompactCore.build.log",
+      "bytes": 397,
+      "sha256": "7c6652e68dd8d31633f66d11cd4a578b17dd37bd2e34c06d17688aa0ac591275",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator",
+        "actual axiom audit output"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/AuditSharedCompactCore.lean",
+      "bytes": 281,
+      "sha256": "d95929e6411c10e1ec3b5a4904f232326617d7faa6d76b394d1b0f0fe374746c",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/CompactNumeric3543.build.json",
+      "bytes": 270,
+      "sha256": "4005d19a52e5471b3ad5e794a2a92a8da2554fa6fad5a83b9bf5871ae9c5d554",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator",
+        "current successful Lean build receipt"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/CompactNumeric3543.lean",
+      "bytes": 6333,
+      "sha256": "eda30e3f8148b76a857dc2a7265b4aaddb8805158514d5c2277bee2ddb3c9635",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/FinalCompact124910.lean",
+      "bytes": 504738,
+      "sha256": "7364c5f998e3b736f738a89d5ad94b8f0762c915dbd7fbd52c6c02b12a233580",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/SharedCompactCore124910.build.json",
+      "bytes": 274,
+      "sha256": "1d33d590afd7ee1e37ecf1ea584ee7e9bfc0be8c0b54f567b8ae6361ef423e29",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/compact-verification.json",
+      "bytes": 5006,
+      "sha256": "9c6f6131f4dd4436e564351bf8b5634fb99a15e9b6394ed51ad1df0273446f0e",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/size-audit/source-size-report.json",
+      "bytes": 42421,
+      "sha256": "b2afe7a37c3a09f2f8fae10c01f003c89e6e7267f289c28ae1de4b6ba647405b",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/submission-prep/L-meta-124910-k14.statement.lean",
+      "bytes": 624,
+      "sha256": "24997a6438d9cd81e1c4784c68f1bc4a65d223be69cc906283dee8bca6e34e86",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/submission-prep/pr-body124910.md",
+      "bytes": 1463,
+      "sha256": "b9f3b412fa9d0785397784f2fc032940e1306dba25b8e310d36cb25856e0cc26",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/submission-prep/pr-title124910.txt",
+      "bytes": 40,
+      "sha256": "2910de3834321fba00fb1c7d33954ba4727c3ca1bc8fd109130af741ef7fea9e",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/submission-prep/submission-record124910.md",
+      "bytes": 2835,
+      "sha256": "0184f8cfb5c1fdd83b9f045bcf5ec86c7e3a52e4c73786aa00cf32f90597b7b4",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-assembly/submission-prep/trusted-base-comparison.json",
+      "bytes": 822,
+      "sha256": "01055c191ed2254f4e4f0dc3588652277ca66065d67f4521d9028b761eed2e63",
       "reasons": [
         "current proof receipt, frozen recipe, or generator"
       ]
@@ -194,11 +386,51 @@
       ]
     },
     {
+      "path": "not-budget-compute/AuditExactFinal124910.build.json",
+      "bytes": 175,
+      "sha256": "f5a5345230fa7bd48715781a496c30b9e0dc337b4ec800b5f54b4a9b7b4802f2",
+      "reasons": [
+        "current successful Lean build receipt"
+      ]
+    },
+    {
+      "path": "not-budget-compute/AuditExactFinal124910.lean",
+      "bytes": 93,
+      "sha256": "a760654732f7c4daa0395a43d3a0122147a73752c28df2714b4e9b78a1a48ef4",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/AuditExactFinal124910.log",
+      "bytes": 115,
+      "sha256": "e4a6ad25eb643aa96c6e0a05e4e127d61fee29c1c6dc1554c1580cb018aa8b81",
+      "reasons": [
+        "actual axiom audit output"
+      ]
+    },
+    {
+      "path": "not-budget-compute/AuditFinalProjectionCertificates.build.json",
+      "bytes": 197,
+      "sha256": "596c675083c4f05d5d167bc124bd44d68bea891ca245a26d6dae177d86e0bbec",
+      "reasons": [
+        "current successful Lean build receipt"
+      ]
+    },
+    {
       "path": "not-budget-compute/AuditFinalProjectionCertificates.lean",
       "bytes": 245,
       "sha256": "696f1b1dd576832f236a4a2acb5e274e31a736452f3472a1a614b5cd682c00d0",
       "reasons": [
         "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/AuditFinalProjectionCertificates.log",
+      "bytes": 537,
+      "sha256": "44fcf0afa451e90744c49c041a719d7911206b681dafdfd312e05fa603c4bd15",
+      "reasons": [
+        "actual axiom audit output"
       ]
     },
     {
@@ -250,11 +482,27 @@
       ]
     },
     {
+      "path": "not-budget-compute/AuditRoot4055Main.build.json",
+      "bytes": 162,
+      "sha256": "83663d892d912cbe5280092d4db55f934fdf1264f9c9556b0158ba7e9f422ff6",
+      "reasons": [
+        "current successful Lean build receipt"
+      ]
+    },
+    {
       "path": "not-budget-compute/AuditRoot4055Main.lean",
       "bytes": 85,
       "sha256": "e4e713cc2cf590e5d32c6fedbfcebe18357074d7da63b932cd986c3172a2742e",
       "reasons": [
         "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/AuditRoot4055Main.log",
+      "bytes": 107,
+      "sha256": "28b4a059ddc4567384ab1cf8fc7a1f247790c77b6e1031903230e432638ebec2",
+      "reasons": [
+        "actual axiom audit output"
       ]
     },
     {
@@ -351,6 +599,31 @@
       "sha256": "c378b18d08ac4188a5a47cf04520b22fca65e18e860380ef32795bc0ed81e174",
       "reasons": [
         "FinalProjectionCertificates local import closure"
+      ]
+    },
+    {
+      "path": "not-budget-compute/ExactFinal124910.build.json",
+      "bytes": 160,
+      "sha256": "b3ccc2da539e5690351fc950ed6d8897613aaf0c41d0984193a8c806631d6258",
+      "reasons": [
+        "current successful Lean build receipt"
+      ]
+    },
+    {
+      "path": "not-budget-compute/ExactFinal124910.lean",
+      "bytes": 1000,
+      "sha256": "8b98d555b478349faa9ea76e476a392a6ab2cd247d494464093f6ab43353ce1d",
+      "reasons": [
+        "FinalProjectionCertificates local import closure",
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/FinalProjectionCertificates.build.json",
+      "bytes": 180,
+      "sha256": "98c99df8e4878fc92358f6c0635dd4743a60c51c805137507e72462eb4dd0d07",
+      "reasons": [
+        "current successful Lean build receipt"
       ]
     },
     {
@@ -498,6 +771,88 @@
       ]
     },
     {
+      "path": "not-budget-compute/I3927Precompute-plan.json",
+      "bytes": 4049,
+      "sha256": "f65a21ed047d7d3617c21ec9619918928f3681969970b87a7562ae4b6018cd1e",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/I3927Precompute-results.json",
+      "bytes": 1429,
+      "sha256": "f695b4a7776198a1b091eb8f87cae0cd87eb6004beda1ba422b4104bde312588",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/I3927PrecomputeA.build.json",
+      "bytes": 161,
+      "sha256": "2fbbe4143e763e45a83f3cb61e86f0271364f274775c1ae0edf7b581ae36a1d9",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator",
+        "current successful Lean build receipt"
+      ]
+    },
+    {
+      "path": "not-budget-compute/I3927PrecomputeA.lean",
+      "bytes": 836,
+      "sha256": "8167e6769fe6867e5e36e069f2fc8927980bcd0d596623524cc6d28e6b099506",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/I3927PrecomputeA.replay.json",
+      "bytes": 268,
+      "sha256": "d242ee0cdde905d45430f9497de3ccb03c97121da7cd770cb2c962b0fb9fbb6b",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/I3927PrecomputeA.replay.log",
+      "bytes": 137,
+      "sha256": "5ce532f628dbdc48200e0acd1b32f85ff2df0181b1babe609f4004bb467bc519",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/I3927PrecomputeB.build.json",
+      "bytes": 162,
+      "sha256": "eb47beecb5ee82653d79bd0902c395588589a73d7f6b14033532937a30f647ae",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator",
+        "current successful Lean build receipt"
+      ]
+    },
+    {
+      "path": "not-budget-compute/I3927PrecomputeB.lean",
+      "bytes": 5831,
+      "sha256": "d8cc9efbdaa0cc1b0d8447f6f2052381c709c13b886728bc69889ac337a2dfd0",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/I3927PrecomputeB.replay.json",
+      "bytes": 268,
+      "sha256": "cf119ee95c6c9ecca7560e4cb2981b0edbc771e7f2b101d028e2de246972fb2d",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/I3927PrecomputeB.replay.log",
+      "bytes": 140,
+      "sha256": "a55b45644f07720714c85e497e7e6a1fce79abddd32aaa2f7aae176d7b95546c",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
       "path": "not-budget-compute/MixedInputRoots.build.json",
       "bytes": 170,
       "sha256": "bcb4e75cbec6455890cfaae70e41f8d830622fb766acc0c94ac303017cfd555d",
@@ -546,6 +901,46 @@
       ]
     },
     {
+      "path": "not-budget-compute/RUNTIME_RISK_20261202.md",
+      "bytes": 5304,
+      "sha256": "bd807efb156ad14b3588addb4bae0cb933abaed656e0ab193f04655908a96d46",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/ReplayTiming-I3927-v2.json",
+      "bytes": 281,
+      "sha256": "a3f287eed6a9306c00da2bce2c6dec134b7c708e8d3f417011080a6c5bd89b38",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/ReplayTiming-I3927-v2.log",
+      "bytes": 412,
+      "sha256": "a5da6fdbeeaf27c94f50a2f5052acc78138d97da2e030b0dc740ace4fd32d8dd",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/ReplayTiming.lean",
+      "bytes": 1080,
+      "sha256": "558beecb1ba86850238f767745ca8dabf8288420d980bed595dfb5f074aeb91a",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/Root4055Main-completion.json",
+      "bytes": 3003,
+      "sha256": "53f516ff1597e0a3ccf2a2a44080b7a8f06691b3d14b0acd2b69422f86b48ba9",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
       "path": "not-budget-compute/Root4055Main-native-receipt.json",
       "bytes": 1099,
       "sha256": "ba6dcc42fdada93eb51f0e192b9ee94daa33ffcc7a117a10d0967f4e7d2f4548",
@@ -562,9 +957,17 @@
       ]
     },
     {
+      "path": "not-budget-compute/Root4055MainBundle.build.json",
+      "bytes": 164,
+      "sha256": "0fb86f02b5306a021f0f8be2265e1bbc48559541099e848b4bb9c6097be76c7a",
+      "reasons": [
+        "current successful Lean build receipt"
+      ]
+    },
+    {
       "path": "not-budget-compute/Root4055MainBundle.bundle.json",
-      "bytes": 13233,
-      "sha256": "6406c8806f30450570d5210a3075a6e42b36e99c56f3341ffe74665148002db2",
+      "bytes": 13279,
+      "sha256": "9f77b2069739a924fedf7c235a395f50698fe6301bf15a51586882dd7df328cb",
       "reasons": [
         "current proof receipt, frozen recipe, or generator"
       ]
@@ -575,6 +978,14 @@
       "sha256": "9f99945bae781be19c3880b9aacab5a8f40eb09b32db56ed232835d69005293f",
       "reasons": [
         "FinalProjectionCertificates local import closure"
+      ]
+    },
+    {
+      "path": "not-budget-compute/Root4055MainFinal.build.json",
+      "bytes": 160,
+      "sha256": "2f9fd73f687ae778ddb3d54a9bbfa4d689c9e6404c152f4268d25314ff1f84f3",
+      "reasons": [
+        "current successful Lean build receipt"
       ]
     },
     {
@@ -914,6 +1325,14 @@
       ]
     },
     {
+      "path": "not-budget-compute/env-proper-scope-reuse-summary.json",
+      "bytes": 1532,
+      "sha256": "b7a50b5bc31c3b2a413f2f9480192994623b2cfc7ad18f9a4b131bc0aedb435a",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
       "path": "not-budget-compute/env-pruned-restricted-dag.json",
       "bytes": 23570,
       "sha256": "17d2cb12f30158e481980c1294853f118814360842b3572c31c925469d2c7e04",
@@ -1010,6 +1429,22 @@
       ]
     },
     {
+      "path": "not-budget-compute/precompute-middle-state.cpp",
+      "bytes": 16704,
+      "sha256": "8775afc0197f38efb7f4dcc4e74a7d4dad50634fe5a4fe034499422b47aba776",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/prepare_i3927_precompute_bench.py",
+      "bytes": 5943,
+      "sha256": "ee5b2998586779c5d43288dccc120aa303b61142d1bb503f739ddcce46c1d5f4",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
       "path": "not-budget-compute/prepare_root4055_main.py",
       "bytes": 1992,
       "sha256": "b6564c4a4cda6c368d3a3cbd8a66f9216f62a2242dcd214f0fef3b7eda479278",
@@ -1029,6 +1464,22 @@
       "path": "not-budget-compute/root4055-pruned-dag.json",
       "bytes": 173365,
       "sha256": "63ae63288fe633ebf437deed683b20c6c6668a46115047a21f2b981214373b68",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/run_i3927_precompute_bench.py",
+      "bytes": 1932,
+      "sha256": "cf9a83f5fb195e7779dd4b19673d28510262cc2bdf6813d98aad5ea5508f1e2e",
+      "reasons": [
+        "current proof receipt, frozen recipe, or generator"
+      ]
+    },
+    {
+      "path": "not-budget-compute/runtime-risk-20261202.json",
+      "bytes": 16677,
+      "sha256": "f17779a26b28a9f2236beb0a50cd03549f1f68ab4227aafe291c50ee44456358",
       "reasons": [
         "current proof receipt, frozen recipe, or generator"
       ]
@@ -1309,6 +1760,14 @@
       "path": "not-budget/ZeroBudget.lean",
       "bytes": 1850,
       "sha256": "befbd06798bf1dce13d5f3ee0cf2537a43f5758a2309e47dfb02207ceb4688f7",
+      "reasons": [
+        "FinalProjectionCertificates local import closure"
+      ]
+    },
+    {
+      "path": "upper124910/Upper124910.lean",
+      "bytes": 1272,
+      "sha256": "5055beeae52a69baf2b86cc44f20e068236edd9282dfe0d592b87e8cfa78624c",
       "reasons": [
         "FinalProjectionCertificates local import closure"
       ]

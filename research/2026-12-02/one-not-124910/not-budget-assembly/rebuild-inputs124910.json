@@ -1,0 +1,17 @@
+{
+  "gap": {
+    "id": "L-meta-124910",
+    "kind": "value",
+    "title": "Six-by-six table 13341038215 needs exactly VALUE AND/OR/NOT gates with at most one NOT and at most two earlier wires per gate on one active row and column",
+    "template": "(\u2203 C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.FanInTwo C \u2227\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C \u2227\n  PEqualNP.NotBracket.notCount C \u2264 1 \u2227\n  C.size \u2264 @@VALUE@@ \u2227\n  PEqualNP.Represents.Represents (fun (i j : Fin 6) => Nat.testBit 13341038215 (6 * i.val + j.val)) C) \u2227\n(\u2200 C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.FanInTwo C \u2192\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C \u2192\n  PEqualNP.NotBracket.notCount C \u2264 1 \u2192\n  PEqualNP.Represents.Represents (fun (i j : Fin 6) => Nat.testBit 13341038215 (6 * i.val + j.val)) C \u2192\n  @@VALUE@@ \u2264 C.size)",
+    "value_holes": 2,
+    "file_form": "lean/PEqualNP/Outside/V_meta_124910__k<k>.lean",
+    "imports": [
+      "PEqualNP.Defs",
+      "PEqualNP.Defs.MetaComplexityLgpMono",
+      "PEqualNP.Defs.NestedCoverCircuit",
+      "PEqualNP.Defs.Represents",
+      "PEqualNP.Defs.NotBracket"
+    ]
+  }
+}

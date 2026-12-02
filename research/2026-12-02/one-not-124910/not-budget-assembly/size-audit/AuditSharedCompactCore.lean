@@ -1,0 +1,4 @@
+import SharedCompactCore124910
+#print axioms PEqualNP.Outside.V_meta_124910__k14_aux.Search.prove_submatNI
+#print axioms PEqualNP.Outside.V_meta_124910__k14_aux.Search.prove_submatNI_cases
+#print axioms PEqualNP.Outside.V_meta_124910__k14_aux.RootProjection.main_refuted_of_inputs

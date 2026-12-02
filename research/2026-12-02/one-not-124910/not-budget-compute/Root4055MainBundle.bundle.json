@@ -1,5 +1,5 @@
 {
-  "status": "generated_not_compiled",
+  "status": "kernel_checked",
   "module": "Root4055MainBundle",
   "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainBundle.lean",
   "source_sha256": "9f99945bae781be19c3880b9aacab5a8f40eb09b32db56ed232835d69005293f",
@@ -273,5 +273,6 @@
   "notes": [
     "This assembly does not certify the resulting Lean source.",
     "Each numeric leaf retains its original bounded search obligation."
-  ]
+  ],
+  "compile_receipt": "Root4055MainBundle.build.json"
 }

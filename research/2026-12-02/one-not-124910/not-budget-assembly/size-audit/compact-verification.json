@@ -1,0 +1,97 @@
+{
+  "final_source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/FinalCompact124910.lean",
+  "bytes": 504738,
+  "sha256": "7364c5f998e3b736f738a89d5ad94b8f0762c915dbd7fbd52c6c02b12a233580",
+  "full_single_file_kernel_checked": false,
+  "static_compliance": {
+    "utf8_bytes": 504738,
+    "limit_bytes": 524288,
+    "within_size_limit": true,
+    "imports": [
+      "PEqualNP.Defs"
+    ],
+    "unapproved_imports": [],
+    "late_imports": [],
+    "namespace_roots": [
+      "PEqualNP.Outside.V_meta_124910__k14_aux",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.Base",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.Budget",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.Budget.NumericalZeroBudget",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.Budget95",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.Budget95Chunks",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.Compute",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.CriticalI2047",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.I2047DirectChunks",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.InputPermutation",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.NI2007Case",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI2007",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI2007Col5",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI2047",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI3543",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RestrictedI3927",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.Root4055Main",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RootProjection",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3031",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3055",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3063",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3071",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3799",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI3991",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RootSmallI4079",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.RowSymmetry",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.ScopedI2007Old137",
+      "PEqualNP.Outside.V_meta_124910__k14_aux.Search"
+    ],
+    "foreign_namespaces": [],
+    "scope_errors": [],
+    "non_scoped_or_unapproved_options": [],
+    "option_count": 1260,
+    "forbidden_tokens": [],
+    "string_literal_marker_present": false,
+    "official_final_theorem_present": true,
+    "mode": "certificate supplied",
+    "static_checks_pass": true,
+    "official_plain_read": {
+      "exit_code": 0,
+      "output": "PLAIN: 11167 lines, declarations and proofs only (raw text, nothing stripped)\n"
+    }
+  },
+  "checks": {
+    "SharedCompactCore124910": {
+      "source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/SharedCompactCore124910.lean",
+      "sha256": "46444f64526e108df2b2ecd1679960050eb56879d9bb217bdebf4cf9ee756f13",
+      "exit_code": 0,
+      "seconds": 28.5884064389993,
+      "max_rss_kib": 4066564,
+      "log": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/SharedCompactCore124910.build.log"
+    },
+    "AuditSharedCompactCore": {
+      "source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/AuditSharedCompactCore.lean",
+      "sha256": "d95929e6411c10e1ec3b5a4904f232326617d7faa6d76b394d1b0f0fe374746c",
+      "exit_code": 0,
+      "seconds": 1.8665163639998354,
+      "max_rss_kib": 2906808,
+      "log": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/AuditSharedCompactCore.build.log"
+    },
+    "CompactNumeric3543": {
+      "source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/CompactNumeric3543.lean",
+      "sha256": "eda30e3f8148b76a857dc2a7265b4aaddb8805158514d5c2277bee2ddb3c9635",
+      "exit_code": 0,
+      "seconds": 8.592899197999941,
+      "max_rss_kib": 3353692,
+      "log": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/CompactNumeric3543.build.log"
+    },
+    "AuditCompactNumeric3543": {
+      "source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/AuditCompactNumeric3543.lean",
+      "sha256": "b2cb053ac768a6ce1d55862b4d7a41f9905670ea8d8fd08da807a72e6d7ade1a",
+      "exit_code": 0,
+      "seconds": 1.4774611810007627,
+      "max_rss_kib": 3353692,
+      "log": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/AuditCompactNumeric3543.build.log"
+    }
+  },
+  "known_linter_notes": [
+    "The compact core has two ambiguous-open warnings for Search; both are explicitly reported as resolving to the intended target helper namespace."
+  ],
+  "scope": "Only the shared compact core and an actual 29-node transformed numerical module have been recompiled. All full-candidate numerical sources were individually kernel-checked before source assembly, but the complete compact candidate still requires the final strict check."
+}

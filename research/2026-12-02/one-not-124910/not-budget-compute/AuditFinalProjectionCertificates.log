@@ -1,0 +1,6 @@
+PEqualNP.Research.RootProjection.projection_certificates_checked
+  (c : PEqualNP.Research.RootProjection.ProjectionCertificate) :
+  c ∈ PEqualNP.Research.RootProjection.mainProjectionCertificates → PEqualNP.Research.RootProjection.ProjectionValid c
+PEqualNP.Research.RootProjection.no_thirteen_with_one_not :
+  PEqualNP.Research.NotBudgetSoundness.SubRefuteN PEqualNP.Outside.V_meta_125422__k13_aux.CELL_FULL 13 1
+'PEqualNP.Research.RootProjection.no_thirteen_with_one_not' depends on axioms: [propext, Classical.choice, Quot.sound]

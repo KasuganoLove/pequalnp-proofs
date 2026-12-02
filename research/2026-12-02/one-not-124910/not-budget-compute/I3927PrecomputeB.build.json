@@ -1,0 +1,8 @@
+{
+  "module": "I3927PrecomputeB",
+  "exit_code": 0,
+  "seconds": 17.646974748999128,
+  "cpu_user": 14.953284,
+  "cpu_system": 2.224577,
+  "maxrss_kib": 4435096
+}

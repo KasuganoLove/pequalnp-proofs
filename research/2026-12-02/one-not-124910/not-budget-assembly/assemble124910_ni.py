@@ -17,6 +17,7 @@ import time
 from pathlib import Path
 
 import assemble124910 as shared
+import compact_sources as compact
 
 
 HERE = Path(__file__).resolve().parent
@@ -41,6 +42,8 @@ PLAIN_NAMES = {
     "prove_submatNI_root_obligations": "prove_submatNI_cases",
     "buildNI_refuted_of_root_obligations": "buildNI_refuted_of_cases",
     "buildN_refuted_of_root_obligations": "buildN_refuted_of_cases",
+    "profile_root_wires": "profileWires",
+    "ni_root_lanes_checked": "niRootLanesChecked",
 }
 
 
@@ -49,7 +52,7 @@ def rendered_module(text: str) -> str:
     # local theorem names without that reserved namespace-escape substring.
     for old, new in PLAIN_NAMES.items():
         text = text.replace(old, new)
-    return shared.under_one_namespace(shared.plain_module(text))
+    return shared.under_one_namespace(compact.scope_limit_options(shared.plain_module(text)))
 
 
 def minimal_module(path: Path, text: str) -> str:

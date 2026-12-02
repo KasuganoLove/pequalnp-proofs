@@ -1,0 +1,470 @@
+{
+  "status": "measured_component_compiles_passed_but_official_end_to_end_runtime_not_validated",
+  "created_utc": "2026-12-02T17:05:34.101732+00:00",
+  "pinned_checkout": "813fcea924862815ea7be10d8bf3374f241e6261",
+  "raw_component_compile_seconds": 1058.6337575029975,
+  "independent_compile_processes": 40,
+  "core_reference_seconds": 28.5884064389993,
+  "group_seconds": {
+    "I2007": 140.6883243659995,
+    "I3543": 8.903944080999281,
+    "I3927": 19.255928451000727,
+    "Seven small cases": 75.8970516419995,
+    "I2047": 356.43752710699664,
+    "Budget95 and mirror": 156.2126106529995,
+    "Root4055": 288.50703897400126,
+    "Global table glue": 12.731332229001055
+  },
+  "components": [
+    {
+      "group": "I2007",
+      "module": "I2007ScopedOld137",
+      "seconds": 3.3195237560012174,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2007ScopedOld137.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "EnvRestrictedI2007Subs",
+      "seconds": 11.550728472999253,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvRestrictedI2007Subs.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "EnvRestrictedI2007Case",
+      "seconds": 2.570742228999734,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvRestrictedI2007Case.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I3543",
+      "module": "OfficialRestrictedI3543",
+      "seconds": 8.903944080999281,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/OfficialRestrictedI3543.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I3927",
+      "module": "OfficialRestrictedI3927",
+      "seconds": 19.255928451000727,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/OfficialRestrictedI3927.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "Seven small cases",
+      "module": "RootSmallCertificates",
+      "seconds": 75.8970516419995,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/RootSmallCertificates.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2047",
+      "module": "MixedInputRoots",
+      "seconds": 4.7168748839994805,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/MixedInputRoots.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2047",
+      "module": "I2047CriticalTransports",
+      "seconds": 3.7934140439992916,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalTransports.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2047",
+      "module": "I2047CriticalProjectionBase",
+      "seconds": 6.064287335999325,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalProjectionBase.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2047",
+      "module": "I2047TopProjection",
+      "seconds": 7.462160037999638,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047TopProjection.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2047",
+      "module": "I2047CriticalSubs",
+      "seconds": 66.66536191799969,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalSubs.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2047",
+      "module": "I2047SelectedBundle",
+      "seconds": 264.5272647419988,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047SelectedBundle.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2047",
+      "module": "I2047CriticalFinal",
+      "seconds": 3.20816414500041,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalFinal.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "Budget95 and mirror",
+      "module": "EnvBudget95Bundle",
+      "seconds": 156.2126106529995,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvBudget95Bundle.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "Root4055",
+      "module": "Root4055ScopedSubs",
+      "seconds": 121.38543305600069,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055ScopedSubs.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "Root4055",
+      "module": "Root4055MainBundle",
+      "seconds": 163.5314177220007,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainBundle.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "Root4055",
+      "module": "Root4055MainFinal",
+      "seconds": 3.590188195999872,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainFinal.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "Global table glue",
+      "module": "MainProjectionCertificates",
+      "seconds": 5.168346076001399,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/MainProjectionCertificates.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "Global table glue",
+      "module": "TenProjectionCertificates",
+      "seconds": 1.6789205559998663,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/TenProjectionCertificates.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "Global table glue",
+      "module": "FinalProjectionCertificates",
+      "seconds": 5.88406559699979,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/FinalProjectionCertificates.build.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseBase",
+      "seconds": 7.392668043999947,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_0_0_6",
+      "seconds": 9.936842193999837,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_0_6_20",
+      "seconds": 9.472061456999654,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseMergeR_0_0",
+      "seconds": 3.7827660420007305,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseLiftR_0_0",
+      "seconds": 3.1875255149989243,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_1_2",
+      "seconds": 7.574729091000336,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_3_1",
+      "seconds": 6.680172426998979,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_4_4",
+      "seconds": 8.117376077001609,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_8_0_8",
+      "seconds": 8.771237052000288,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_8_8_16",
+      "seconds": 5.189893291999397,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseMergeR_0_8",
+      "seconds": 3.1112537360004353,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseLiftR_0_8",
+      "seconds": 2.877384499999607,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_9_1",
+      "seconds": 6.750351254999259,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_10_4",
+      "seconds": 6.209448756000711,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_14_2",
+      "seconds": 8.693715163999514,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseSliceR_0_16_11",
+      "seconds": 8.309127384000021,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseMergeR_0",
+      "seconds": 5.587468509000246,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseLiftR_0",
+      "seconds": 3.7380942889994913,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseMergeR",
+      "seconds": 3.458256997000717,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    },
+    {
+      "group": "I2007",
+      "module": "NI2007CaseAll",
+      "seconds": 4.406958126999598,
+      "receipt": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/compile-receipts.json",
+      "phase": "compile",
+      "processes": 1
+    }
+  ],
+  "import_only_measurement": {
+    "input_mask": 4030,
+    "lanes": 167,
+    "live_wires": 10,
+    "module": "BudgetCompute",
+    "function": "PEqualNP.Research.NotBudgetCompute.noptN",
+    "timeout": false,
+    "seconds": 3.745031016000212,
+    "exit_code": 0,
+    "user_seconds": 2.084599,
+    "system_seconds": 1.619824,
+    "peak_rss_kb": 2897360,
+    "import_only": true,
+    "sha256": "06c96bc585b9f2c66f98bf7970ad4e6e37f85361a9a6662475f46a49f47c31ca"
+  },
+  "replay_probe": {
+    "module": "OfficialRestrictedI3927",
+    "constants": 80,
+    "pure_replay_seconds": 18.397,
+    "compile_seconds": 19.255928451000727,
+    "replay_compile_ratio": 0.9553940775597299,
+    "harness": {
+      "module": "OfficialRestrictedI3927",
+      "purpose": "research-only individual-module kernel replay timing using one imported base environment",
+      "exit_code": 0,
+      "seconds": 23.82635035900057,
+      "cpu_user": 17.182676999999998,
+      "cpu_system": 5.05637,
+      "maxrss_kib": 6089344
+    }
+  },
+  "inference": {
+    "assumed_duplicate_startup_seconds": [
+      2,
+      3.745031016000212
+    ],
+    "single_flat_file_build_proxy_seconds": [
+      941.1659543179885,
+      1009.2221639419968
+    ],
+    "sequential_compile_plus_replay_proxy_seconds": [
+      1840.350333074246,
+      1973.4270423141952
+    ],
+    "ideal_half_compile_same_replay_proxy_seconds": [
+      1369.7673559152518,
+      1468.8159603431968
+    ],
+    "limitations": [
+      "Single-module replay sample; no full-file speed guarantee.",
+      "Core reference is now the checked 320714-byte SharedCompactCore124910 (28.588 seconds); the full 504738-byte compact final source still awaits its full compile and strict replay.",
+      "Imports, cache warmth, default three-thread scheduling, and source inlining may change timings.",
+      "Additional checker/definitions/verifier overhead is not included in the proxy."
+    ]
+  },
+  "official_limit": {
+    "default_proof_seconds": 1200,
+    "default_cpu_cores": 2,
+    "default_lean_threads": 3,
+    "small_runner_memory_kib": 6815744,
+    "source_workflow": "/workspace/scratch/911358bbbac2/pequalnp-proofs/.github/workflows/authoritative.yml",
+    "source_replay": "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/CheckLemma.lean",
+    "source_driver": "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/check-lean.mjs"
+  },
+  "memory": {
+    "largest_component_peak_kib": 5447388,
+    "replay_probe_peak_kib": 6089344,
+    "remaining_small_runner_kib": 726400,
+    "full_flat_replay_peak": "unmeasured"
+  },
+  "conclusion": "The measured kernel replay removes the apparent 20-minute margin. Same-speed sequential extrapolation is about 31\u201333 minutes before ancillary overhead. Actual end-to-end checker validation or a substantial reduction in kernel computation is required.",
+  "core_reference_receipt": {
+    "source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/SharedCompactCore124910.lean",
+    "sha256": "46444f64526e108df2b2ecd1679960050eb56879d9bb217bdebf4cf9ee756f13",
+    "exit_code": 0,
+    "seconds": 28.5884064389993,
+    "max_rss_kib": 4066564
+  },
+  "updated_utc": "2026-12-02T17:15:20.911852+00:00",
+  "completed_precompute_AB": {
+    "status": "both_kernel_checked_no_speedup_do_not_generalize",
+    "rows": [
+      {
+        "module": "I3927PrecomputeA",
+        "compile": {
+          "module": "I3927PrecomputeA",
+          "exit_code": 0,
+          "seconds": 15.246909614999822,
+          "cpu_user": 13.31304,
+          "cpu_system": 1.874456,
+          "maxrss_kib": 4521644
+        },
+        "replay": {
+          "module": "I3927PrecomputeA",
+          "kind": "replay",
+          "exit_code": 0,
+          "seconds": 21.703316858998733,
+          "cpu_user": 15.461582,
+          "cpu_system": 5.26618,
+          "maxrss_kib": 5808752,
+          "source_sha256": "8167e6769fe6867e5e36e069f2fc8927980bcd0d596623524cc6d28e6b099506"
+        },
+        "pure_replay_seconds": 15.188,
+        "source_bytes": 836
+      },
+      {
+        "module": "I3927PrecomputeB",
+        "compile": {
+          "module": "I3927PrecomputeB",
+          "exit_code": 0,
+          "seconds": 17.646974748999128,
+          "cpu_user": 14.953284,
+          "cpu_system": 2.224577,
+          "maxrss_kib": 4435096
+        },
+        "replay": {
+          "module": "I3927PrecomputeB",
+          "kind": "replay",
+          "exit_code": 0,
+          "seconds": 20.22928108999986,
+          "cpu_user": 14.447631,
+          "cpu_system": 4.016282,
+          "maxrss_kib": 5984332,
+          "source_sha256": "d8cc9efbdaa0cc1b0d8447f6f2052381c709c13b886728bc69889ac337a2dfd0"
+        },
+        "pure_replay_seconds": 14.939,
+        "source_bytes": 5831
+      }
+    ]
+  }
+}

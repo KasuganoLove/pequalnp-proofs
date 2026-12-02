@@ -1,0 +1,10 @@
+{
+  "module": "I3927PrecomputeB",
+  "kind": "replay",
+  "exit_code": 0,
+  "seconds": 20.22928108999986,
+  "cpu_user": 14.447631,
+  "cpu_system": 4.016282,
+  "maxrss_kib": 5984332,
+  "source_sha256": "d8cc9efbdaa0cc1b0d8447f6f2052381c709c13b886728bc69889ac337a2dfd0"
+}
