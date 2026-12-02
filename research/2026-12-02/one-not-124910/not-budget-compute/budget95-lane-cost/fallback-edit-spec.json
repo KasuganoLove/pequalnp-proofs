@@ -1,0 +1,46 @@
+{
+  "status": "transparent_source_edit_spec_not_a_proof",
+  "base_sha256": "7364c5f998e3b736f738a89d5ad94b8f0762c915dbd7fbd52c6c02b12a233580",
+  "base_bytes": 504738,
+  "result_sha256": "23dca87bb267f722401b8715b14b08293aff691ca7cb86bd37138694ddd5a24c",
+  "result_bytes": 504229,
+  "edits": [
+    {
+      "old": "def b95_main_lanes : List (Nat × Nat) := [(45760,4),(9663677001,4),(9663713856,4),(13958696960,4),(975,5),(16106127375,5),(58254,5),(15032442894,5),(15032443776,5),(45771,6),(54093,6),(11811160779,6),(11811205131,6),(11811205824,6),(13958644557,6),(13958696973,6),(13958697792,6),(15032386446,6),(15032443790,7),(11811205835,8),(13958697805,8)]\n",
+      "new": "def b95_main_lanes : List (Nat × Nat) := [(45771,6),(54093,6),(11811205131,6),(11811205824,6),(13958644557,6),(13958697792,6),(15032386446,6),(15032443790,7),(11811205835,8),(13958697805,8)]\n",
+      "expected_count": 1
+    },
+    {
+      "old": "  (ball_cons b95_0 (ball_cons b95_1 (ball_cons b95_2 (ball_cons b95_3 (ball_cons b95_5 (ball_cons b95_7 (ball_cons b95_8 (ball_cons b95_9 (ball_cons b95_10 (ball_cons b95_11 (ball_cons b95_12 (ball_cons b95_13 (ball_cons b95_14 (ball_cons b95_15 (ball_cons b95_16 (ball_cons b95_17 (ball_cons b95_18 (ball_cons b95_19 (ball_cons b95_20 (ball_cons b95_21 (ball_cons b95_22 ball_nil)))))))))))))))))))))\n",
+      "new": "  (ball_cons b95_11 (ball_cons b95_12 (ball_cons b95_14 (ball_cons b95_15 (ball_cons b95_16 (ball_cons b95_18 (ball_cons b95_19 (ball_cons b95_20 (ball_cons b95_21 (ball_cons b95_22 ball_nil))))))))))\n",
+      "expected_count": 1
+    },
+    {
+      "old": "def lanes : List (Nat × Nat) := [(45760,4),(9663677001,4),(9663713856,4),(13958696960,4),(975,5),(16106127375,5),(58254,5),(15032442894,5),(15032443776,5),(45771,6),(54093,6),(11811160779,6),(11811205131,6),(11811205824,6),(13958644557,6),(13958696973,6),(13958697792,6),(15032386446,6),(15032443790,7),(11811205835,8),(13958697805,8)]\n",
+      "new": "def lanes : List (Nat × Nat) := [(45771,6),(54093,6),(11811205131,6),(11811205824,6),(13958644557,6),(13958697792,6),(15032386446,6),(15032443790,7),(11811205835,8),(13958697805,8)]\n",
+      "expected_count": 1
+    },
+    {
+      "old": "theorem sliceR_5_13_21 :\n    ((statesR_5.drop 13).take 21).all (refuted 8) = true := by\n",
+      "new": "theorem sliceR_5_13_23 :\n    ((statesR_5.drop 13).take 23).all (refuted 8) = true := by\n",
+      "expected_count": 1
+    },
+    {
+      "old": "theorem lengthR_5 : statesR_5.length = 34 := by decide +kernel\n",
+      "new": "theorem lengthR_5 : statesR_5.length = 36 := by decide +kernel\n",
+      "expected_count": 1
+    },
+    {
+      "old": "  have tail_34 : (statesR_5.drop 34).all (refuted 8) = true :=\n    all_drop_of_length_le statesR_5 (refuted 8) 34 (Nat.le_of_eq lengthR_5)\n",
+      "new": "  have tail_36 : (statesR_5.drop 36).all (refuted 8) = true :=\n    all_drop_of_length_le statesR_5 (refuted 8) 36 (Nat.le_of_eq lengthR_5)\n",
+      "expected_count": 1
+    },
+    {
+      "old": "    all_drop_take_merge statesR_5 (refuted 8) 13 21 sliceR_5_13_21 tail_34\n",
+      "new": "    all_drop_take_merge statesR_5 (refuted 8) 13 23 sliceR_5_13_23 tail_36\n",
+      "expected_count": 1
+    }
+  ],
+  "scope": "Only budget95 main lane lists, lane-proof chain, and root5 tail coverage. Existing public APIs and all 23 proper proofs retained.",
+  "verification": "PLAIN parser passed; full fallback is not Lean checked or applied."
+}

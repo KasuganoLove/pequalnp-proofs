@@ -1,0 +1,4 @@
+STAGE module-data constants=2
+STAGE base-imported
+STAGE replay constants=2
+REPLAY module=I2047MiddleA constants=2 milliseconds=6505

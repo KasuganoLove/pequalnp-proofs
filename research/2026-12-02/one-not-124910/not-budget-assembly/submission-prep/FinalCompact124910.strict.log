@@ -1,0 +1,35 @@
+checker stage: started t=0s
+checker stage: build lock taken t=0s
+checker stage: building the verifier t=0s
+checker stage: building the file and the definitions root t=3s
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+error: PEqualNP/Outside/V_meta_124910__k14.lean:11072:2: Type mismatch: After simplification, term
+  ni_main_lanes_checked
+ has type
+  ∀
+    p ∈
+      [(6442451334, 5), (6543114246, 5), (10737418890, 5), (10905190410, 5), (15036055566, 5), (15036056448, 5),
+        (15270936576, 5), (11995755200, 7), (20401173715, 7), (3993615, 8), (119275975, 8), (119304199, 8),
+        (187478027, 8), (255591360, 8), (255651840, 8), (7633662400, 9), (24696157655, 9), (33294251999, 11),
+        (494262109, 12)],
+    S p.1 (p.2 - 1) 1
+but is expected to have type
+  ∀
+    p ∈
+      [(6442451334, 5), (6543114246, 5), (10737418890, 5), (10905190410, 5), (15036055566, 5), (15036056448, 5),
+        (15270936576, 5), (11995755200, 7), (20401173715, 7), (3993615, 8), (119275975, 8), (119304199, 8),
+        (187478027, 8), (255591360, 8), (255651840, 8), (7633662400, 9), (24696157655, 9), (33294251999, 11),
+        (494262109, 12)],
+    SubRefuteNI [63, 4032, 258048, 1056964608, 1090785345, 2181570690, 4363141380, 8726282760, 17452565520] p.1
+      (p.2 - 1) 1
+warning: PEqualNP/Outside/V_meta_124910__k14.lean:11089:5: Ambiguous namespace `Search`: it is interpreted as `_root_.PEqualNP.Outside.V_meta_124910__k14_aux.Search` because this `open` occurs inside `namespace PEqualNP.Outside.V_meta_124910__k14_aux.RootProjection`, while `_root_.PEqualNP.Search` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.PEqualNP.Outside.V_meta_124910__k14_aux.Search`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+warning: PEqualNP/Outside/V_meta_124910__k14.lean:11154:8: The declaration 'PEqualNP.Outside.V_meta_124910__k14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+Some required targets logged failures:
+- PEqualNP.Outside.V_meta_124910__k14
+error: build failed
+REJECTED (does-not-compile): PEqualNP.Outside.V_meta_124910__k14 does not build in the pinned environment

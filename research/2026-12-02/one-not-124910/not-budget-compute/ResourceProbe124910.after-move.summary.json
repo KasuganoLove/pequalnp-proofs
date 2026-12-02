@@ -1,0 +1,18 @@
+{
+  "purpose": "Official unmodified True resource probe; not the challenge theorem",
+  "command": [
+    "node",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/check-lean.mjs",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/PEqualNP/Outside/ResourceProbe124910.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/ResourceProbe124910.statement.txt",
+    "check"
+  ],
+  "seconds": 179.58651105900026,
+  "exit_code": 0,
+  "status": "finished",
+  "cpu_user": 33.682404,
+  "cpu_system": 65.789667,
+  "maxrss_kib": 7146112,
+  "max_sampled_binary_rss_kib": 7100832,
+  "raw_receipt_sha256": "7acabd4a0b2ea5e65fd371c178ce67516536bd452a00eb5a898b4dfbc7bd142b"
+}

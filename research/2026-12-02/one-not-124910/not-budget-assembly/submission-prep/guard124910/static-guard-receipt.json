@@ -1,0 +1,7 @@
+{
+  "statement_matches_prepared_template": true,
+  "statement_sha256": "385d0d27bbea648c36cd5f9ae3bec1983e1143a6f54769724b6dacec22f3ce9f",
+  "base_imports": 94,
+  "outside_imports": [],
+  "closure_verdict": "GUARD OK: closure"
+}

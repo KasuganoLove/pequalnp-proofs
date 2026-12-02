@@ -1,0 +1,405 @@
+{
+  "status": "isolated_source_generated_NOT_kernel_checked",
+  "outputs": [
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/budget95-lane-cost/fallback/EnvBudget95TenBundle.lean",
+      "source_bytes": 36693,
+      "sha256": "854228901326c2a09cbd2ba0e97ba4e6164169f4502b1205bf3b7f8e7ab73b2a",
+      "base_path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvBudget95Bundle.lean",
+      "base_bytes": 37202,
+      "byte_delta": -509,
+      "base_sha256": "b2864ff060288cddf00104ee16c7372d54b9577ea5ab9276c3ac76e5aa690b31"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/budget95-lane-cost/fallback/FinalCompact124910Budget95Ten.lean",
+      "source_bytes": 504229,
+      "sha256": "23dca87bb267f722401b8715b14b08293aff691ca7cb86bd37138694ddd5a24c",
+      "base_path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/size-audit/FinalCompact124910.lean",
+      "base_bytes": 504738,
+      "byte_delta": -509,
+      "base_sha256": "7364c5f998e3b736f738a89d5ad94b8f0762c915dbd7fbd52c6c02b12a233580"
+    }
+  ],
+  "plain_parser": {
+    "exit_code": 0,
+    "output": "PLAIN: 11167 lines, declarations and proofs only (raw text, nothing stripped)\n"
+  },
+  "old_proper_nodes_retained": 23,
+  "old_proper_calls_retained": 757,
+  "main_calls": 15518,
+  "main_candidates": 380554,
+  "total_native_calls_in_this_minimal_fallback": 16275,
+  "new_kernel_slices": 27,
+  "max_native_slice_calls": 776,
+  "kernel_slice_plan": [
+    {
+      "path": [],
+      "start": 0,
+      "count": 2,
+      "k": 9,
+      "calls": 554,
+      "candidates": 11765,
+      "module": "Budget95ChunksSliceR_0_2",
+      "new_count": 2,
+      "new_calls": 574,
+      "new_candidates": 12116
+    },
+    {
+      "path": [],
+      "start": 2,
+      "count": 2,
+      "k": 9,
+      "calls": 735,
+      "candidates": 15697,
+      "module": "Budget95ChunksSliceR_2_2",
+      "new_count": 2,
+      "new_calls": 761,
+      "new_candidates": 16019
+    },
+    {
+      "path": [],
+      "start": 4,
+      "count": 1,
+      "k": 9,
+      "calls": 316,
+      "candidates": 8456,
+      "module": "Budget95ChunksSliceR_4_1",
+      "new_count": 1,
+      "new_calls": 340,
+      "new_candidates": 9086
+    },
+    {
+      "path": [
+        5
+      ],
+      "start": 0,
+      "count": 13,
+      "k": 8,
+      "calls": 740,
+      "candidates": 13283,
+      "module": "Budget95ChunksSliceR_5_0_13",
+      "new_count": 13,
+      "new_calls": 776,
+      "new_candidates": 14020
+    },
+    {
+      "path": [
+        5
+      ],
+      "start": 13,
+      "count": 21,
+      "k": 8,
+      "calls": 470,
+      "candidates": 7576,
+      "module": "Budget95ChunksSliceR_5_13_21",
+      "new_count": 23,
+      "new_calls": 496,
+      "new_candidates": 8171
+    },
+    {
+      "path": [],
+      "start": 6,
+      "count": 1,
+      "k": 9,
+      "calls": 579,
+      "candidates": 13309,
+      "module": "Budget95ChunksSliceR_6_1",
+      "new_count": 1,
+      "new_calls": 633,
+      "new_candidates": 14538
+    },
+    {
+      "path": [
+        7
+      ],
+      "start": 0,
+      "count": 25,
+      "k": 8,
+      "calls": 742,
+      "candidates": 15197,
+      "module": "Budget95ChunksSliceR_7_0_25",
+      "new_count": 25,
+      "new_calls": 748,
+      "new_candidates": 15358
+    },
+    {
+      "path": [
+        7
+      ],
+      "start": 25,
+      "count": 9,
+      "k": 8,
+      "calls": 58,
+      "candidates": 1351,
+      "module": "Budget95ChunksSliceR_7_25_9",
+      "new_count": 9,
+      "new_calls": 58,
+      "new_candidates": 1351
+    },
+    {
+      "path": [],
+      "start": 8,
+      "count": 1,
+      "k": 9,
+      "calls": 524,
+      "candidates": 12180,
+      "module": "Budget95ChunksSliceR_8_1",
+      "new_count": 1,
+      "new_calls": 561,
+      "new_candidates": 13048
+    },
+    {
+      "path": [],
+      "start": 9,
+      "count": 1,
+      "k": 9,
+      "calls": 729,
+      "candidates": 18850,
+      "module": "Budget95ChunksSliceR_9_1",
+      "new_count": 1,
+      "new_calls": 729,
+      "new_candidates": 18850
+    },
+    {
+      "path": [
+        10
+      ],
+      "start": 0,
+      "count": 20,
+      "k": 8,
+      "calls": 748,
+      "candidates": 14008,
+      "module": "Budget95ChunksSliceR_10_0_20",
+      "new_count": 20,
+      "new_calls": 757,
+      "new_candidates": 14185
+    },
+    {
+      "path": [
+        10
+      ],
+      "start": 20,
+      "count": 14,
+      "k": 8,
+      "calls": 161,
+      "candidates": 2540,
+      "module": "Budget95ChunksSliceR_10_20_14",
+      "new_count": 14,
+      "new_calls": 172,
+      "new_candidates": 2694
+    },
+    {
+      "path": [],
+      "start": 11,
+      "count": 1,
+      "k": 9,
+      "calls": 581,
+      "candidates": 13357,
+      "module": "Budget95ChunksSliceR_11_1",
+      "new_count": 1,
+      "new_calls": 596,
+      "new_candidates": 13729
+    },
+    {
+      "path": [
+        12
+      ],
+      "start": 0,
+      "count": 13,
+      "k": 8,
+      "calls": 597,
+      "candidates": 11696,
+      "module": "Budget95ChunksSliceR_12_0_13",
+      "new_count": 13,
+      "new_calls": 618,
+      "new_candidates": 12143
+    },
+    {
+      "path": [
+        12
+      ],
+      "start": 13,
+      "count": 21,
+      "k": 8,
+      "calls": 461,
+      "candidates": 9088,
+      "module": "Budget95ChunksSliceR_12_13_21",
+      "new_count": 21,
+      "new_calls": 487,
+      "new_candidates": 9579
+    },
+    {
+      "path": [],
+      "start": 13,
+      "count": 1,
+      "k": 9,
+      "calls": 524,
+      "candidates": 12132,
+      "module": "Budget95ChunksSliceR_13_1",
+      "new_count": 1,
+      "new_calls": 540,
+      "new_candidates": 12463
+    },
+    {
+      "path": [],
+      "start": 14,
+      "count": 1,
+      "k": 9,
+      "calls": 730,
+      "candidates": 18850,
+      "module": "Budget95ChunksSliceR_14_1",
+      "new_count": 1,
+      "new_calls": 743,
+      "new_candidates": 19181
+    },
+    {
+      "path": [],
+      "start": 15,
+      "count": 1,
+      "k": 9,
+      "calls": 384,
+      "candidates": 7797,
+      "module": "Budget95ChunksSliceR_15_1",
+      "new_count": 1,
+      "new_calls": 386,
+      "new_candidates": 7838
+    },
+    {
+      "path": [],
+      "start": 16,
+      "count": 1,
+      "k": 9,
+      "calls": 571,
+      "candidates": 11550,
+      "module": "Budget95ChunksSliceR_16_1",
+      "new_count": 1,
+      "new_calls": 571,
+      "new_candidates": 11550
+    },
+    {
+      "path": [],
+      "start": 17,
+      "count": 2,
+      "k": 9,
+      "calls": 577,
+      "candidates": 13598,
+      "module": "Budget95ChunksSliceR_17_2",
+      "new_count": 2,
+      "new_calls": 579,
+      "new_candidates": 13639
+    },
+    {
+      "path": [],
+      "start": 19,
+      "count": 2,
+      "k": 9,
+      "calls": 663,
+      "candidates": 18291,
+      "module": "Budget95ChunksSliceR_19_2",
+      "new_count": 2,
+      "new_calls": 663,
+      "new_candidates": 18291
+    },
+    {
+      "path": [],
+      "start": 21,
+      "count": 1,
+      "k": 9,
+      "calls": 499,
+      "candidates": 13876,
+      "module": "Budget95ChunksSliceR_21_1",
+      "new_count": 1,
+      "new_calls": 499,
+      "new_candidates": 13876
+    },
+    {
+      "path": [],
+      "start": 22,
+      "count": 2,
+      "k": 9,
+      "calls": 672,
+      "candidates": 19671,
+      "module": "Budget95ChunksSliceR_22_2",
+      "new_count": 2,
+      "new_calls": 683,
+      "new_candidates": 19990
+    },
+    {
+      "path": [
+        24
+      ],
+      "start": 0,
+      "count": 18,
+      "k": 8,
+      "calls": 746,
+      "candidates": 26153,
+      "module": "Budget95ChunksSliceR_24_0_18",
+      "new_count": 18,
+      "new_calls": 770,
+      "new_candidates": 26761
+    },
+    {
+      "path": [
+        24
+      ],
+      "start": 18,
+      "count": 11,
+      "k": 8,
+      "calls": 601,
+      "candidates": 21680,
+      "module": "Budget95ChunksSliceR_24_18_11",
+      "new_count": 11,
+      "new_calls": 635,
+      "new_candidates": 22656
+    },
+    {
+      "path": [
+        24
+      ],
+      "start": 29,
+      "count": 17,
+      "k": 8,
+      "calls": 703,
+      "candidates": 24163,
+      "module": "Budget95ChunksSliceR_24_29_17",
+      "new_count": 17,
+      "new_calls": 739,
+      "new_candidates": 25217
+    },
+    {
+      "path": [
+        24
+      ],
+      "start": 46,
+      "count": 26,
+      "k": 8,
+      "calls": 363,
+      "candidates": 12971,
+      "module": "Budget95ChunksSliceR_24_46_26",
+      "new_count": 26,
+      "new_calls": 399,
+      "new_candidates": 13997
+    }
+  ],
+  "only_internal_renamed_theorem": "Budget95Chunks.sliceR_5_13_21 -> sliceR_5_13_23",
+  "public_interfaces_unchanged": [
+    "Budget95.b95_inputs",
+    "Budget95.b95_main",
+    "Budget95.b95_mirror",
+    "Budget95Chunks.lowerBound"
+  ],
+  "must_recheck": [
+    "All 27 numerical slice theorems under the changed lanes and guard",
+    "Budget95Chunks.profile_root_wires, all length/merge/expansion coverage lemmas, especially root5 children=36",
+    "Budget95Chunks.nodeParameters and refutedNode",
+    "Budget95.b95_main_lanes_checked against selected 10 existing proper bounds",
+    "Budget95.b95_main, b95_mirror, final projection coverage, exact14 theorem and axiom audit",
+    "Complete official strict checker on the newly hashed final single file"
+  ],
+  "notes": [
+    "Original sources were not edited; do not import this bundle together with EnvBudget95Bundle because declaration names are intentionally preserved.",
+    "Only two lane literals, their lane-proof chain, and root5 last slice/coverage change mathematically. Existing 23 proper proofs are retained verbatim.",
+    "Four slices exceed the original scheduling heuristic of 750 calls slightly; maximum776 is recorded, not a formal limitation.",
+    "The full 10-lane certificate is not checked. Only an identical 729-call root has been kernel checked, with pure replay10.516s\u21928.302s."
+  ]
+}

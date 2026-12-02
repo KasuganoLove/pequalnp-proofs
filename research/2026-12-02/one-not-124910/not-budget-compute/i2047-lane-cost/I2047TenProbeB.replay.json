@@ -1,0 +1,11 @@
+{
+  "module": "I2047TenProbeB",
+  "kind": "replay",
+  "exit_code": 0,
+  "seconds": 16.173997380999936,
+  "cpu_user": 11.051299000000004,
+  "cpu_system": 5.0598600000000005,
+  "maxrss_kib": 5446716,
+  "pure_replay_seconds": 8.968,
+  "source_sha256": "5a49a96bbf764e6751aef7d8814759fa61107c8c2d7828378109e56a17cc848b"
+}

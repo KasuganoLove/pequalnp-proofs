@@ -1,0 +1,74 @@
+{
+  "status": "both_kernel_checked_modest_speedup_high_source_cost_do_not_generalize",
+  "original_slice": "I2047DirectChunksSliceR_1_29_13_13",
+  "native_root_index": 5,
+  "ancestry": [
+    5,
+    29
+  ],
+  "slice_start": 13,
+  "slice_count": 13,
+  "remaining_gates": 9,
+  "calls": 482,
+  "candidates": 18357,
+  "unique_wires": 19,
+  "unique_large_nats": 92,
+  "parameters_unchanged": true,
+  "variants": [
+    {
+      "module": "I2047MiddleA",
+      "bytes": 471,
+      "sha256": "1ea809ab24a44559f9ad02dd17dd7b5fc8f1b4dcbd2e262742667ebc7d6054d7",
+      "compile": {
+        "module": "I2047MiddleA",
+        "exit_code": 0,
+        "seconds": 14.208245439998791,
+        "cpu_user": 8.549852,
+        "cpu_system": 2.973999,
+        "maxrss_kib": 3388728
+      },
+      "replay": {
+        "module": "I2047MiddleA",
+        "kind": "replay",
+        "exit_code": 0,
+        "seconds": 15.91567497199867,
+        "cpu_user": 8.011058,
+        "cpu_system": 7.241752,
+        "maxrss_kib": 5115052,
+        "source_sha256": "1ea809ab24a44559f9ad02dd17dd7b5fc8f1b4dcbd2e262742667ebc7d6054d7"
+      },
+      "pure_replay_seconds": 6.505,
+      "compile_cpu_seconds": 11.523851
+    },
+    {
+      "module": "I2047MiddleB",
+      "bytes": 12835,
+      "sha256": "1cdbc638a5cfb62fba1518c426340d8fcef2db73f6112df1a3fa7b9181e633f1",
+      "compile": {
+        "module": "I2047MiddleB",
+        "exit_code": 0,
+        "seconds": 10.720332433000294,
+        "cpu_user": 8.316609999999999,
+        "cpu_system": 2.019078,
+        "maxrss_kib": 3384868
+      },
+      "replay": {
+        "module": "I2047MiddleB",
+        "kind": "replay",
+        "exit_code": 0,
+        "seconds": 13.073091550000754,
+        "cpu_user": 7.678545,
+        "cpu_system": 5.319610999999999,
+        "maxrss_kib": 5050208,
+        "source_sha256": "1cdbc638a5cfb62fba1518c426340d8fcef2db73f6112df1a3fa7b9181e633f1"
+      },
+      "pure_replay_seconds": 5.377,
+      "compile_cpu_seconds": 10.335688
+    }
+  ],
+  "search_unchanged": true,
+  "source_growth_bytes": 12364,
+  "pure_replay_ratio": 0.8265949269792467,
+  "compile_cpu_ratio": 0.8968953173726386,
+  "conclusion": "Fixed intermediate states save 17.3% pure replay on this one 482-call slice, but cost 12,364 source bytes; stop expansion and prioritize fewer-lane numeric kernels."
+}

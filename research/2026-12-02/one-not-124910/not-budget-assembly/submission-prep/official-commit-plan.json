@@ -1,0 +1,16 @@
+{
+  "base_commit": "b835ff5b64be28697e5cf107c5354cbaf7257407",
+  "base_tree": "975c1f831e8f8a9904ebff4966f0d69f3d65bfcc",
+  "head": "813fcea924862815ea7be10d8bf3374f241e6261",
+  "trusted_path_diff": "",
+  "stop_entry": "",
+  "existing_target_entry": "",
+  "branch_name": "proof/L-meta-124910-k14-20261203",
+  "target_path": "lean/PEqualNP/Outside/V_meta_124910__k14.lean",
+  "blob_sha": "ae7b450ff3c9ec5e081807c01e2bfa6a123d487a",
+  "expected_tree_sha": "9fbdf0b01d1586bf55c8bef0a11fd785256e04cf",
+  "source_sha256": "7364c5f998e3b736f738a89d5ad94b8f0762c915dbd7fbd52c6c02b12a233580",
+  "source_bytes": 504738,
+  "source_characters": 493206,
+  "one_file_diff": "A\tlean/PEqualNP/Outside/V_meta_124910__k14.lean"
+}

@@ -1,0 +1,56 @@
+{
+  "source": "/home/agent/.elan/toolchains/leanprover--lean4---v4.36.0",
+  "destination": "/workspace/scratch/911358bbbac2/pnp-toolchains/leanprover--lean4---v4.36.0",
+  "start_utc": "2026-12-02T17:36:02Z",
+  "shmem_before_kib": 3241060,
+  "protected_before": {
+    "lean/lakefile.toml": "ee756ab61cf24d2fd5f561d89080cf162e34f35b06d9b6101bc680ef1619a7bf",
+    "lean/lake-manifest.json": "d0af863cde532caaef1b1bee0d63ec47100208e33e488309cb80abc88b8f1509",
+    "lean/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "tools/check-lean.mjs": "353334396ecc2c5ca2dca07f00d26b771834c2a686490dbe87b55072f5c02b1d",
+    "lean/CheckLemma.lean": "86997b026ef2b80d738df77f4c214166cf5b0b2ea8cc98d4bd3c8b5e420dbdd5",
+    "tools/build.sh": "0ddbc90616593ec69d54a4154be17af1f79b876db03cb3f0f16f691e3ca693a3",
+    "tools/bin/lake": "cb93d28f2d24e6fbff5fcd5bd408b54184119040b254a5e25c11cfb9e41a1cac",
+    "lean/.lake/build/bin/checklemma": "c054706e156f68090c9f3b0e4fca61d2a6c85a6077e6366d18cc31009520b620"
+  },
+  "semantics_before": {
+    "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lean_prefix": "/home/agent/.elan/toolchains/leanprover--lean4---v4.36.0",
+    "lake_sysroot": "/home/agent/.elan/toolchains/leanprover--lean4---v4.36.0"
+  },
+  "committed_source_hashes": {
+    "lean/lakefile.toml": "ee756ab61cf24d2fd5f561d89080cf162e34f35b06d9b6101bc680ef1619a7bf",
+    "lean/lake-manifest.json": "d0af863cde532caaef1b1bee0d63ec47100208e33e488309cb80abc88b8f1509",
+    "lean/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "tools/check-lean.mjs": "353334396ecc2c5ca2dca07f00d26b771834c2a686490dbe87b55072f5c02b1d",
+    "lean/CheckLemma.lean": "86997b026ef2b80d738df77f4c214166cf5b0b2ea8cc98d4bd3c8b5e420dbdd5",
+    "tools/build.sh": "0ddbc90616593ec69d54a4154be17af1f79b876db03cb3f0f16f691e3ca693a3",
+    "tools/bin/lake": "cb93d28f2d24e6fbff5fcd5bd408b54184119040b254a5e25c11cfb9e41a1cac"
+  },
+  "file_count": 18248,
+  "entry_count": 18900,
+  "file_bytes": 3216410722,
+  "destination_free_before": 8128958464,
+  "semantics_after": {
+    "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "lean_prefix": "/workspace/scratch/911358bbbac2/pnp-toolchains/leanprover--lean4---v4.36.0",
+    "lake_sysroot": "/workspace/scratch/911358bbbac2/pnp-toolchains/leanprover--lean4---v4.36.0"
+  },
+  "protected_after": {
+    "lean/lakefile.toml": "ee756ab61cf24d2fd5f561d89080cf162e34f35b06d9b6101bc680ef1619a7bf",
+    "lean/lake-manifest.json": "d0af863cde532caaef1b1bee0d63ec47100208e33e488309cb80abc88b8f1509",
+    "lean/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "tools/check-lean.mjs": "353334396ecc2c5ca2dca07f00d26b771834c2a686490dbe87b55072f5c02b1d",
+    "lean/CheckLemma.lean": "86997b026ef2b80d738df77f4c214166cf5b0b2ea8cc98d4bd3c8b5e420dbdd5",
+    "tools/build.sh": "0ddbc90616593ec69d54a4154be17af1f79b876db03cb3f0f16f691e3ca693a3",
+    "tools/bin/lake": "cb93d28f2d24e6fbff5fcd5bd408b54184119040b254a5e25c11cfb9e41a1cac",
+    "lean/.lake/build/bin/checklemma": "c054706e156f68090c9f3b0e4fca61d2a6c85a6077e6366d18cc31009520b620"
+  },
+  "shmem_after_kib": 56812,
+  "seconds": 27.04785417200037,
+  "manifest_equal": true,
+  "protected_equal": true,
+  "symlink_target": "/workspace/scratch/911358bbbac2/pnp-toolchains/leanprover--lean4---v4.36.0",
+  "destination_free_after": 4857163776,
+  "status": "completed"
+}

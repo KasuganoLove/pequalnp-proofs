@@ -1,0 +1,4 @@
+STAGE module-data constants=32
+STAGE base-imported
+STAGE replay constants=32
+REPLAY module=I2047TenProbeB constants=32 milliseconds=8968

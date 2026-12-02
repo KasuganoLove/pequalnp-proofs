@@ -1,0 +1,10 @@
+{
+  "module": "Budget95LaneA",
+  "kind": "replay",
+  "exit_code": 0,
+  "seconds": 22.10300790399924,
+  "cpu_user": 12.125391,
+  "cpu_system": 8.840025,
+  "maxrss_kib": 5409292,
+  "source_sha256": "efaba0f7765e26d46545cd2815670f198a226c29bda3bf04726bd2aca38c427d"
+}

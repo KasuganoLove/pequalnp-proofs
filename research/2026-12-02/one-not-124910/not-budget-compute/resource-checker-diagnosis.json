@@ -1,0 +1,74 @@
+{
+  "scope": "Local environment diagnosis only; successful True probe is not the L-meta-124910 result",
+  "status": "unmodified_official_true_probe_accepted_after_toolchain_relocation",
+  "before": {
+    "last_complete_sample_seconds": 256.896,
+    "binary_cpu_seconds": 114.72,
+    "read_bytes": 135796244480,
+    "rss_kib": 3655984,
+    "verifier_verdict": null,
+    "monitor_status": "monitor_error_no_verifier_verdict",
+    "limitation": "The old monitor failed in a /proc permission race before collecting the child exit status; no deadlock, OOM, rejection, or proof verdict is inferred."
+  },
+  "relocation": {
+    "source": "/home/agent/.elan/toolchains/leanprover--lean4---v4.36.0",
+    "destination": "/workspace/scratch/911358bbbac2/pnp-toolchains/leanprover--lean4---v4.36.0",
+    "file_count": 18248,
+    "entry_count": 18900,
+    "file_bytes": 3216410722,
+    "manifest_equal": true,
+    "protected_equal": true,
+    "shmem_before_kib": 3241060,
+    "shmem_after_kib": 56812,
+    "seconds": 27.04785417200037,
+    "semantics_before": {
+      "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "lean_prefix": "/home/agent/.elan/toolchains/leanprover--lean4---v4.36.0",
+      "lake_sysroot": "/home/agent/.elan/toolchains/leanprover--lean4---v4.36.0"
+    },
+    "semantics_after": {
+      "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "lean_prefix": "/workspace/scratch/911358bbbac2/pnp-toolchains/leanprover--lean4---v4.36.0",
+      "lake_sysroot": "/workspace/scratch/911358bbbac2/pnp-toolchains/leanprover--lean4---v4.36.0"
+    }
+  },
+  "after": {
+    "seconds": 179.58651105900026,
+    "exit_code": 0,
+    "status": "finished",
+    "cpu_user": 33.682404,
+    "cpu_system": 65.789667,
+    "maxrss_kib": 7146112,
+    "max_sampled_binary_rss_kib": 7100832
+  },
+  "accepted": true,
+  "axioms": [],
+  "kernel_rechecked_constants": 2147,
+  "post_run_protected_bytes_equal": true,
+  "post_run_protected_sha256": {
+    "lean/lakefile.toml": "ee756ab61cf24d2fd5f561d89080cf162e34f35b06d9b6101bc680ef1619a7bf",
+    "lean/lake-manifest.json": "d0af863cde532caaef1b1bee0d63ec47100208e33e488309cb80abc88b8f1509",
+    "lean/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "tools/check-lean.mjs": "353334396ecc2c5ca2dca07f00d26b771834c2a686490dbe87b55072f5c02b1d",
+    "lean/CheckLemma.lean": "86997b026ef2b80d738df77f4c214166cf5b0b2ea8cc98d4bd3c8b5e420dbdd5",
+    "tools/build.sh": "0ddbc90616593ec69d54a4154be17af1f79b876db03cb3f0f16f691e3ca693a3",
+    "tools/bin/lake": "cb93d28f2d24e6fbff5fcd5bd408b54184119040b254a5e25c11cfb9e41a1cac",
+    "lean/.lake/build/bin/checklemma": "c054706e156f68090c9f3b0e4fca61d2a6c85a6077e6366d18cc31009520b620"
+  },
+  "oom_counter_delta_during_completed_probe": 0,
+  "interpretation": [
+    "The verifier was active and repeatedly reading file pages; sleeping Lake parent was not evidence of a deadlock.",
+    "The pinned toolchain occupied tmpfs without swap, consuming approximately 3.04 GiB that became reclaimable after a byte-preserving move to ext4.",
+    "The complete unchanged checker now finishes this True probe. Other cache state also changed between runs, so this is evidence of a practical repair rather than an isolated benchmark of only one variable.",
+    "The roughly 180 second baseline and 6.815 GiB peak RSS are measured local costs, not a guarantee for the official runner or full candidate.",
+    "No checker, rule, build configuration, validation setting, library content, or proof content was changed."
+  ],
+  "receipts": [
+    "toolchain-relocation-report.json",
+    "toolchain-relocation-manifest-before.json",
+    "toolchain-relocation-manifest-after.json",
+    "ResourceProbe124910.long-procdiag.json",
+    "ResourceProbe124910.after-move.json",
+    "ResourceProbe124910.after-move.log"
+  ]
+}

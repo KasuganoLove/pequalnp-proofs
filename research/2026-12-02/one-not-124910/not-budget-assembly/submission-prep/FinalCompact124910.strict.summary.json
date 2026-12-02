@@ -1,0 +1,64 @@
+{
+  "purpose": "Full candidate checked with the original official checker",
+  "task": "L-meta-124910",
+  "value": 14,
+  "started_utc": "2026-12-02T17:42:25.752108+00:00",
+  "command": [
+    "node",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/check-lean.mjs",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/PEqualNP/Outside/V_meta_124910__k14.lean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/submission-prep/guard124910/statement.txt",
+    "check"
+  ],
+  "source_bytes": 504738,
+  "hashes_before": {
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/PEqualNP/Outside/V_meta_124910__k14.lean": "7364c5f998e3b736f738a89d5ad94b8f0762c915dbd7fbd52c6c02b12a233580",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/submission-prep/guard124910/statement.txt": "385d0d27bbea648c36cd5f9ae3bec1983e1143a6f54769724b6dacec22f3ce9f",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/check-lean.mjs": "353334396ecc2c5ca2dca07f00d26b771834c2a686490dbe87b55072f5c02b1d",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/check-lean-memory.mjs": "830f1cd590480fee8ee79157d1e3c3f275159e7d826d8bc726917cecebd42da8",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/build.sh": "0ddbc90616593ec69d54a4154be17af1f79b876db03cb3f0f16f691e3ca693a3",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/CheckLemma.lean": "86997b026ef2b80d738df77f4c214166cf5b0b2ea8cc98d4bd3c8b5e420dbdd5",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/lakefile.toml": "ee756ab61cf24d2fd5f561d89080cf162e34f35b06d9b6101bc680ef1619a7bf",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/lake-manifest.json": "d0af863cde532caaef1b1bee0d63ec47100208e33e488309cb80abc88b8f1509",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/.lake/build/bin/checklemma": "c054706e156f68090c9f3b0e4fca61d2a6c85a6077e6366d18cc31009520b620"
+  },
+  "status": "finished",
+  "exit_code": 1,
+  "seconds": 1257.659932644001,
+  "cpu_user": 1150.731539,
+  "cpu_system": 183.647333,
+  "maxrss_kib": 6653624,
+  "hashes_after": {
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/PEqualNP/Outside/V_meta_124910__k14.lean": "7364c5f998e3b736f738a89d5ad94b8f0762c915dbd7fbd52c6c02b12a233580",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/submission-prep/guard124910/statement.txt": "385d0d27bbea648c36cd5f9ae3bec1983e1143a6f54769724b6dacec22f3ce9f",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/check-lean.mjs": "353334396ecc2c5ca2dca07f00d26b771834c2a686490dbe87b55072f5c02b1d",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/check-lean-memory.mjs": "830f1cd590480fee8ee79157d1e3c3f275159e7d826d8bc726917cecebd42da8",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/build.sh": "0ddbc90616593ec69d54a4154be17af1f79b876db03cb3f0f16f691e3ca693a3",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/CheckLemma.lean": "86997b026ef2b80d738df77f4c214166cf5b0b2ea8cc98d4bd3c8b5e420dbdd5",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/lakefile.toml": "ee756ab61cf24d2fd5f561d89080cf162e34f35b06d9b6101bc680ef1619a7bf",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/lake-manifest.json": "d0af863cde532caaef1b1bee0d63ec47100208e33e488309cb80abc88b8f1509",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/lean/.lake/build/bin/checklemma": "c054706e156f68090c9f3b0e4fca61d2a6c85a6077e6366d18cc31009520b620"
+  },
+  "input_and_checker_bytes_unchanged": true,
+  "accepted": false,
+  "terminal_verdict": "REJECTED (does-not-compile): PEqualNP.Outside.V_meta_124910__k14 does not build in the pinned environment",
+  "compiler_error_locations": [
+    "error: PEqualNP/Outside/V_meta_124910__k14.lean:11072:2: Type mismatch: After simplification, term"
+  ],
+  "result_class": "rejected_does_not_compile",
+  "raw_receipt_sha256": "689edbe72aa71b7eec1b8ab957dbfa4116362875929469c733e9b34f9747e8d7",
+  "raw_receipt_bytes": 89644,
+  "raw_receipt_relative_path": "not-budget-assembly/submission-prep/FinalCompact124910.strict.json",
+  "process_samples_omitted": 41,
+  "sampled_peak_rss_kib_by_executable": {
+    "node": 273316,
+    "/bin/sh": 824,
+    "/home/agent/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lake": 907808,
+    "/workspace/scratch/911358bbbac2/pnp-toolchains/leanprover--lean4---v4.36.0/bin/lean": 6321128
+  },
+  "source_compilation_reached_verifier": false,
+  "local_wall_at_most_twenty_minutes": false,
+  "official_runner_runtime_guarantee": false
+}

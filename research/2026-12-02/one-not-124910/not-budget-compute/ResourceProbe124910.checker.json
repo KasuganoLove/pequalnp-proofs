@@ -1,0 +1,8 @@
+{
+  "purpose": "local official-checker resource baseline only; statement True; not a challenge-unit result",
+  "exit_code": 124,
+  "seconds": 181.5613139420002,
+  "cpu_user": 6.950853,
+  "cpu_system": 7.98097,
+  "maxrss_kib": 2902604
+}

@@ -1,0 +1,29 @@
+{
+  "status": "generated_not_yet_Lean",
+  "original_slice": "I2047DirectChunksSliceR_1_29_13_13",
+  "native_root_index": 5,
+  "ancestry": [
+    5,
+    29
+  ],
+  "slice_start": 13,
+  "slice_count": 13,
+  "remaining_gates": 9,
+  "calls": 482,
+  "candidates": 18357,
+  "unique_wires": 19,
+  "unique_large_nats": 92,
+  "parameters_unchanged": true,
+  "variants": [
+    {
+      "module": "I2047MiddleA",
+      "bytes": 471,
+      "sha256": "1ea809ab24a44559f9ad02dd17dd7b5fc8f1b4dcbd2e262742667ebc7d6054d7"
+    },
+    {
+      "module": "I2047MiddleB",
+      "bytes": 12835,
+      "sha256": "1cdbc638a5cfb62fba1518c426340d8fcef2db73f6112df1a3fa7b9181e633f1"
+    }
+  ]
+}

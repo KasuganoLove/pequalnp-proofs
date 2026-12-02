@@ -1,0 +1,8 @@
+{
+  "module": "I2047TenProbeA",
+  "exit_code": 0,
+  "seconds": 10.366973207999763,
+  "cpu_user": 8.170982,
+  "cpu_system": 1.96068,
+  "maxrss_kib": 3645424
+}

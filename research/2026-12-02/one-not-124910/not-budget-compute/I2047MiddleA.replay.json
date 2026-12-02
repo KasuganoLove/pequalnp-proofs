@@ -1,0 +1,10 @@
+{
+  "module": "I2047MiddleA",
+  "kind": "replay",
+  "exit_code": 0,
+  "seconds": 15.91567497199867,
+  "cpu_user": 8.011058,
+  "cpu_system": 7.241752,
+  "maxrss_kib": 5115052,
+  "source_sha256": "1ea809ab24a44559f9ad02dd17dd7b5fc8f1b4dcbd2e262742667ebc7d6054d7"
+}

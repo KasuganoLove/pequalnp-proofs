@@ -1,0 +1,417 @@
+{
+  "status": "read_only_analysis_no_source_or_Lean_run",
+  "bundle_receipt": {
+    "module": "I2047SelectedBundle",
+    "exit_code": 0,
+    "seconds": 264.5272647419988,
+    "cpu_user": 240.66770499999998,
+    "cpu_system": 23.771534,
+    "maxrss_kib": 4187868
+  },
+  "independent_receipts_count": 21,
+  "manifest_module_count": 56,
+  "receipt_stats": {
+    "definitions": {
+      "count": 1,
+      "wall_sum": 4.267208368999491,
+      "cpu_sum": 4.252463,
+      "wall_min": 4.267208368999491,
+      "wall_max": 4.267208368999491
+    },
+    "kernel_slice": {
+      "count": 14,
+      "wall_sum": 125.52642854900114,
+      "cpu_sum": 125.187968,
+      "wall_min": 4.51665794100154,
+      "wall_max": 12.07904566200159
+    },
+    "merge": {
+      "count": 3,
+      "wall_sum": 11.063694666996525,
+      "cpu_sum": 11.041660999999994,
+      "wall_min": 3.3986380789992836,
+      "wall_max": 3.9798103229986737
+    },
+    "expansion": {
+      "count": 3,
+      "wall_sum": 10.734770973000195,
+      "cpu_sum": 10.723235000000003,
+      "wall_min": 3.380644652999763,
+      "wall_max": 3.9068369180004083
+    }
+  },
+  "plans": [
+    {
+      "cap": 750,
+      "kernel_slices": 37,
+      "expansions": 8,
+      "merges": 9,
+      "modules_with_base_and_final": 56,
+      "slice_calls_sum": 18025,
+      "slice_candidates_sum": 698287,
+      "expanded_exclusive_candidates": 565,
+      "max_slice_calls": 746,
+      "max_slice_candidates": 35155,
+      "expanded_nodes": [
+        {
+          "path": [
+            0
+          ],
+          "calls": 4298,
+          "candidates": 140153,
+          "exclusive_candidates": 64,
+          "nchildren": 40
+        },
+        {
+          "path": [
+            0,
+            16
+          ],
+          "calls": 968,
+          "candidates": 23612,
+          "exclusive_candidates": 49,
+          "nchildren": 24
+        },
+        {
+          "path": [
+            1
+          ],
+          "calls": 13735,
+          "candidates": 558699,
+          "exclusive_candidates": 81,
+          "nchildren": 56
+        },
+        {
+          "path": [
+            1,
+            1
+          ],
+          "calls": 1703,
+          "candidates": 66008,
+          "exclusive_candidates": 81,
+          "nchildren": 32
+        },
+        {
+          "path": [
+            1,
+            15
+          ],
+          "calls": 1196,
+          "candidates": 48713,
+          "exclusive_candidates": 81,
+          "nchildren": 24
+        },
+        {
+          "path": [
+            1,
+            27
+          ],
+          "calls": 2010,
+          "candidates": 69515,
+          "exclusive_candidates": 64,
+          "nchildren": 33
+        },
+        {
+          "path": [
+            1,
+            29
+          ],
+          "calls": 1223,
+          "candidates": 46596,
+          "exclusive_candidates": 81,
+          "nchildren": 26
+        },
+        {
+          "path": [
+            1,
+            31
+          ],
+          "calls": 1453,
+          "candidates": 52262,
+          "exclusive_candidates": 64,
+          "nchildren": 27
+        }
+      ]
+    },
+    {
+      "cap": 1000,
+      "kernel_slices": 27,
+      "expansions": 7,
+      "merges": 8,
+      "modules_with_base_and_final": 44,
+      "slice_calls_sum": 18026,
+      "slice_candidates_sum": 698336,
+      "expanded_exclusive_candidates": 516,
+      "max_slice_calls": 995,
+      "max_slice_candidates": 51725,
+      "expanded_nodes": [
+        {
+          "path": [
+            0
+          ],
+          "calls": 4298,
+          "candidates": 140153,
+          "exclusive_candidates": 64,
+          "nchildren": 40
+        },
+        {
+          "path": [
+            1
+          ],
+          "calls": 13735,
+          "candidates": 558699,
+          "exclusive_candidates": 81,
+          "nchildren": 56
+        },
+        {
+          "path": [
+            1,
+            1
+          ],
+          "calls": 1703,
+          "candidates": 66008,
+          "exclusive_candidates": 81,
+          "nchildren": 32
+        },
+        {
+          "path": [
+            1,
+            15
+          ],
+          "calls": 1196,
+          "candidates": 48713,
+          "exclusive_candidates": 81,
+          "nchildren": 24
+        },
+        {
+          "path": [
+            1,
+            27
+          ],
+          "calls": 2010,
+          "candidates": 69515,
+          "exclusive_candidates": 64,
+          "nchildren": 33
+        },
+        {
+          "path": [
+            1,
+            29
+          ],
+          "calls": 1223,
+          "candidates": 46596,
+          "exclusive_candidates": 81,
+          "nchildren": 26
+        },
+        {
+          "path": [
+            1,
+            31
+          ],
+          "calls": 1453,
+          "candidates": 52262,
+          "exclusive_candidates": 64,
+          "nchildren": 27
+        }
+      ]
+    },
+    {
+      "cap": 1500,
+      "kernel_slices": 18,
+      "expansions": 4,
+      "merges": 5,
+      "modules_with_base_and_final": 29,
+      "slice_calls_sum": 18029,
+      "slice_candidates_sum": 698562,
+      "expanded_exclusive_candidates": 290,
+      "max_slice_calls": 1499,
+      "max_slice_candidates": 68957,
+      "expanded_nodes": [
+        {
+          "path": [
+            0
+          ],
+          "calls": 4298,
+          "candidates": 140153,
+          "exclusive_candidates": 64,
+          "nchildren": 40
+        },
+        {
+          "path": [
+            1
+          ],
+          "calls": 13735,
+          "candidates": 558699,
+          "exclusive_candidates": 81,
+          "nchildren": 56
+        },
+        {
+          "path": [
+            1,
+            1
+          ],
+          "calls": 1703,
+          "candidates": 66008,
+          "exclusive_candidates": 81,
+          "nchildren": 32
+        },
+        {
+          "path": [
+            1,
+            27
+          ],
+          "calls": 2010,
+          "candidates": 69515,
+          "exclusive_candidates": 64,
+          "nchildren": 33
+        }
+      ]
+    },
+    {
+      "cap": 2000,
+      "kernel_slices": 12,
+      "expansions": 3,
+      "merges": 4,
+      "modules_with_base_and_final": 21,
+      "slice_calls_sum": 18030,
+      "slice_candidates_sum": 698643,
+      "expanded_exclusive_candidates": 209,
+      "max_slice_calls": 1980,
+      "max_slice_candidates": 81098,
+      "expanded_nodes": [
+        {
+          "path": [
+            0
+          ],
+          "calls": 4298,
+          "candidates": 140153,
+          "exclusive_candidates": 64,
+          "nchildren": 40
+        },
+        {
+          "path": [
+            1
+          ],
+          "calls": 13735,
+          "candidates": 558699,
+          "exclusive_candidates": 81,
+          "nchildren": 56
+        },
+        {
+          "path": [
+            1,
+            27
+          ],
+          "calls": 2010,
+          "candidates": 69515,
+          "exclusive_candidates": 64,
+          "nchildren": 33
+        }
+      ]
+    },
+    {
+      "cap": 3000,
+      "kernel_slices": 8,
+      "expansions": 2,
+      "merges": 3,
+      "modules_with_base_and_final": 15,
+      "slice_calls_sum": 18031,
+      "slice_candidates_sum": 698707,
+      "expanded_exclusive_candidates": 145,
+      "max_slice_calls": 2933,
+      "max_slice_candidates": 119763,
+      "expanded_nodes": [
+        {
+          "path": [
+            0
+          ],
+          "calls": 4298,
+          "candidates": 140153,
+          "exclusive_candidates": 64,
+          "nchildren": 40
+        },
+        {
+          "path": [
+            1
+          ],
+          "calls": 13735,
+          "candidates": 558699,
+          "exclusive_candidates": 81,
+          "nchildren": 56
+        }
+      ]
+    },
+    {
+      "cap": 5000,
+      "kernel_slices": 4,
+      "expansions": 1,
+      "merges": 2,
+      "modules_with_base_and_final": 9,
+      "slice_calls_sum": 18032,
+      "slice_candidates_sum": 698771,
+      "expanded_exclusive_candidates": 81,
+      "max_slice_calls": 4724,
+      "max_slice_candidates": 187708,
+      "expanded_nodes": [
+        {
+          "path": [
+            1
+          ],
+          "calls": 13735,
+          "candidates": 558699,
+          "exclusive_candidates": 81,
+          "nchildren": 56
+        }
+      ]
+    },
+    {
+      "cap": 20000,
+      "kernel_slices": 1,
+      "expansions": 0,
+      "merges": 1,
+      "modules_with_base_and_final": 4,
+      "slice_calls_sum": 18033,
+      "slice_candidates_sum": 698852,
+      "expanded_exclusive_candidates": 0,
+      "max_slice_calls": 18033,
+      "max_slice_candidates": 698852,
+      "expanded_nodes": []
+    }
+  ],
+  "known_limits": [
+    "Independent receipts cover only the first modules before the complete single-module bundle run.",
+    "Independent module wall time includes fresh process/import overhead; it cannot be assigned directly to a fraction of the 264.527-second bundle compile.",
+    "Native candidates exclude initial-root enumeration and many proof-elaboration costs.",
+    "Larger numeric proofs have not been measured for peak memory."
+  ],
+  "proper_memory_context": {
+    "module": "Root4055ScopedSubs",
+    "module_peak_rss_kib": 5447388,
+    "node_count": 113,
+    "largest_numeric_node_calls": 4234,
+    "largest_numeric_node_candidates": 115727,
+    "largest_numeric_node_lanes": 19,
+    "limit": "The RSS receipt is for the whole113-node module, not an isolated measurement of that one node."
+  },
+  "direct_each_root": [
+    {
+      "root_index": 2,
+      "calls": 4298,
+      "candidates": 140153
+    },
+    {
+      "root_index": 5,
+      "calls": 13735,
+      "candidates": 558699
+    }
+  ],
+  "measured_middle_state_ab": {
+    "original_pure_replay_seconds": 6.505,
+    "fixed_state_pure_replay_seconds": 5.377,
+    "relative_replay_reduction": 0.17340507302075325,
+    "relative_compile_cpu_reduction": 0.10310468262736139,
+    "source_growth_bytes": 12364,
+    "limit": "This is one482-call slice. It is not a measurement of every merge/ancestor cost or a guaranteed gain for coarser chunks."
+  },
+  "recommendation": "Run the original complete504738-byte candidate first. If the official run shows a proof-specific time limit, consider a separate1500\u20132000-call experiment; do not assume two very large root proofs meet the memory limit."
+}

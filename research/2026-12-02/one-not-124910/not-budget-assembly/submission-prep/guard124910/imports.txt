@@ -1,0 +1,5 @@
+PEqualNP.Defs
+PEqualNP.Defs.MetaComplexityLgpMono
+PEqualNP.Defs.NestedCoverCircuit
+PEqualNP.Defs.Represents
+PEqualNP.Defs.NotBracket
