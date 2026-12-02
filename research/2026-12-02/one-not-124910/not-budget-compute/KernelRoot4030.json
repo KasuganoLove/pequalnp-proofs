@@ -1,0 +1,11 @@
+{
+  "input_mask": 4030,
+  "lanes": 167,
+  "live_wires": 10,
+  "module": "BudgetCompute",
+  "function": "PEqualNP.Research.NotBudgetCompute.noptN",
+  "timeout": false,
+  "seconds": 4.4799988659997325,
+  "exit_code": 0,
+  "sha256": "02c9fe90f34f3aa031f585e55ac525859a13ac1f94c2883e2e5ac5b127bbd17d"
+}

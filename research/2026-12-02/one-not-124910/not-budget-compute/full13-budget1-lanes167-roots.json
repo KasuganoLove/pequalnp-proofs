@@ -1,0 +1,506 @@
+[
+  {
+    "root_index": 1,
+    "input_mask": 2007,
+    "live_count": 9,
+    "calls": 251630,
+    "candidates": 10645199,
+    "seconds": 0.658236,
+    "found": false
+  },
+  {
+    "root_index": 2,
+    "input_mask": 2015,
+    "live_count": 10,
+    "calls": 11666,
+    "candidates": 659644,
+    "seconds": 0.0284255,
+    "found": false
+  },
+  {
+    "root_index": 3,
+    "input_mask": 2031,
+    "live_count": 10,
+    "calls": 11371,
+    "candidates": 706188,
+    "seconds": 0.0380498,
+    "found": false
+  },
+  {
+    "root_index": 4,
+    "input_mask": 2039,
+    "live_count": 10,
+    "calls": 40049,
+    "candidates": 2368336,
+    "seconds": 0.125212,
+    "found": false
+  },
+  {
+    "root_index": 5,
+    "input_mask": 2043,
+    "live_count": 10,
+    "calls": 61341,
+    "candidates": 2899806,
+    "seconds": 0.164699,
+    "found": false
+  },
+  {
+    "root_index": 6,
+    "input_mask": 2045,
+    "live_count": 10,
+    "calls": 19494,
+    "candidates": 1026619,
+    "seconds": 0.0511645,
+    "found": false
+  },
+  {
+    "root_index": 7,
+    "input_mask": 2046,
+    "live_count": 10,
+    "calls": 8386,
+    "candidates": 479635,
+    "seconds": 0.0165443,
+    "found": false
+  },
+  {
+    "root_index": 8,
+    "input_mask": 2047,
+    "live_count": 11,
+    "calls": 139962,
+    "candidates": 7848190,
+    "seconds": 0.331231,
+    "found": false
+  },
+  {
+    "root_index": 9,
+    "input_mask": 3031,
+    "live_count": 9,
+    "calls": 374367,
+    "candidates": 14411084,
+    "seconds": 0.895459,
+    "found": false
+  },
+  {
+    "root_index": 10,
+    "input_mask": 3039,
+    "live_count": 10,
+    "calls": 16573,
+    "candidates": 831059,
+    "seconds": 0.0390259,
+    "found": false
+  },
+  {
+    "root_index": 11,
+    "input_mask": 3055,
+    "live_count": 10,
+    "calls": 54127,
+    "candidates": 2711385,
+    "seconds": 0.154712,
+    "found": false
+  },
+  {
+    "root_index": 12,
+    "input_mask": 3063,
+    "live_count": 10,
+    "calls": 41599,
+    "candidates": 2256522,
+    "seconds": 0.136203,
+    "found": false
+  },
+  {
+    "root_index": 13,
+    "input_mask": 3067,
+    "live_count": 10,
+    "calls": 34403,
+    "candidates": 1737290,
+    "seconds": 0.0964525,
+    "found": false
+  },
+  {
+    "root_index": 14,
+    "input_mask": 3069,
+    "live_count": 10,
+    "calls": 46710,
+    "candidates": 2143626,
+    "seconds": 0.108513,
+    "found": false
+  },
+  {
+    "root_index": 15,
+    "input_mask": 3070,
+    "live_count": 10,
+    "calls": 13417,
+    "candidates": 626922,
+    "seconds": 0.0242218,
+    "found": false
+  },
+  {
+    "root_index": 16,
+    "input_mask": 3071,
+    "live_count": 11,
+    "calls": 19720,
+    "candidates": 1209003,
+    "seconds": 0.0674816,
+    "found": false
+  },
+  {
+    "root_index": 17,
+    "input_mask": 3543,
+    "live_count": 9,
+    "calls": 168444,
+    "candidates": 6851218,
+    "seconds": 0.337903,
+    "found": false
+  },
+  {
+    "root_index": 18,
+    "input_mask": 3551,
+    "live_count": 10,
+    "calls": 4136,
+    "candidates": 219907,
+    "seconds": 0.0067676,
+    "found": false
+  },
+  {
+    "root_index": 19,
+    "input_mask": 3567,
+    "live_count": 10,
+    "calls": 29142,
+    "candidates": 1466410,
+    "seconds": 0.0637482,
+    "found": false
+  },
+  {
+    "root_index": 20,
+    "input_mask": 3575,
+    "live_count": 10,
+    "calls": 10024,
+    "candidates": 548972,
+    "seconds": 0.0229802,
+    "found": false
+  },
+  {
+    "root_index": 21,
+    "input_mask": 3579,
+    "live_count": 10,
+    "calls": 2780,
+    "candidates": 153235,
+    "seconds": 0.00981261,
+    "found": false
+  },
+  {
+    "root_index": 22,
+    "input_mask": 3581,
+    "live_count": 10,
+    "calls": 12203,
+    "candidates": 567240,
+    "seconds": 0.0300612,
+    "found": false
+  },
+  {
+    "root_index": 23,
+    "input_mask": 3582,
+    "live_count": 10,
+    "calls": 2038,
+    "candidates": 88173,
+    "seconds": 0.00402106,
+    "found": false
+  },
+  {
+    "root_index": 24,
+    "input_mask": 3583,
+    "live_count": 11,
+    "calls": 9297,
+    "candidates": 534876,
+    "seconds": 0.0252836,
+    "found": false
+  },
+  {
+    "root_index": 25,
+    "input_mask": 3799,
+    "live_count": 9,
+    "calls": 66794,
+    "candidates": 2682738,
+    "seconds": 0.101705,
+    "found": false
+  },
+  {
+    "root_index": 26,
+    "input_mask": 3807,
+    "live_count": 10,
+    "calls": 2465,
+    "candidates": 134284,
+    "seconds": 0.00383553,
+    "found": false
+  },
+  {
+    "root_index": 27,
+    "input_mask": 3823,
+    "live_count": 10,
+    "calls": 6461,
+    "candidates": 348284,
+    "seconds": 0.0130423,
+    "found": false
+  },
+  {
+    "root_index": 28,
+    "input_mask": 3831,
+    "live_count": 10,
+    "calls": 16507,
+    "candidates": 927393,
+    "seconds": 0.041678,
+    "found": false
+  },
+  {
+    "root_index": 29,
+    "input_mask": 3835,
+    "live_count": 10,
+    "calls": 4167,
+    "candidates": 228713,
+    "seconds": 0.0101695,
+    "found": false
+  },
+  {
+    "root_index": 30,
+    "input_mask": 3837,
+    "live_count": 10,
+    "calls": 5446,
+    "candidates": 255181,
+    "seconds": 0.00999897,
+    "found": false
+  },
+  {
+    "root_index": 31,
+    "input_mask": 3838,
+    "live_count": 10,
+    "calls": 1263,
+    "candidates": 64098,
+    "seconds": 0.00212215,
+    "found": false
+  },
+  {
+    "root_index": 32,
+    "input_mask": 3839,
+    "live_count": 11,
+    "calls": 3287,
+    "candidates": 212457,
+    "seconds": 0.0113399,
+    "found": false
+  },
+  {
+    "root_index": 33,
+    "input_mask": 3927,
+    "live_count": 9,
+    "calls": 190982,
+    "candidates": 7399893,
+    "seconds": 0.522836,
+    "found": false
+  },
+  {
+    "root_index": 34,
+    "input_mask": 3935,
+    "live_count": 10,
+    "calls": 3893,
+    "candidates": 194363,
+    "seconds": 0.00725647,
+    "found": false
+  },
+  {
+    "root_index": 35,
+    "input_mask": 3951,
+    "live_count": 10,
+    "calls": 38676,
+    "candidates": 1818258,
+    "seconds": 0.0950434,
+    "found": false
+  },
+  {
+    "root_index": 36,
+    "input_mask": 3959,
+    "live_count": 10,
+    "calls": 39837,
+    "candidates": 2057291,
+    "seconds": 0.093893,
+    "found": false
+  },
+  {
+    "root_index": 37,
+    "input_mask": 3963,
+    "live_count": 10,
+    "calls": 10593,
+    "candidates": 537191,
+    "seconds": 0.0231556,
+    "found": false
+  },
+  {
+    "root_index": 38,
+    "input_mask": 3965,
+    "live_count": 10,
+    "calls": 17413,
+    "candidates": 744650,
+    "seconds": 0.0358679,
+    "found": false
+  },
+  {
+    "root_index": 39,
+    "input_mask": 3966,
+    "live_count": 10,
+    "calls": 3761,
+    "candidates": 170099,
+    "seconds": 0.00687886,
+    "found": false
+  },
+  {
+    "root_index": 40,
+    "input_mask": 3967,
+    "live_count": 11,
+    "calls": 10757,
+    "candidates": 624645,
+    "seconds": 0.029384,
+    "found": false
+  },
+  {
+    "root_index": 41,
+    "input_mask": 3991,
+    "live_count": 9,
+    "calls": 30822,
+    "candidates": 1282599,
+    "seconds": 0.0614066,
+    "found": false
+  },
+  {
+    "root_index": 42,
+    "input_mask": 3999,
+    "live_count": 10,
+    "calls": 721,
+    "candidates": 34847,
+    "seconds": 0.00214862,
+    "found": false
+  },
+  {
+    "root_index": 43,
+    "input_mask": 4015,
+    "live_count": 10,
+    "calls": 9095,
+    "candidates": 482493,
+    "seconds": 0.0215574,
+    "found": false
+  },
+  {
+    "root_index": 44,
+    "input_mask": 4023,
+    "live_count": 10,
+    "calls": 8270,
+    "candidates": 476835,
+    "seconds": 0.0171915,
+    "found": false
+  },
+  {
+    "root_index": 45,
+    "input_mask": 4027,
+    "live_count": 10,
+    "calls": 5945,
+    "candidates": 272635,
+    "seconds": 0.0125343,
+    "found": false
+  },
+  {
+    "root_index": 46,
+    "input_mask": 4029,
+    "live_count": 10,
+    "calls": 2749,
+    "candidates": 126879,
+    "seconds": 0.0043067,
+    "found": false
+  },
+  {
+    "root_index": 47,
+    "input_mask": 4030,
+    "live_count": 10,
+    "calls": 238,
+    "candidates": 12016,
+    "seconds": 0.000353881,
+    "found": false
+  },
+  {
+    "root_index": 48,
+    "input_mask": 4031,
+    "live_count": 11,
+    "calls": 2636,
+    "candidates": 163685,
+    "seconds": 0.00661867,
+    "found": false
+  },
+  {
+    "root_index": 49,
+    "input_mask": 4055,
+    "live_count": 10,
+    "calls": 124294,
+    "candidates": 6539411,
+    "seconds": 0.398321,
+    "found": false
+  },
+  {
+    "root_index": 50,
+    "input_mask": 4063,
+    "live_count": 11,
+    "calls": 3695,
+    "candidates": 253497,
+    "seconds": 0.0117577,
+    "found": false
+  },
+  {
+    "root_index": 51,
+    "input_mask": 4079,
+    "live_count": 11,
+    "calls": 14088,
+    "candidates": 885308,
+    "seconds": 0.0533232,
+    "found": false
+  },
+  {
+    "root_index": 52,
+    "input_mask": 4087,
+    "live_count": 11,
+    "calls": 7099,
+    "candidates": 497914,
+    "seconds": 0.0252075,
+    "found": false
+  },
+  {
+    "root_index": 53,
+    "input_mask": 4091,
+    "live_count": 11,
+    "calls": 9492,
+    "candidates": 559292,
+    "seconds": 0.0306371,
+    "found": false
+  },
+  {
+    "root_index": 54,
+    "input_mask": 4093,
+    "live_count": 11,
+    "calls": 7872,
+    "candidates": 487236,
+    "seconds": 0.0246117,
+    "found": false
+  },
+  {
+    "root_index": 55,
+    "input_mask": 4094,
+    "live_count": 11,
+    "calls": 3176,
+    "candidates": 195049,
+    "seconds": 0.00690964,
+    "found": false
+  },
+  {
+    "root_index": 56,
+    "input_mask": 4095,
+    "live_count": 12,
+    "calls": 19326,
+    "candidates": 1410665,
+    "seconds": 0.0522903,
+    "found": false
+  }
+]

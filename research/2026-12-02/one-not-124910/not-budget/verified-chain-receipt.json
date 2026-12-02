@@ -1,0 +1,15 @@
+{
+  "exit_code": 0,
+  "seconds": 1.9333354100003817,
+  "status": "generic proof chain complete; numerical 56-root certificate pending",
+  "sources": [
+    "NotBudget.lean",
+    "ZeroBudget.lean",
+    "NumericalZeroBudget.lean",
+    "GateBudget.lean",
+    "NotBudgetBaseCases.lean",
+    "BudgetSoundness.lean",
+    "BudgetSearch.lean",
+    "BudgetNode.lean"
+  ]
+}

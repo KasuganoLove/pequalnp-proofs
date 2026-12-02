@@ -1,0 +1,22 @@
+{
+  "exit": 0,
+  "elapsed_sec": 3.9735260630000084,
+  "source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/GateBudget.lean",
+  "sha256": "737e2b26a2afff0bf6f7928c290616b56910a42d4569f8cbf51d74830918312c",
+  "command": [
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/build.sh",
+    "--lake",
+    "env",
+    "lean",
+    "-j1",
+    "--root=/workspace/scratch/911358bbbac2/pnp-dec2/not-budget",
+    "-o",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/GateBudgetAxioms.olean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/GateBudgetAxioms.lean"
+  ],
+  "olean": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/GateBudget.olean",
+  "baseline_import": "Baseline125422",
+  "axioms_exit": 0,
+  "axioms_elapsed_sec": 3.2688436349999392,
+  "axioms_log": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/gate-axioms.log"
+}

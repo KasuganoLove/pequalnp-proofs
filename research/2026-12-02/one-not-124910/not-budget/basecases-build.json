@@ -1,0 +1,21 @@
+{
+  "exit": 0,
+  "elapsed_sec": 5.760736604999693,
+  "source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/NotBudgetBaseCases.lean",
+  "sha256": "78977fa1b24f0014a9d4c235d46707bd034bf4b0104ed058ab6f988f13274e8c",
+  "command": [
+    "/workspace/scratch/911358bbbac2/pequalnp-proofs/tools/build.sh",
+    "--lake",
+    "env",
+    "lean",
+    "-j1",
+    "--root=/workspace/scratch/911358bbbac2/pnp-dec2/not-budget",
+    "-o",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/NotBudgetBaseCasesAxioms.olean",
+    "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/NotBudgetBaseCasesAxioms.lean"
+  ],
+  "olean": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/NotBudgetBaseCases.olean",
+  "axioms_exit": 0,
+  "axioms_elapsed_sec": 6.036618123999688,
+  "axioms_log": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/basecases-axioms.log"
+}

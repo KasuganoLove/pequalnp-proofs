@@ -1,0 +1,1 @@
+{"cell":68719476735,"K":13,"budget":1,"strongZero":true,"found":false,"timeout":false,"seconds":142.512,"roots":56,"roots_visited":56,"calls":31591027,"candidates":1580267182,"memo_hits":0,"memo_size":0,"guard":2080,"binit":2145,"calls_by_k":[0,0,758,36549,196453,1275983,4207883,8091361,9691675,6107686,1768345,207084,7194,56],"gates":[]}

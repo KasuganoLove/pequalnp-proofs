@@ -1,0 +1,9 @@
+'PEqualNP.Research.NotBudgetSoundness.noptN_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.prove_nodeN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.NotBudgetSoundness.oneNotLower14_of_refute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.NotBudgetResearch.circuit_to_buildN_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.NotBudgetResearch.exists_min_porN' depends on axioms: [propext, Classical.choice, Quot.sound]

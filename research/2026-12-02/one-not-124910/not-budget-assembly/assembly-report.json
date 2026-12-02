@@ -1,0 +1,92 @@
+{
+  "utf8_bytes": 419441,
+  "limit_bytes": 524288,
+  "within_size_limit": true,
+  "imports": [
+    "PEqualNP.Defs"
+  ],
+  "unapproved_imports": [],
+  "late_imports": [],
+  "namespace_roots": [
+    "PEqualNP.Outside.V_meta_124910__k14_aux",
+    "PEqualNP.Outside.V_meta_124910__k14_aux.Base",
+    "PEqualNP.Outside.V_meta_124910__k14_aux.Budget",
+    "PEqualNP.Outside.V_meta_124910__k14_aux.Budget.NumericalZeroBudget",
+    "PEqualNP.Outside.V_meta_124910__k14_aux.Compute",
+    "PEqualNP.Outside.V_meta_124910__k14_aux.Search"
+  ],
+  "foreign_namespaces": [],
+  "non_scoped_or_unapproved_options": [],
+  "option_count": 338,
+  "forbidden_tokens": [],
+  "string_literal_marker_present": false,
+  "official_final_theorem_present": false,
+  "mode": "conditional helper only; no official final theorem",
+  "static_checks_pass": true,
+  "candidate": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/V_meta_124910__k14.lean",
+  "candidate_sha256": "d9fc9ba16ae06aaa5cdd376f5653d79fb7c2cdcb020743838007eebb51fb97ac",
+  "sources": [
+    {
+      "path": "/workspace/scratch/911358bbbac2/dec2-V_meta_125422__k13.lean",
+      "bytes": 289592,
+      "sha256": "620e0aa422f27d695245c106205ed76e6e81b7a5d4e1f3e38086128805dabca4"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/NotBudget.lean",
+      "bytes": 27730,
+      "sha256": "5c24c8c79e200191f8d9d13df35aed20dfc59e454d9d1e6281e7894c21154979"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/ZeroBudget.lean",
+      "bytes": 1850,
+      "sha256": "befbd06798bf1dce13d5f3ee0cf2537a43f5758a2309e47dfb02207ceb4688f7"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/NumericalZeroBudget.lean",
+      "bytes": 1676,
+      "sha256": "200d9574aafcf4df41aa1f9b08a512fd4397bf91cb8b374e101d6d462cce9db2"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/GateBudget.lean",
+      "bytes": 11220,
+      "sha256": "737e2b26a2afff0bf6f7928c290616b56910a42d4569f8cbf51d74830918312c"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/BudgetCompute.lean",
+      "bytes": 3806,
+      "sha256": "b14993f953a0a1a4142ecae5d4ec40ab4ec4ea21a8728f34edc5a8895020cf4c"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/NotBudgetBaseCases.lean",
+      "bytes": 6512,
+      "sha256": "78977fa1b24f0014a9d4c235d46707bd034bf4b0104ed058ab6f988f13274e8c"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetSoundness.lean",
+      "bytes": 39783,
+      "sha256": "80734294ea83ae8aa8d1ae405e0d1154687f092bf88c576dfe5445bf1c9eaba7"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetSearch.lean",
+      "bytes": 5646,
+      "sha256": "4f0e8054be5bfb1d311c0ee33879a5129a9cc6d58f8356143794132212ebc272"
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget/BudgetNode.lean",
+      "bytes": 10041,
+      "sha256": "4ae130589b64a7c5e9525785dab7d45dd4fa54e576e90ca4317b7008b82ef32e"
+    }
+  ],
+  "conditional_helper": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-assembly/ConditionalHelper.lean",
+  "explicit_helper_hypothesis": "runNodeN true CELL_FULL 13 1 allLanes = true",
+  "stripped_baseline_parts": [
+    "section Wit",
+    "old unrestricted exact13 final theorem"
+  ],
+  "preserved_baseline_parts": [
+    "generic search proofs",
+    "167 checked submatrix nodes",
+    "main_refute",
+    "refute_core"
+  ]
+}
