@@ -1,0 +1,17 @@
+{
+  "dag": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/official4055-all-scoped-dag.json",
+  "dag_sha256": "257a35176907a986a1b9237ca19baa0d5b20c7e6dd9fe2e13c54e757db8b8171",
+  "output": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055ScopedSubs.lean",
+  "source_sha256": "9efb924a869e5d414174981f7454a31edfc55eb5b6770f550b725106b11bd12f",
+  "bytes": 34582,
+  "namespace": "PEqualNP.Research.RestrictedI2007Col5",
+  "available_input_mask": 2007,
+  "nodes": 113,
+  "old_refs": 0,
+  "required_support_modules": [
+    "BudgetInputTransport"
+  ],
+  "includes_main": false,
+  "expected_native_calls": 13276,
+  "status": "generated_uncompiled_kernel_obligations_no_Lean_claim"
+}

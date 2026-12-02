@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "seconds": 75.8970516419995,
+  "user_seconds": 70.457331,
+  "system_seconds": 7.636983,
+  "peak_rss_kb": 4493784,
+  "source_sha256": "c8af389b316b7adcc1c624280247738cb3ba7c4e84b62c0cbbc2e967b4eeae7b",
+  "source_bytes": 23270
+}

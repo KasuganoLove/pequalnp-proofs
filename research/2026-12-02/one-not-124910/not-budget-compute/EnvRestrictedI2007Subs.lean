@@ -1,4 +1,5 @@
 import BudgetInputTransport
+import I2007ScopedOld137
 
 namespace PEqualNP.Research.RestrictedI2007
 open PEqualNP.Outside.V_meta_125422__k13_aux
@@ -9,7 +10,7 @@ def ni_inputs : List Nat := [63, 4032, 258048, 1056964608, 1090785345, 218157069
 theorem ni_inputs_sub : ni_inputs ⊆ INP_ALL := by decide +kernel
 
 theorem ni_old137 : SubRefuteNI ni_inputs 50478379055 8 1 :=
-  SubRefuteNI_of_SubRefute ni_inputs_sub sub_137
+  PEqualNP.Research.ScopedI2007Old137.ni_main
 
 def ni_lanes_0 : List (Nat × Nat) := []
 set_option maxRecDepth 100000 in

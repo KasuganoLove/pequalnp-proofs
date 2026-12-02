@@ -59,9 +59,16 @@ open PEqualNP.Research.NotBudgetSoundness
     (fun s => kidsN true cell m60 guard {k} s.1 s.2)
 ''')
         else:
-            self.defs.append(f'''def {L} : List (Nat × St) :=
+            self.defs.append('''def allRootStates : List (Nat × St) :=
   (rootsNI inputs cell target gateCount lanes).map (fun s => (notBudget, s))
 ''')
+            indices=self.cfg.get('selected_root_indices')
+            if indices is not None:
+                expr=' ++ '.join(f'((allRootStates.drop {i}).take 1)' for i in indices) or '[]'
+                self.defs.append(f'def selectedStates : List (Nat × St) := {expr}\n')
+                self.defs.append(f'def {L} : List (Nat × St) := selectedStates\n')
+            else:
+                self.defs.append(f'def {L} : List (Nat × St) := allRootStates\n')
         pieces, imports = [], [self.base]
         complete = True
         start = 0
@@ -147,26 +154,41 @@ def refuted (k : Nat) (s : Nat × St) : Bool :=
   !noptN true cell target ngoal m60 guard k s.1 s.2.ls s.2.pz s.2.ws
 
 '''+ '\n'.join(self.defs)
+        if all('tt' in n for n in c['roots']):
+            expected=[n['tt'] for n in c['roots']]
+            body += '\n'+OPTIONS+f'''theorem profile_root_wires :
+    statesR.map (fun s => s.2.ws.map W.tt) = {expected} := by decide +kernel
+'''
         self.emit('Base', ['BudgetInputExpand', 'BudgetInputNode'], body, 'definitions')
         self.sources = [self.sources[-1]] + self.sources[:-1]
         final = None
         if result is not None:
             module, proof = result
-            body = OPTIONS + '''theorem nodeParameters :
+            if c.get('selected_root_indices') is not None:
+                body = f'''theorem selectedRootsRefuted :
+    selectedStates.all (refuted gateCount) = true := by
+  simpa only [statesR, gateCount] using {proof}
+'''
+                final=self.emit('All',[self.base,module],body,'selected_roots_final')
+            else:
+                body = OPTIONS + '''theorem nodeParameters :
     checkNodeI inputs cell target ngoal m60 guard (packedBInit gateCount lanes)
       gateCount lanes (mkInpwI inputs cell target lanes) = true := by
   decide +kernel
 
 '''
-            body += f'''theorem refutedNode : runNodeNI true inputs cell gateCount notBudget lanes = true := by
+                body += f'''set_option maxRecDepth 100000 in
+theorem refutedNode : runNodeNI true inputs cell gateCount notBudget lanes = true := by
   have hr : statesR.all (refuted gateCount) = true := by
     simpa only [gateCount] using {proof}
   have hc := nodeParameters
-  dsimp only [statesR, refuted, target, ngoal, m60, guard] at hr hc
+  dsimp only [statesR, allRootStates, refuted, target, ngoal, m60, guard] at hr hc
   have hf : refuted gateCount = (fun s : Nat × St =>
       !noptN true cell (TARGET_FULL &&& cell) (cell ^^^ (TARGET_FULL &&& cell))
         (2 ^ (mkPairs cell (TARGET_FULL &&& cell) (List.range NM)).length - 1)
-        (packedGuard lanes.length) gateCount s.1 s.2.ls s.2.pz s.2.ws) := rfl
+        (packedGuard lanes.length) gateCount s.1 s.2.ls s.2.pz s.2.ws) := by
+    funext s
+    simp only [refuted, target, ngoal, m60, guard]
   rw [hf] at hr
   rw [runNodeNI_eq_tagged]
   simp only [Bool.and_eq_true]
@@ -177,10 +199,12 @@ theorem lowerBound
     SubRefuteNI inputs cell gateCount notBudget :=
   prove_nodeNI true inputs hL refutedNode
 '''
-            final = self.emit('All', [self.base, module], body, 'final')
+                final = self.emit('All', [self.base, module], body, 'final')
         manifest = dict(schema=1, identity={k:c[k] for k in
                         ['M','target','K','budget','available_input_mask','lanes']},
                         status='generated_not_checked', plan_complete=result is not None,
+                        scope='selected_roots' if c.get('selected_root_indices') is not None else 'all_roots',
+                        selected_root_indices=c.get('selected_root_indices'),
                         call_cap=self.cap, final_module=final,
                         modules_in_build_order=self.sources, kernel_slices=self.blocks,
                         pending=self.pending,
@@ -214,6 +238,7 @@ def main():
     ap.add_argument('--out',type=Path,required=True)
     ap.add_argument('--prefix',required=True)
     ap.add_argument('--max-calls',type=int,default=750)
+    ap.add_argument('--root-indices',help='Optional comma-separated zero-based actual rootsNI indices')
     a = ap.parse_args()
     if not re.fullmatch('[A-Z][A-Za-z0-9_]*',a.prefix) or not 1 <= a.max_calls <= 750:
         ap.error('valid module prefix and 1..750 call cap required')
@@ -224,6 +249,15 @@ def main():
         ap.error('invalid K, budget, or available input mask')
     if any(m & c['M'] != m or not 1 <= b <= 31 for m,b in c['lanes']):
         ap.error('incompatible lane')
+    if a.root_indices is not None:
+        indices=[int(x) for x in a.root_indices.split(',') if x]
+        if not indices or len(indices)!=len(set(indices)) or min(indices)<0:
+            ap.error('root indices must be distinct nonnegative integers')
+        roots={x['root_index']:x for x in c['roots']}
+        if any(i not in roots for i in indices):
+            ap.error('profile does not contain every selected root')
+        c['selected_root_indices']=indices
+        c['roots']=[dict(roots[i],root_index=j,actual_root_index=i) for j,i in enumerate(indices)]
     validate_nodes(c['roots'],c['K'],True)
     a.out = a.out.resolve()
     a.out.mkdir(parents=True,exist_ok=True)

@@ -1,0 +1,66 @@
+{
+  "status": "kernel_checked_and_axioms_audited",
+  "module": "EnvBudget95Bundle",
+  "namespace": "PEqualNP.Research.Budget95",
+  "available_input_mask": 4095,
+  "old_numeric_refs": 0,
+  "native_calls": 15790,
+  "main_native_calls": 15033,
+  "subs_native_calls": 757,
+  "subnodes": 23,
+  "kernel_slices": 27,
+  "source": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvBudget95Bundle.lean",
+  "source_sha256": "b2864ff060288cddf00104ee16c7372d54b9577ea5ab9276c3ac76e5aa690b31",
+  "source_bytes": 37202,
+  "build_receipt": {
+    "module": "EnvBudget95Bundle",
+    "exit_code": 0,
+    "seconds": 156.2126106529995,
+    "cpu_user": 141.784412,
+    "cpu_system": 14.548521,
+    "maxrss_kib": 4066048,
+    "source_sha256": "b2864ff060288cddf00104ee16c7372d54b9577ea5ab9276c3ac76e5aa690b31"
+  },
+  "audit_receipt": {
+    "module": "AuditEnvBudget95",
+    "exit_code": 0,
+    "seconds": 6.153539541999635,
+    "cpu_user": 3.81929,
+    "cpu_system": 2.057343,
+    "maxrss_kib_cumulative": 2904064,
+    "source_sha256": "a2f83fbad453892a0e6d2f815c43f1ec34d81e415559dbb13444dec4a5cb1832"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exports": [
+    {
+      "name": "PEqualNP.Research.Budget95.b95_main",
+      "type": "SubRefuteNI b95_inputs 16106189775 9 1"
+    },
+    {
+      "name": "PEqualNP.Research.Budget95.b95_mirror",
+      "type": "SubRefuteNI b95_inputs 3994575 9 1"
+    }
+  ],
+  "inputs": [
+    63,
+    4032,
+    258048,
+    16515072,
+    1056964608,
+    67645734912,
+    1090785345,
+    2181570690,
+    4363141380,
+    8726282760,
+    17452565520,
+    34905131040
+  ],
+  "native_dag": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-selfcontained-dag.json",
+  "dag_sha256": "138f8d61a9108625b7be224d8c35c5647336259d33281d4b641df14085cf37ab",
+  "scope": "Both exports have no external lane assumptions.",
+  "numerical_method": "Lean decide +kernel on bounded slices over actual rootsNI and kidsN lists."
+}

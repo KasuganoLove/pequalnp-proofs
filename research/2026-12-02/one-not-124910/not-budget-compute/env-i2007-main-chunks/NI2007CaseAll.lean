@@ -13,6 +13,7 @@ theorem nodeParameters :
       gateCount lanes (mkInpwI inputs cell target lanes) = true := by
   decide +kernel
 
+set_option maxRecDepth 100000 in
 theorem refutedNode : runNodeNI true inputs cell gateCount notBudget lanes = true := by
   have hr : statesR.all (refuted gateCount) = true := by
     simpa only [gateCount] using allR
@@ -21,7 +22,9 @@ theorem refutedNode : runNodeNI true inputs cell gateCount notBudget lanes = tru
   have hf : refuted gateCount = (fun s : Nat × St =>
       !noptN true cell (TARGET_FULL &&& cell) (cell ^^^ (TARGET_FULL &&& cell))
         (2 ^ (mkPairs cell (TARGET_FULL &&& cell) (List.range NM)).length - 1)
-        (packedGuard lanes.length) gateCount s.1 s.2.ls s.2.pz s.2.ws) := rfl
+        (packedGuard lanes.length) gateCount s.1 s.2.ls s.2.pz s.2.ws) := by
+    funext s
+    simp only [refuted, target, ngoal, m60, guard]
   rw [hf] at hr
   rw [runNodeNI_eq_tagged]
   simp only [Bool.and_eq_true]

@@ -25,7 +25,12 @@ DEFAULT_OUTPUT = HERE / "input-roots" / "V_meta_124910__k14.lean"
 ROOT_PROJECTION = "PEqualNP.Research.RootProjection"
 shared.MAPPINGS[ROOT_PROJECTION] = shared.TARGET + ".RootProjection"
 shared.MAPPINGS["PEqualNP.Research.InputPermutation"] = shared.TARGET + ".InputPermutation"
+shared.MAPPINGS["PEqualNP.Research.CriticalI2047"] = shared.TARGET + ".CriticalI2047"
+shared.MAPPINGS["PEqualNP.Research.RestrictedI2007Col5"] = shared.TARGET + ".RestrictedI2007Col5"
+shared.MAPPINGS["PEqualNP.Research.ScopedI2007Old137"] = shared.TARGET + ".ScopedI2007Old137"
 shared.MAPPINGS["PEqualNP.Research.RestrictedI2007"] = shared.TARGET + ".RestrictedI2007"
+for input_mask in [2047, 3543, 3927]:
+    shared.MAPPINGS[f"PEqualNP.Research.RestrictedI{input_mask}"] = shared.TARGET + f".RestrictedI{input_mask}"
 MODULES = [name for name in shared.MODULES if "RowSymmetry" not in name] + [
     "pnp-dec2/not-budget/" + name + ".lean" for name in [
         "BudgetInputDefs", "BudgetInputNode", "BudgetInputTransport",
@@ -130,11 +135,52 @@ def prune_baseline(text: str, seeds: set[str]) -> tuple[str, dict]:
     }
 
 
+def strip_legacy_search_proofs(text: str) -> tuple[str, dict]:
+    """Remove old unrestricted proof bodies only when no old numeric lemma is used."""
+    names = {
+        "LaneInv", "laneInv_guard", "laneInv_binary_step", "laneInv_unary_step",
+        "step_kidsL", "noptF_complete", "prove_submat", "prove_node",
+    }
+    lines = text.splitlines(keepends=True)
+    declaration = re.compile(r"^(?:(?:private|protected)\s+)?(?:def|abbrev|theorem|lemma)\s+([^\s(:]+)")
+    command = re.compile(r"^(?:(?:private|protected)\s+)?(?:def|abbrev|theorem|lemma|structure|inductive|namespace|section|end|open|variable|set_option|attribute|noncomputable)\b")
+    ranges = []
+    found = set()
+    for i,line in enumerate(lines):
+        match = declaration.match(line)
+        if not match or match[1] not in names:
+            continue
+        name = match[1]
+        if name in found:
+            raise ValueError("Duplicate old declaration: " + name)
+        found.add(name)
+        begin = i
+        while begin and re.fullmatch(r"set_option \S+ \d+ in\n", lines[begin-1]):
+            begin -= 1
+        end = i+1
+        while end < len(lines) and not command.match(lines[end]):
+            end += 1
+        ranges.append((begin,end,name))
+    if found != names:
+        raise ValueError("Old proof layout changed; missing " + repr(sorted(names-found)))
+    removed = {name: len(''.join(lines[begin:end]).encode()) for begin,end,name in ranges}
+    for begin,end,_ in reversed(ranges):
+        del lines[begin:end]
+    result = ''.join(lines)
+    remaining = shared.code_without_comments(result)
+    dangling = sorted(name for name in names if re.search(r"\b"+re.escape(name)+r"\b",remaining))
+    if dangling:
+        raise ValueError("Old search references remain after pruning: " + repr(dangling))
+    return result, {"declarations": removed, "removed_bytes_before_remapping": sum(removed.values())}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--baseline-seed", action="append", default=[])
     parser.add_argument("--baseline-references", action="append", type=Path, default=[])
+    parser.add_argument("--no-old-search-proofs", action="store_true",
+                        help="For zero old numeric dependencies, drop the superseded unrestricted soundness chain")
     parser.add_argument("--extra-module", action="append", type=Path, default=[])
     parser.add_argument("--input-permutation", action="store_true",
                         help="Include generic budget-preserving input permutation transport")
@@ -186,6 +232,11 @@ def main() -> None:
         seeds.update(names)
         seed_evidence.append({"path": str(path.resolve()), "names": sorted(names)})
     baseline, dependency_report = prune_baseline(read(WORKSPACE / "dec2-V_meta_125422__k13.lean"), seeds)
+    legacy_report = {"declarations": {}, "removed_bytes_before_remapping": 0}
+    if args.no_old_search_proofs:
+        if seeds:
+            parser.error("--no-old-search-proofs requires zero old numeric seeds/references")
+        baseline, legacy_report = strip_legacy_search_proofs(baseline)
     chunks = [("baseline", baseline)]
     for name in MODULES:
         path = WORKSPACE / name
@@ -238,6 +289,7 @@ def main() -> None:
         ],
         "official_final_has_open_hypotheses": False if args.certificate else None,
         "baseline_dependencies": dependency_report,
+        "removed_legacy_search_proofs": legacy_report,
         "baseline_seed_evidence": seed_evidence,
         "component_bytes_after_remapping": {name: len(body.encode()) for name, body in rendered},
         "numerical_headroom_bytes": 512 * 1024 - len(candidate.encode()),

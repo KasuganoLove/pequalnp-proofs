@@ -172,11 +172,11 @@
   },
   {
     "module": "NI2007CaseAll",
-    "source_sha256": "27d9a8e9834e1f62d0430a434c1006e840a07f30d5633deb2489de974c3d3d6c",
-    "exit_code": 1,
-    "seconds": 4.0714600939991215,
-    "cpu_user": 2.5078110000000002,
-    "cpu_system": 1.564033,
-    "maxrss_kib_cumulative": 3004124
+    "source_sha256": "8f97e238a090af048a4c380951a1758a46155892a66fa80fd0c483e13c3d9aef",
+    "exit_code": 0,
+    "seconds": 4.406958126999598,
+    "cpu_user": 2.686978,
+    "cpu_system": 1.732142,
+    "maxrss_kib_cumulative": 3004392
   }
 ]

@@ -1,0 +1,5 @@
+import FinalProjectionCertificates
+
+#check PEqualNP.Research.RootProjection.projection_certificates_checked
+#check PEqualNP.Research.RootProjection.no_thirteen_with_one_not
+#print axioms PEqualNP.Research.RootProjection.no_thirteen_with_one_not

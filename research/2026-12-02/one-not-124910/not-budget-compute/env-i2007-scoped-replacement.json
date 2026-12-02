@@ -1,0 +1,42 @@
+{
+  "status": "kernel_checked_and_axioms_audited",
+  "replaced_old_reference": "sub_137",
+  "replacement": "PEqualNP.Research.ScopedI2007Old137.ni_main",
+  "replacement_module": "I2007ScopedOld137",
+  "replacement_receipt": "I2007ScopedOld137.build.json",
+  "source_sha256": "c378b18d08ac4188a5a47cf04520b22fca65e18e860380ef32795bc0ed81e174",
+  "main_lane_pairs_unchanged": true,
+  "old_numeric_refs": 0,
+  "build_receipt": {
+    "module": "EnvRestrictedI2007Subs",
+    "exit_code": 0,
+    "seconds": 11.550728472999253,
+    "cpu_user": 10.166455,
+    "cpu_system": 1.4669599999999998,
+    "maxrss_kib_cumulative": 3413012,
+    "source_sha256": "c378b18d08ac4188a5a47cf04520b22fca65e18e860380ef32795bc0ed81e174"
+  },
+  "case_receipt": {
+    "module": "EnvRestrictedI2007Case",
+    "exit_code": 0,
+    "seconds": 2.570742228999734,
+    "cpu_user": 1.6442750000000004,
+    "cpu_system": 0.9109210000000001,
+    "maxrss_kib_cumulative": 3413012,
+    "source_sha256": "f66419f8025ae459e3fbd58a39a5b373dcc4427e2164ce8383f4090fb15eadaf"
+  },
+  "axioms_receipt": {
+    "module": "AuditEnvRestrictedI2007",
+    "exit_code": 0,
+    "seconds": 2.5604622700011532,
+    "cpu_user": 1.6908399999999997,
+    "cpu_system": 0.8642799999999999,
+    "maxrss_kib_cumulative": 3413012,
+    "source_sha256": "89c874eee485de8dc8e4f4e7e1aec9e61da5b853d81a5bbcf63ae22419e77db7"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

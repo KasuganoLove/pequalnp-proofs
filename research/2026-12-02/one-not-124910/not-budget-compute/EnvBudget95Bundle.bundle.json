@@ -1,0 +1,235 @@
+{
+  "status": "kernel_checked_and_axioms_audited",
+  "module": "EnvBudget95Bundle",
+  "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvBudget95Bundle.lean",
+  "source_sha256": "b2864ff060288cddf00104ee16c7372d54b9577ea5ab9276c3ac76e5aa690b31",
+  "bytes": 37202,
+  "imports": [
+    "BudgetInputNode",
+    "BudgetInputExpand",
+    "BudgetInputPermutation"
+  ],
+  "sources": [
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvBudget95Subs.lean",
+      "sha256": "dd74d2fbe0221c38f11ab3512d4b2a1d2ba989c0c5a9e4ded5b3a5d10e792d81",
+      "bytes": 7419
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksBase.lean",
+      "sha256": "8894debd509e6a226418c18c7c59f5311ec0c5081a855c468ee643b4713a1783",
+      "bytes": 3739
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_0_2.lean",
+      "sha256": "c0c8537a29a1cab4b3f9d32f17022509cedda4c1f2b2eb8b154892a1fae4471a",
+      "bytes": 456
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_2_2.lean",
+      "sha256": "29a2dce5cba368e0f01edc4ddbe3c95782278d77c10ae63b21a32dd873c10214",
+      "bytes": 456
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_4_1.lean",
+      "sha256": "e531bfa60c3f04e128fb6f7040ebbac7b477d141b0f2895838a545df875cc0f1",
+      "bytes": 455
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_5_0_13.lean",
+      "sha256": "a8df20d30c26bf3dabdaf0ea2b15b25bf110fafb679c11126ac93c0c3ee44cfc",
+      "bytes": 462
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_5_13_21.lean",
+      "sha256": "342fd85edb7856ecc50863f3be585cb73ac980e8e0ead705b5ee5bfc3e1c3c3a",
+      "bytes": 463
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR_5.lean",
+      "sha256": "1a658e84aa9116509e000a4331b566854d60adaad2b27c3b14d0fa7068943c49",
+      "bytes": 944
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksLiftR_5.lean",
+      "sha256": "48714dbf9fecfdb851d36aad73372c704930a67378984d33ce9abd015b7157f7",
+      "bytes": 600
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_6_1.lean",
+      "sha256": "999dc85802275af1e342db1ac736633ad309e5b0f120910864ac0fbb23b4018b",
+      "bytes": 456
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_7_0_25.lean",
+      "sha256": "51c149993f9e8daa92aeb753ef4eb57915497e39202bc57ddefcc41fb683e361",
+      "bytes": 462
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_7_25_9.lean",
+      "sha256": "6b7141a3017284bcabd6b32e837c1f886c02c22f92100d8a408f2d7a90aa85f0",
+      "bytes": 460
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR_7.lean",
+      "sha256": "c25f7c282f204f7030632d957759f32d799aba983d4fcf7d71f2157450e8a6b0",
+      "bytes": 941
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksLiftR_7.lean",
+      "sha256": "1f70516bcd02e610110d0a9b247d9e72f49efa08fe7cc56139d7a59bb21820b1",
+      "bytes": 600
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_8_1.lean",
+      "sha256": "1ea29bfa5ab956928f4f85fc47117a871a3ec5fd87136b238f3628cc61134d61",
+      "bytes": 456
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_9_1.lean",
+      "sha256": "ac9b3d2e74904d4e773668fc357f15dc8f2ab1b5d9357d935b03b40e2a933b6b",
+      "bytes": 456
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_10_0_20.lean",
+      "sha256": "16c890a2170aa61f19344d07b95b503679a4886b23026a740d963a9becd6f56d",
+      "bytes": 464
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_10_20_14.lean",
+      "sha256": "daef202734547c4dba4e8b3cc6b81db48e0cc1a51cf5edce7b98e326f26c43ec",
+      "bytes": 465
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR_10.lean",
+      "sha256": "3e6ed9b49e0bfee75265125ab74f2956f64d5d173406c2388368e50529f64b83",
+      "bytes": 959
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksLiftR_10.lean",
+      "sha256": "7dd2cad2c9aa2c496a272fcd430d1d7af07091baf0b81ca54831b0d79b3692ab",
+      "bytes": 608
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_11_1.lean",
+      "sha256": "d7b2c50dff5ea0cbf0218ceae64e9dd42642defbe9250646cc172a61d02be5a8",
+      "bytes": 458
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_12_0_13.lean",
+      "sha256": "bf9da283f655c7d7ea5d3f96525118d3716f6658e75671ea7b2f860b11c26a7b",
+      "bytes": 464
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_12_13_21.lean",
+      "sha256": "3c5aaecac4cdcc80a3e75115a19390b24b4de5e488d3d4bff5079dfc60f02494",
+      "bytes": 465
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR_12.lean",
+      "sha256": "1caf7812a4cec8853fa2be332c867ff0ee926ad050c6cfd2c06b55b2fcce6f34",
+      "bytes": 959
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksLiftR_12.lean",
+      "sha256": "0f43488919c9d27d9f446215572df80e85e372ead45cc80fe170ecf2892cc1bc",
+      "bytes": 608
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_13_1.lean",
+      "sha256": "786c583e0bc8833e926bb410d8e6f9958746a2cd3e9acf20bc1f1c1a5f73e6d6",
+      "bytes": 458
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_14_1.lean",
+      "sha256": "a929e8dd14444f94e75d937046558ce7c59491d27d7b67ca348d5902d40759b7",
+      "bytes": 458
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_15_1.lean",
+      "sha256": "92225d79022e8907b41e051dd9d8ebe4aba2cdaae7cb524e6c9c7b6973bc4f85",
+      "bytes": 457
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_16_1.lean",
+      "sha256": "98d950f867485f3b7719bd544c4d4050374e7975b0020e97ec5937559fe801ca",
+      "bytes": 458
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_17_2.lean",
+      "sha256": "c7061677b979b5a4cb7628503e160b2bc6bd17e790a0bfd81d71ec189f63d121",
+      "bytes": 458
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_19_2.lean",
+      "sha256": "b89d6c90ca9363a28c6d258bdd6f6129c0190226ca826cd558bd9bca1cd05084",
+      "bytes": 458
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_21_1.lean",
+      "sha256": "6871cb4c46521ee8eef0ae61fe0ecdb01b482fb5a243adeb9b9a4809ff13272e",
+      "bytes": 458
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_22_2.lean",
+      "sha256": "0163148c6d0a2ef30c4f53892622c7dce7f8e08132923dc1dbe1d534c23a8154",
+      "bytes": 458
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_24_0_18.lean",
+      "sha256": "d0b836cff74f744879a704750a30200a95bcafc3c0b286cea9f57a4288813868",
+      "bytes": 464
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_24_18_11.lean",
+      "sha256": "32904dde99de26157bad77f8da73bb6fcc9bd939fe0fe3d2757a862271ad7e20",
+      "bytes": 466
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_24_29_17.lean",
+      "sha256": "56178ba6aab0452e34edd61631643d8dc22f1080fc82b280d935e0f1e3aa217d",
+      "bytes": 466
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_24_46_26.lean",
+      "sha256": "43286cd2f5f7df0b51eda51b6178f55f72fba82ad5f0acf413218c56ce734340",
+      "bytes": 466
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR_24.lean",
+      "sha256": "f901365b90864a8ea384dcff0f4b3066a90b7e1410e2c352071ac6b98b323148",
+      "bytes": 1315
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksLiftR_24.lean",
+      "sha256": "daf295cd6ea5f38366b43c0472f90ef49ed029cd4efabdc7dc593a885d3cca9f",
+      "bytes": 608
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR.lean",
+      "sha256": "b633db3c8da8f1a6ab514d5c317751f327d2a64bb195eb9accd3e63ac651474d",
+      "bytes": 3770
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksAll.lean",
+      "sha256": "65a066e04343424827e4e28db1afa94ec7f6b8ad2d3dbf29889c54ddcd915ebc",
+      "bytes": 1482
+    },
+    {
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvBudget95Case.lean",
+      "sha256": "b54fb72db0aec3e6dbdc1ca172d1dbeae395bf9a6b447b1a8a668e82e8e771b6",
+      "bytes": 795
+    }
+  ],
+  "plan": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/manifest.json",
+  "plan_sha256": "3fe748c2700224597ea5ebdece1992c7586897791a8c71dcbc893a057bf11695",
+  "scope": "all_roots",
+  "selected_root_indices": null,
+  "kernel_slices": 27,
+  "notes": [
+    "This assembly does not certify the resulting Lean source.",
+    "Each numeric leaf retains its original bounded search obligation."
+  ],
+  "build_receipt": "EnvBudget95Bundle.build.json",
+  "completion_receipt": "env-budget95-completion.json"
+}

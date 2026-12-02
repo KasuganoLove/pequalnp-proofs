@@ -1,0 +1,8 @@
+{
+  "module": "MixedInputRoots",
+  "exit_code": 0,
+  "seconds": 4.7168748839994805,
+  "cpu_user": 2.9487949999999996,
+  "cpu_system": 1.342133,
+  "maxrss_kib": 2946316
+}

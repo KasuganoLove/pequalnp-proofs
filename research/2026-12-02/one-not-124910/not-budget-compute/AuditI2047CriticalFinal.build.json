@@ -1,0 +1,8 @@
+{
+  "module": "AuditI2047CriticalFinal",
+  "exit_code": 0,
+  "seconds": 3.5731380409997655,
+  "cpu_user": 1.947684,
+  "cpu_system": 1.619581,
+  "maxrss_kib": 2909132
+}

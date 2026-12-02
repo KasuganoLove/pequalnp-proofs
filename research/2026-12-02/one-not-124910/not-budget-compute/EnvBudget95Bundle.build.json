@@ -1,0 +1,9 @@
+{
+  "module": "EnvBudget95Bundle",
+  "exit_code": 0,
+  "seconds": 156.2126106529995,
+  "cpu_user": 141.784412,
+  "cpu_system": 14.548521,
+  "maxrss_kib": 4066048,
+  "source_sha256": "b2864ff060288cddf00104ee16c7372d54b9577ea5ab9276c3ac76e5aa690b31"
+}

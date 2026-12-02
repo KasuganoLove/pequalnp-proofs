@@ -1,0 +1,9 @@
+{
+  "module": "EnvRestrictedI2007Case",
+  "exit_code": 0,
+  "seconds": 2.570742228999734,
+  "cpu_user": 1.6442750000000004,
+  "cpu_system": 0.9109210000000001,
+  "maxrss_kib_cumulative": 3413012,
+  "source_sha256": "f66419f8025ae459e3fbd58a39a5b373dcc4427e2164ce8383f4090fb15eadaf"
+}

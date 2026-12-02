@@ -1,0 +1,156 @@
+{
+  "status": "kernel_checked_complete_I2047_projection_branch",
+  "input_mask": 2047,
+  "budget": 1,
+  "core": {
+    "M": 801045487,
+    "K": 11
+  },
+  "covers_top_root_masks": [
+    2015,
+    2031,
+    2039,
+    2043,
+    2045,
+    2046,
+    2047
+  ],
+  "exports": [
+    {
+      "name": "PEqualNP.Research.CriticalI2047.row5_refuted",
+      "M": 1073741823,
+      "K": 12
+    },
+    {
+      "name": "PEqualNP.Research.CriticalI2047.row3_refuted",
+      "M": 68702961663,
+      "K": 12
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "numeric_direct_calls": 18033,
+  "numeric_direct_bundle_seconds": 264.5272647419988,
+  "modules": [
+    {
+      "module": "MixedInputRoots",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/MixedInputRoots.lean",
+      "bytes": 10556,
+      "sha256": "fbad9477abf1b01b6c903d1a47ee88ead77807ac1d4d9fa8ed1d1ef501185b90",
+      "compile": {
+        "module": "MixedInputRoots",
+        "exit_code": 0,
+        "seconds": 4.7168748839994805,
+        "cpu_user": 2.9487949999999996,
+        "cpu_system": 1.342133,
+        "maxrss_kib": 2946316
+      }
+    },
+    {
+      "module": "I2047CriticalTransports",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalTransports.lean",
+      "bytes": 4137,
+      "sha256": "ae8fce2bd13f72d458e737e58be0277da7fbb62ceedd0edf4dc09a0e13b19603",
+      "compile": {
+        "module": "I2047CriticalTransports",
+        "exit_code": 0,
+        "seconds": 3.7934140439992916,
+        "cpu_user": 2.139393,
+        "cpu_system": 1.6807569999999998,
+        "maxrss_kib": 2935132
+      }
+    },
+    {
+      "module": "I2047CriticalProjectionBase",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalProjectionBase.lean",
+      "bytes": 3283,
+      "sha256": "8fb9d48c59e7b3777094188cd51e67d3c403be76a6f35d2a9de2e6f20754f641",
+      "compile": {
+        "module": "I2047CriticalProjectionBase",
+        "exit_code": 0,
+        "seconds": 6.064287335999325,
+        "cpu_user": 4.4336459999999995,
+        "cpu_system": 1.612855,
+        "maxrss_kib": 3060360
+      }
+    },
+    {
+      "module": "I2047TopProjection",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047TopProjection.lean",
+      "bytes": 1028,
+      "sha256": "6a7b7620c49242a5a07b84e5ceb15a9888fc0f3bc26f2011fa4d8319d1b8fb46",
+      "compile": {
+        "module": "I2047TopProjection",
+        "exit_code": 0,
+        "seconds": 7.462160037999638,
+        "cpu_user": 5.224895,
+        "cpu_system": 2.17362,
+        "maxrss_kib": 3171808
+      }
+    },
+    {
+      "module": "I2047CriticalSubs",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalSubs.lean",
+      "bytes": 25663,
+      "sha256": "611083a458868c6b69aa3ee0098e51ac46752eae6b5c07701d19c7dff510d542",
+      "compile": {
+        "module": "I2047CriticalSubs",
+        "exit_code": 0,
+        "seconds": 66.66536191799969,
+        "peak_rss_kib": 4493140,
+        "source_sha256": "611083a458868c6b69aa3ee0098e51ac46752eae6b5c07701d19c7dff510d542"
+      }
+    },
+    {
+      "module": "I2047SelectedBundle",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047SelectedBundle.lean",
+      "bytes": 37935,
+      "sha256": "c5d6bbf168cc4e7249c7e2f85ae7cf16dc12e33b6f9bb11797a1ffdf26c65a55",
+      "compile": {
+        "module": "I2047SelectedBundle",
+        "exit_code": 0,
+        "seconds": 264.5272647419988,
+        "cpu_user": 240.66770499999998,
+        "cpu_system": 23.771534,
+        "maxrss_kib": 4187868
+      }
+    },
+    {
+      "module": "I2047CriticalFinal",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/I2047CriticalFinal.lean",
+      "bytes": 1600,
+      "sha256": "3d6da76d47d65245529ad1e58d460deafe148830e69becebcc0be6a580f59cce",
+      "compile": {
+        "module": "I2047CriticalFinal",
+        "exit_code": 0,
+        "seconds": 3.20816414500041,
+        "cpu_user": 1.7490499999999998,
+        "cpu_system": 1.463484,
+        "maxrss_kib": 2924424
+      }
+    },
+    {
+      "module": "AuditI2047CriticalFinal",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/AuditI2047CriticalFinal.lean",
+      "bytes": 144,
+      "sha256": "a895282387eef6b1f7171da01a5e794d5d0d48407266c3904812c3e7cef42822",
+      "compile": {
+        "module": "AuditI2047CriticalFinal",
+        "exit_code": 0,
+        "seconds": 3.5731380409997655,
+        "cpu_user": 1.947684,
+        "cpu_system": 1.619581,
+        "maxrss_kib": 2909132
+      }
+    }
+  ],
+  "notes": [
+    "Final imports the bundle, not the 56 internal generated modules.",
+    "Four of six core roots use EnvRestrictedI2007Subs.ni_13 via verified bit permutations and projection.",
+    "Actual filtered core roots equal selected indices [2,5] by kernel rfl.",
+    "RestrictedI2047 numeric dependencies have no old global sub_i proof references."
+  ]
+}

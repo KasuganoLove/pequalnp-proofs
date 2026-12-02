@@ -1,0 +1,18 @@
+{
+  "dag": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-selfcontained-dag.json",
+  "dag_sha256": "138f8d61a9108625b7be224d8c35c5647336259d33281d4b641df14085cf37ab",
+  "output": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/EnvBudget95Subs.lean",
+  "source_sha256": "dd74d2fbe0221c38f11ab3512d4b2a1d2ba989c0c5a9e4ded5b3a5d10e792d81",
+  "bytes": 7419,
+  "namespace": "PEqualNP.Research.Budget95",
+  "available_input_mask": 4095,
+  "nodes": 23,
+  "old_refs": 0,
+  "required_support_modules": [
+    "BudgetInputNode"
+  ],
+  "includes_main": false,
+  "expected_native_calls": 757,
+  "status": "generated_uncompiled_kernel_obligations_no_Lean_claim",
+  "theorem_prefix": "b95_"
+}

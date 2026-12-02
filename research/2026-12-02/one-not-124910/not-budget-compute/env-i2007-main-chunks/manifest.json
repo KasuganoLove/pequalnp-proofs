@@ -41,7 +41,7 @@
       ]
     ]
   },
-  "status": "compile_failed",
+  "status": "all_modules_checked",
   "plan_complete": true,
   "call_cap": 750,
   "final_module": "NI2007CaseAll",
@@ -183,8 +183,8 @@
       "module": "NI2007CaseAll",
       "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-i2007-main-chunks/NI2007CaseAll.lean",
       "kind": "final",
-      "status": "compile_failed",
-      "sha256": "27d9a8e9834e1f62d0430a434c1006e840a07f30d5633deb2489de974c3d3d6c"
+      "status": "kernel_checked",
+      "sha256": "8f97e238a090af048a4c380951a1758a46155892a66fa80fd0c483e13c3d9aef"
     }
   ],
   "kernel_slices": [

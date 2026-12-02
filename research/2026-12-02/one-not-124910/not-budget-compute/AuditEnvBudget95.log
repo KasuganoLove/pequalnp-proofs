@@ -1,0 +1,6 @@
+'PEqualNP.Research.Budget95.b95_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.Budget95.b95_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+PEqualNP.Research.Budget95.b95_main :
+  PEqualNP.Research.NotBudgetSoundness.SubRefuteNI PEqualNP.Research.Budget95.b95_inputs 16106189775 9 1
+PEqualNP.Research.Budget95.b95_mirror :
+  PEqualNP.Research.NotBudgetSoundness.SubRefuteNI PEqualNP.Research.Budget95.b95_inputs 3994575 9 1

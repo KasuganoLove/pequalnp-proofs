@@ -1,0 +1,9 @@
+{
+  "module": "AuditEnvBudget95",
+  "exit_code": 0,
+  "seconds": 6.153539541999635,
+  "cpu_user": 3.81929,
+  "cpu_system": 2.057343,
+  "maxrss_kib_cumulative": 2904064,
+  "source_sha256": "a2f83fbad453892a0e6d2f815c43f1ec34d81e415559dbb13444dec4a5cb1832"
+}

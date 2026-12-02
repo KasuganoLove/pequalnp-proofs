@@ -1,0 +1,813 @@
+{
+  "schema": 1,
+  "identity": {
+    "M": 33814345695,
+    "target": 13341038215,
+    "K": 12,
+    "budget": 1,
+    "available_input_mask": 2007,
+    "lanes": [
+      [
+        6442451334,
+        5
+      ],
+      [
+        6543114246,
+        5
+      ],
+      [
+        10737418890,
+        5
+      ],
+      [
+        10905190410,
+        5
+      ],
+      [
+        15036055566,
+        5
+      ],
+      [
+        15036056448,
+        5
+      ],
+      [
+        15270936576,
+        5
+      ],
+      [
+        11995755200,
+        7
+      ],
+      [
+        20401173715,
+        7
+      ],
+      [
+        3993615,
+        8
+      ],
+      [
+        119275975,
+        8
+      ],
+      [
+        119304199,
+        8
+      ],
+      [
+        187478027,
+        8
+      ],
+      [
+        255591360,
+        8
+      ],
+      [
+        255651840,
+        8
+      ],
+      [
+        7633662400,
+        9
+      ],
+      [
+        24696157655,
+        9
+      ],
+      [
+        33294251999,
+        11
+      ],
+      [
+        494262109,
+        12
+      ]
+    ]
+  },
+  "status": "generated_not_checked",
+  "plan_complete": true,
+  "scope": "all_roots",
+  "selected_root_indices": null,
+  "call_cap": 750,
+  "final_module": "Root4055MainAll",
+  "modules_in_build_order": [
+    {
+      "module": "Root4055MainBase",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainBase.lean",
+      "kind": "definitions",
+      "status": "generated_not_checked",
+      "sha256": "539c762d40f0266a9b04468f00e07e70d2d2ed7b00dc888c7f4cce7d8326c690"
+    },
+    {
+      "module": "Root4055MainSliceR_0_0_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_0_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "da885975a2bc6315edd8b5747cb2deecafb954fb2cd015389965d41fbe005e0c"
+    },
+    {
+      "module": "Root4055MainSliceR_0_1_0_3",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_1_0_3.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "28d059eea76b8031f9322dc4f63fe4bd101a95c2c05d0e91468e1262124f2fb1"
+    },
+    {
+      "module": "Root4055MainSliceR_0_1_3_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_1_3_2.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "52ba44e5d81844dca208a3b0ed33aa45ed011541cd5c18dd348e6346152bf836"
+    },
+    {
+      "module": "Root4055MainSliceR_0_1_5_6",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_1_5_6.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "9443bd9a6af1a37e91174dcc6a3c8bd172e21d61430772beb9ae00802f1c58f8"
+    },
+    {
+      "module": "Root4055MainSliceR_0_1_11_13",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_1_11_13.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "a4d615b73b39782eea86195b431091fd534c16bea7ca40186dc483adb5053431"
+    },
+    {
+      "module": "Root4055MainMergeR_0_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainMergeR_0_1.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "846c1a876e42a41d535c8eefe79af687c5fdd7f5301444e0ed67e5d07c79dbd8"
+    },
+    {
+      "module": "Root4055MainLiftR_0_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainLiftR_0_1.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "7c93b302dc6cb2147c5a6d625215b8d256a9a830e69ebf2e0fcf4356ed693191"
+    },
+    {
+      "module": "Root4055MainSliceR_0_2_0_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_2_0_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "0b8d4277651fd2a98881af81313871011bb7af62a70f0bb851d3637b2881d0de"
+    },
+    {
+      "module": "Root4055MainSliceR_0_2_1_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_2_1_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "d839971ae2078315494d2498d36f84dcdd6a2277b577907144f5f029a9a5ebdd"
+    },
+    {
+      "module": "Root4055MainSliceR_0_2_2_4",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_2_2_4.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "179c3229afa04831d2f84f3f7d363a9205899a9e8744ba1bd708f4d3cbabe7ae"
+    },
+    {
+      "module": "Root4055MainSliceR_0_2_6_6",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_2_6_6.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "41212a0272876fa75adb89a7e7b51f98c12f95861d8a376709e9943d54aa8792"
+    },
+    {
+      "module": "Root4055MainSliceR_0_2_12_9",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_2_12_9.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "e3bb34006ae8209f7d23c5f7a6bd2f7ff880dca3c8757797e36c6a474549ac1e"
+    },
+    {
+      "module": "Root4055MainMergeR_0_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainMergeR_0_2.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "f63b2f9c2a4a07708d3e77e0ab59ccb4b49df532e06de8be213d405b8f3baf58"
+    },
+    {
+      "module": "Root4055MainLiftR_0_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainLiftR_0_2.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "afc2e224103986ab88fd26c21d2df60638d545784925eff122378eefb2337448"
+    },
+    {
+      "module": "Root4055MainSliceR_0_3_0_7",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_3_0_7.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "cf20dec00fdec5800513295c578d452fb6da863f58c5ad427dc9415dce763813"
+    },
+    {
+      "module": "Root4055MainSliceR_0_3_7_10",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_3_7_10.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "950d30b87050f5cae7adf08d93e894f0d66833e1bfe5022fd381d702f4efdcb9"
+    },
+    {
+      "module": "Root4055MainMergeR_0_3",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainMergeR_0_3.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "0a95d0c7cb6e9b1391f2cb122b6ef5141317fd363d3f5b86663eb4291068262f"
+    },
+    {
+      "module": "Root4055MainLiftR_0_3",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainLiftR_0_3.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "3047a2da50fb4c056746ae2735a74032274649535e6a9194294d562fbe58b362"
+    },
+    {
+      "module": "Root4055MainSliceR_0_4_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_4_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "0cfb39b471f774f6147fa35ca01cd07ea962033dd95b2ca717c06fa03a8737f8"
+    },
+    {
+      "module": "Root4055MainSliceR_0_5_0_9",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_5_0_9.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "0c5976dcd49915b92817fa5909a9a3fe5421a8110e4b19df14a088f34c5620e1"
+    },
+    {
+      "module": "Root4055MainSliceR_0_5_9_13",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_5_9_13.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "0ab17d8e9b47aa4b9dd4accae274885286f678ac6bfeb22e71289f93583cf9f2"
+    },
+    {
+      "module": "Root4055MainMergeR_0_5",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainMergeR_0_5.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "809c20c19cf8d32a682b337af211c87a465464530e7d0fa848aa619aea908571"
+    },
+    {
+      "module": "Root4055MainLiftR_0_5",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainLiftR_0_5.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "11076caccdd7856a360b65725917ef33aaf36f9afaa28d0382c2c23a6bd351aa"
+    },
+    {
+      "module": "Root4055MainSliceR_0_6_0_13",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_6_0_13.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "fdea9cb84e8bdeecad2d84447d41980dfd840d9010baef15cb20828e23823f43"
+    },
+    {
+      "module": "Root4055MainSliceR_0_6_13_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_6_13_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "ddac49f53bb48205872e653e94fa17f5dda015b2c17796593710e4131c8ba99f"
+    },
+    {
+      "module": "Root4055MainMergeR_0_6",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainMergeR_0_6.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "767812621f0357bf6fa527c56f0b0c7779218308c7200ece2df52712967ba91d"
+    },
+    {
+      "module": "Root4055MainLiftR_0_6",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainLiftR_0_6.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "91ff1fb12006ba598efec21577eb8c0ea14aebdd93ef289b93e09ca3af762e06"
+    },
+    {
+      "module": "Root4055MainSliceR_0_7_0_7",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_7_0_7.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "b32761f42362e938b0636cdd646cd0954a4ec58e2b791af98f5fc8f527b4bdcc"
+    },
+    {
+      "module": "Root4055MainSliceR_0_7_7_7",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_7_7_7.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "d8cc8735edb4853c4cbcd25695003587f66c097dff5c45b10111f8e7ef5f3b55"
+    },
+    {
+      "module": "Root4055MainMergeR_0_7",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainMergeR_0_7.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "fa6cd91784ca205a42b26c1ff198aa695efe2535eba3a1e7bea358148ea13e2f"
+    },
+    {
+      "module": "Root4055MainLiftR_0_7",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainLiftR_0_7.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "d5527b7c10a0e6e0767cfa78753f84b6483b2dd2f70f856d78085ac487d5db44"
+    },
+    {
+      "module": "Root4055MainSliceR_0_8_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_8_2.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "e06573452b94e7075431525e31f9a15d87a41313e9418cbdc7fb528d23ee6716"
+    },
+    {
+      "module": "Root4055MainSliceR_0_10_3",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_10_3.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "1f8e8fa3e5bf9ac67c9dd661288254df451667bfb51ad255c89e1707da1b6561"
+    },
+    {
+      "module": "Root4055MainSliceR_0_13_0_9",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_13_0_9.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "59415ebc450481075b7bcec89f9fa2bd989bc3ec766163a461b79f30af4fcf07"
+    },
+    {
+      "module": "Root4055MainSliceR_0_13_9_16",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_13_9_16.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "248d418350194e52c943d40b804aeab387fc8991a1c375e0caccce7c75740645"
+    },
+    {
+      "module": "Root4055MainMergeR_0_13",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainMergeR_0_13.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "e1cdbbb117cdcf48a57bd1b0b9312ac5d3ff10974a41aff598eb4bd0aa56160f"
+    },
+    {
+      "module": "Root4055MainLiftR_0_13",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainLiftR_0_13.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "79d7c89c0a1b82dd285ea2158bdcd282b8a76673b167446f02989e6a7aed8352"
+    },
+    {
+      "module": "Root4055MainSliceR_0_14_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_14_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "9804d974c245aa17455a81b17025cf7759a1117127a23e5139839d5589db6a00"
+    },
+    {
+      "module": "Root4055MainSliceR_0_15_0_5",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_15_0_5.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "a8346c4ab73d36fd84e6d0170623067813375329a82ba17f04bb185b017f6c8d"
+    },
+    {
+      "module": "Root4055MainSliceR_0_15_5_11",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_15_5_11.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "08ed34332c5a61ea9205030b0d94f155070032ace3c2ab17984c3883009d20d0"
+    },
+    {
+      "module": "Root4055MainMergeR_0_15",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainMergeR_0_15.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "3572135d9c86bdd9881d30e25694fe28d5dd27ba4865d0bf879d133d6ce872f3"
+    },
+    {
+      "module": "Root4055MainLiftR_0_15",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainLiftR_0_15.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "5bad50327313ac919bb27fdf8716bdde1a993296d28de6078a7eec1349ae36a3"
+    },
+    {
+      "module": "Root4055MainSliceR_0_16_4",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_16_4.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "354060aef507a57ff53699170dc570f79fb23a8788fa8577b504b3bed6910f47"
+    },
+    {
+      "module": "Root4055MainSliceR_0_20_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_20_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "f590f1709e9a1af1226a2e926c44b9ad2eca961cf323168fec011c96a9302ea4"
+    },
+    {
+      "module": "Root4055MainSliceR_0_21_3",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_21_3.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "a1b05b693ba8fc47a0053d5306cfb8ac7c4b3230ad3ebfd44bd86a91f9ca11ed"
+    },
+    {
+      "module": "Root4055MainSliceR_0_24_9",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainSliceR_0_24_9.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "bf26638c95dc62cbaf54c4db375799bea798919489091e45acabd3c4045f1166"
+    },
+    {
+      "module": "Root4055MainMergeR_0",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainMergeR_0.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "2f6b9d1c545311c0638311edf38080fe96c8b52505aebc60da97081abc3f136a"
+    },
+    {
+      "module": "Root4055MainLiftR_0",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainLiftR_0.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "1f5e91a484c1f98e36a886a7ff438cf6d942c9e81676d5df6055c132978d5819"
+    },
+    {
+      "module": "Root4055MainMergeR",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainMergeR.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "5c1aaae3b699c8ab06f0134e5335685348756edc516bc351e09397356ccf75f9"
+    },
+    {
+      "module": "Root4055MainAll",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/root4055-main-chunks/Root4055MainAll.lean",
+      "kind": "final",
+      "status": "generated_not_checked",
+      "sha256": "475ec9731f04115d6823e5ae5e8db4eeee3db94c0c7b9caa908283bcb6c5acaf"
+    }
+  ],
+  "kernel_slices": [
+    {
+      "path": [
+        0
+      ],
+      "start": 0,
+      "count": 1,
+      "k": 11,
+      "calls": 255,
+      "candidates": 8257,
+      "module": "Root4055MainSliceR_0_0_1"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "start": 0,
+      "count": 3,
+      "k": 10,
+      "calls": 675,
+      "candidates": 13077,
+      "module": "Root4055MainSliceR_0_1_0_3"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "start": 3,
+      "count": 2,
+      "k": 10,
+      "calls": 518,
+      "candidates": 10727,
+      "module": "Root4055MainSliceR_0_1_3_2"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "start": 5,
+      "count": 6,
+      "k": 10,
+      "calls": 679,
+      "candidates": 14880,
+      "module": "Root4055MainSliceR_0_1_5_6"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "start": 11,
+      "count": 13,
+      "k": 10,
+      "calls": 575,
+      "candidates": 16252,
+      "module": "Root4055MainSliceR_0_1_11_13"
+    },
+    {
+      "path": [
+        0,
+        2
+      ],
+      "start": 0,
+      "count": 1,
+      "k": 10,
+      "calls": 363,
+      "candidates": 10097,
+      "module": "Root4055MainSliceR_0_2_0_1"
+    },
+    {
+      "path": [
+        0,
+        2
+      ],
+      "start": 1,
+      "count": 1,
+      "k": 10,
+      "calls": 531,
+      "candidates": 8813,
+      "module": "Root4055MainSliceR_0_2_1_1"
+    },
+    {
+      "path": [
+        0,
+        2
+      ],
+      "start": 2,
+      "count": 4,
+      "k": 10,
+      "calls": 730,
+      "candidates": 20216,
+      "module": "Root4055MainSliceR_0_2_2_4"
+    },
+    {
+      "path": [
+        0,
+        2
+      ],
+      "start": 6,
+      "count": 6,
+      "k": 10,
+      "calls": 619,
+      "candidates": 11866,
+      "module": "Root4055MainSliceR_0_2_6_6"
+    },
+    {
+      "path": [
+        0,
+        2
+      ],
+      "start": 12,
+      "count": 9,
+      "k": 10,
+      "calls": 736,
+      "candidates": 15646,
+      "module": "Root4055MainSliceR_0_2_12_9"
+    },
+    {
+      "path": [
+        0,
+        3
+      ],
+      "start": 0,
+      "count": 7,
+      "k": 10,
+      "calls": 649,
+      "candidates": 18111,
+      "module": "Root4055MainSliceR_0_3_0_7"
+    },
+    {
+      "path": [
+        0,
+        3
+      ],
+      "start": 7,
+      "count": 10,
+      "k": 10,
+      "calls": 373,
+      "candidates": 11032,
+      "module": "Root4055MainSliceR_0_3_7_10"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 4,
+      "count": 1,
+      "k": 11,
+      "calls": 447,
+      "candidates": 11684,
+      "module": "Root4055MainSliceR_0_4_1"
+    },
+    {
+      "path": [
+        0,
+        5
+      ],
+      "start": 0,
+      "count": 9,
+      "k": 10,
+      "calls": 691,
+      "candidates": 15058,
+      "module": "Root4055MainSliceR_0_5_0_9"
+    },
+    {
+      "path": [
+        0,
+        5
+      ],
+      "start": 9,
+      "count": 13,
+      "k": 10,
+      "calls": 603,
+      "candidates": 15490,
+      "module": "Root4055MainSliceR_0_5_9_13"
+    },
+    {
+      "path": [
+        0,
+        6
+      ],
+      "start": 0,
+      "count": 13,
+      "k": 10,
+      "calls": 720,
+      "candidates": 18600,
+      "module": "Root4055MainSliceR_0_6_0_13"
+    },
+    {
+      "path": [
+        0,
+        6
+      ],
+      "start": 13,
+      "count": 1,
+      "k": 10,
+      "calls": 48,
+      "candidates": 1962,
+      "module": "Root4055MainSliceR_0_6_13_1"
+    },
+    {
+      "path": [
+        0,
+        7
+      ],
+      "start": 0,
+      "count": 7,
+      "k": 10,
+      "calls": 720,
+      "candidates": 15455,
+      "module": "Root4055MainSliceR_0_7_0_7"
+    },
+    {
+      "path": [
+        0,
+        7
+      ],
+      "start": 7,
+      "count": 7,
+      "k": 10,
+      "calls": 75,
+      "candidates": 2387,
+      "module": "Root4055MainSliceR_0_7_7_7"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 8,
+      "count": 2,
+      "k": 11,
+      "calls": 670,
+      "candidates": 20305,
+      "module": "Root4055MainSliceR_0_8_2"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 10,
+      "count": 3,
+      "k": 11,
+      "calls": 447,
+      "candidates": 12891,
+      "module": "Root4055MainSliceR_0_10_3"
+    },
+    {
+      "path": [
+        0,
+        13
+      ],
+      "start": 0,
+      "count": 9,
+      "k": 10,
+      "calls": 553,
+      "candidates": 13442,
+      "module": "Root4055MainSliceR_0_13_0_9"
+    },
+    {
+      "path": [
+        0,
+        13
+      ],
+      "start": 9,
+      "count": 16,
+      "k": 10,
+      "calls": 653,
+      "candidates": 16853,
+      "module": "Root4055MainSliceR_0_13_9_16"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 14,
+      "count": 1,
+      "k": 11,
+      "calls": 159,
+      "candidates": 4976,
+      "module": "Root4055MainSliceR_0_14_1"
+    },
+    {
+      "path": [
+        0,
+        15
+      ],
+      "start": 0,
+      "count": 5,
+      "k": 10,
+      "calls": 660,
+      "candidates": 12714,
+      "module": "Root4055MainSliceR_0_15_0_5"
+    },
+    {
+      "path": [
+        0,
+        15
+      ],
+      "start": 5,
+      "count": 11,
+      "k": 10,
+      "calls": 507,
+      "candidates": 13144,
+      "module": "Root4055MainSliceR_0_15_5_11"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 16,
+      "count": 4,
+      "k": 11,
+      "calls": 633,
+      "candidates": 20259,
+      "module": "Root4055MainSliceR_0_16_4"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 20,
+      "count": 1,
+      "k": 11,
+      "calls": 581,
+      "candidates": 17996,
+      "module": "Root4055MainSliceR_0_20_1"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 21,
+      "count": 3,
+      "k": 11,
+      "calls": 680,
+      "candidates": 22195,
+      "module": "Root4055MainSliceR_0_21_3"
+    },
+    {
+      "path": [
+        0
+      ],
+      "start": 24,
+      "count": 9,
+      "k": 11,
+      "calls": 216,
+      "candidates": 7715,
+      "module": "Root4055MainSliceR_0_24_9"
+    }
+  ],
+  "pending": [],
+  "notes": [
+    "All coverage uses actual Lean rootsNI/kidsN lists.",
+    "Native profiles affect scheduling only.",
+    "No numerical compilation was launched.",
+    "lowerBound retains explicit lane-certificate premises."
+  ]
+}

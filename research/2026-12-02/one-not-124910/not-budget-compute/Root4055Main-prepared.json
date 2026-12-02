@@ -1,0 +1,101 @@
+{
+  "status": "generated_native_calibrated_not_yet_Lean",
+  "I": 2007,
+  "M": 33814345695,
+  "K": 12,
+  "budget": 1,
+  "lanes": [
+    [
+      6442451334,
+      5
+    ],
+    [
+      6543114246,
+      5
+    ],
+    [
+      10737418890,
+      5
+    ],
+    [
+      10905190410,
+      5
+    ],
+    [
+      15036055566,
+      5
+    ],
+    [
+      15036056448,
+      5
+    ],
+    [
+      15270936576,
+      5
+    ],
+    [
+      11995755200,
+      7
+    ],
+    [
+      20401173715,
+      7
+    ],
+    [
+      3993615,
+      8
+    ],
+    [
+      119275975,
+      8
+    ],
+    [
+      119304199,
+      8
+    ],
+    [
+      187478027,
+      8
+    ],
+    [
+      255591360,
+      8
+    ],
+    [
+      255651840,
+      8
+    ],
+    [
+      7633662400,
+      9
+    ],
+    [
+      24696157655,
+      9
+    ],
+    [
+      33294251999,
+      11
+    ],
+    [
+      494262109,
+      12
+    ]
+  ],
+  "native_calls": 15775,
+  "native_candidates": 402678,
+  "native_roots": 1,
+  "modules": 51,
+  "kernel_slices": 30,
+  "bundle": {
+    "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainBundle.lean",
+    "sha256": "9f99945bae781be19c3880b9aacab5a8f40eb09b32db56ed232835d69005293f",
+    "bytes": 35524
+  },
+  "final": {
+    "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/Root4055MainFinal.lean",
+    "sha256": "fe1de4374057244a1a40f388d8fb696e0becb8e98e63f3193c62e49116f48a42",
+    "bytes": 972
+  },
+  "export": "PEqualNP.Research.RestrictedI2007Col5.ni_main"
+}

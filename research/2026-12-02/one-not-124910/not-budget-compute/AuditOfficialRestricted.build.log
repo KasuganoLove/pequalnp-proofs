@@ -1,0 +1,10 @@
+PEqualNP.Research.RestrictedI3543.ni_main :
+  PEqualNP.Research.NotBudgetSoundness.SubRefuteNI PEqualNP.Research.RestrictedI3543.ni_inputs 33294251999 11 1
+PEqualNP.Research.RestrictedI3927.ni_main :
+  PEqualNP.Research.NotBudgetSoundness.SubRefuteNI PEqualNP.Research.RestrictedI3927.ni_inputs 16361780175 11 1
+PEqualNP.Research.RestrictedI2047.ni_main_lanes_checked (p : ℕ × ℕ) :
+  p ∈ PEqualNP.Research.RestrictedI2047.ni_main_lanes →
+    PEqualNP.Research.NotBudgetSoundness.SubRefuteNI PEqualNP.Research.RestrictedI2047.ni_inputs p.1 (p.2 - 1) 1
+'PEqualNP.Research.RestrictedI3543.ni_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.RestrictedI3927.ni_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.RestrictedI2047.ni_main_lanes_checked' depends on axioms: [propext, Classical.choice, Quot.sound]

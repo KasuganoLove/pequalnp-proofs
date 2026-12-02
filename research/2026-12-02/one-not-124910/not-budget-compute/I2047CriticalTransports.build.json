@@ -1,0 +1,8 @@
+{
+  "module": "I2047CriticalTransports",
+  "exit_code": 0,
+  "seconds": 3.7934140439992916,
+  "cpu_user": 2.139393,
+  "cpu_system": 1.6807569999999998,
+  "maxrss_kib": 2935132
+}

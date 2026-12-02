@@ -1,0 +1,9 @@
+{
+  "module": "AuditEnvRestrictedI2007",
+  "exit_code": 0,
+  "seconds": 2.5604622700011532,
+  "cpu_user": 1.6908399999999997,
+  "cpu_system": 0.8642799999999999,
+  "maxrss_kib_cumulative": 3413012,
+  "source_sha256": "89c874eee485de8dc8e4f4e7e1aec9e61da5b853d81a5bbcf63ae22419e77db7"
+}

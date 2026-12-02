@@ -1,0 +1,660 @@
+{
+  "schema": 1,
+  "identity": {
+    "M": 16106189775,
+    "target": 12884906631,
+    "K": 9,
+    "budget": 1,
+    "available_input_mask": 4095,
+    "lanes": [
+      [
+        45760,
+        4
+      ],
+      [
+        9663677001,
+        4
+      ],
+      [
+        9663713856,
+        4
+      ],
+      [
+        13958696960,
+        4
+      ],
+      [
+        975,
+        5
+      ],
+      [
+        16106127375,
+        5
+      ],
+      [
+        58254,
+        5
+      ],
+      [
+        15032442894,
+        5
+      ],
+      [
+        15032443776,
+        5
+      ],
+      [
+        45771,
+        6
+      ],
+      [
+        54093,
+        6
+      ],
+      [
+        11811160779,
+        6
+      ],
+      [
+        11811205131,
+        6
+      ],
+      [
+        11811205824,
+        6
+      ],
+      [
+        13958644557,
+        6
+      ],
+      [
+        13958696973,
+        6
+      ],
+      [
+        13958697792,
+        6
+      ],
+      [
+        15032386446,
+        6
+      ],
+      [
+        15032443790,
+        7
+      ],
+      [
+        11811205835,
+        8
+      ],
+      [
+        13958697805,
+        8
+      ]
+    ]
+  },
+  "status": "generated_not_checked",
+  "plan_complete": true,
+  "scope": "all_roots",
+  "selected_root_indices": null,
+  "call_cap": 750,
+  "final_module": "Budget95ChunksAll",
+  "modules_in_build_order": [
+    {
+      "module": "Budget95ChunksBase",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksBase.lean",
+      "kind": "definitions",
+      "status": "generated_not_checked",
+      "sha256": "8894debd509e6a226418c18c7c59f5311ec0c5081a855c468ee643b4713a1783"
+    },
+    {
+      "module": "Budget95ChunksSliceR_0_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_0_2.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "c0c8537a29a1cab4b3f9d32f17022509cedda4c1f2b2eb8b154892a1fae4471a"
+    },
+    {
+      "module": "Budget95ChunksSliceR_2_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_2_2.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "29a2dce5cba368e0f01edc4ddbe3c95782278d77c10ae63b21a32dd873c10214"
+    },
+    {
+      "module": "Budget95ChunksSliceR_4_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_4_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "e531bfa60c3f04e128fb6f7040ebbac7b477d141b0f2895838a545df875cc0f1"
+    },
+    {
+      "module": "Budget95ChunksSliceR_5_0_13",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_5_0_13.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "a8df20d30c26bf3dabdaf0ea2b15b25bf110fafb679c11126ac93c0c3ee44cfc"
+    },
+    {
+      "module": "Budget95ChunksSliceR_5_13_21",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_5_13_21.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "342fd85edb7856ecc50863f3be585cb73ac980e8e0ead705b5ee5bfc3e1c3c3a"
+    },
+    {
+      "module": "Budget95ChunksMergeR_5",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR_5.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "1a658e84aa9116509e000a4331b566854d60adaad2b27c3b14d0fa7068943c49"
+    },
+    {
+      "module": "Budget95ChunksLiftR_5",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksLiftR_5.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "48714dbf9fecfdb851d36aad73372c704930a67378984d33ce9abd015b7157f7"
+    },
+    {
+      "module": "Budget95ChunksSliceR_6_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_6_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "999dc85802275af1e342db1ac736633ad309e5b0f120910864ac0fbb23b4018b"
+    },
+    {
+      "module": "Budget95ChunksSliceR_7_0_25",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_7_0_25.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "51c149993f9e8daa92aeb753ef4eb57915497e39202bc57ddefcc41fb683e361"
+    },
+    {
+      "module": "Budget95ChunksSliceR_7_25_9",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_7_25_9.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "6b7141a3017284bcabd6b32e837c1f886c02c22f92100d8a408f2d7a90aa85f0"
+    },
+    {
+      "module": "Budget95ChunksMergeR_7",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR_7.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "c25f7c282f204f7030632d957759f32d799aba983d4fcf7d71f2157450e8a6b0"
+    },
+    {
+      "module": "Budget95ChunksLiftR_7",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksLiftR_7.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "1f70516bcd02e610110d0a9b247d9e72f49efa08fe7cc56139d7a59bb21820b1"
+    },
+    {
+      "module": "Budget95ChunksSliceR_8_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_8_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "1ea29bfa5ab956928f4f85fc47117a871a3ec5fd87136b238f3628cc61134d61"
+    },
+    {
+      "module": "Budget95ChunksSliceR_9_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_9_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "ac9b3d2e74904d4e773668fc357f15dc8f2ab1b5d9357d935b03b40e2a933b6b"
+    },
+    {
+      "module": "Budget95ChunksSliceR_10_0_20",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_10_0_20.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "16c890a2170aa61f19344d07b95b503679a4886b23026a740d963a9becd6f56d"
+    },
+    {
+      "module": "Budget95ChunksSliceR_10_20_14",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_10_20_14.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "daef202734547c4dba4e8b3cc6b81db48e0cc1a51cf5edce7b98e326f26c43ec"
+    },
+    {
+      "module": "Budget95ChunksMergeR_10",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR_10.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "3e6ed9b49e0bfee75265125ab74f2956f64d5d173406c2388368e50529f64b83"
+    },
+    {
+      "module": "Budget95ChunksLiftR_10",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksLiftR_10.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "7dd2cad2c9aa2c496a272fcd430d1d7af07091baf0b81ca54831b0d79b3692ab"
+    },
+    {
+      "module": "Budget95ChunksSliceR_11_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_11_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "d7b2c50dff5ea0cbf0218ceae64e9dd42642defbe9250646cc172a61d02be5a8"
+    },
+    {
+      "module": "Budget95ChunksSliceR_12_0_13",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_12_0_13.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "bf9da283f655c7d7ea5d3f96525118d3716f6658e75671ea7b2f860b11c26a7b"
+    },
+    {
+      "module": "Budget95ChunksSliceR_12_13_21",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_12_13_21.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "3c5aaecac4cdcc80a3e75115a19390b24b4de5e488d3d4bff5079dfc60f02494"
+    },
+    {
+      "module": "Budget95ChunksMergeR_12",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR_12.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "1caf7812a4cec8853fa2be332c867ff0ee926ad050c6cfd2c06b55b2fcce6f34"
+    },
+    {
+      "module": "Budget95ChunksLiftR_12",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksLiftR_12.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "0f43488919c9d27d9f446215572df80e85e372ead45cc80fe170ecf2892cc1bc"
+    },
+    {
+      "module": "Budget95ChunksSliceR_13_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_13_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "786c583e0bc8833e926bb410d8e6f9958746a2cd3e9acf20bc1f1c1a5f73e6d6"
+    },
+    {
+      "module": "Budget95ChunksSliceR_14_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_14_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "a929e8dd14444f94e75d937046558ce7c59491d27d7b67ca348d5902d40759b7"
+    },
+    {
+      "module": "Budget95ChunksSliceR_15_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_15_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "92225d79022e8907b41e051dd9d8ebe4aba2cdaae7cb524e6c9c7b6973bc4f85"
+    },
+    {
+      "module": "Budget95ChunksSliceR_16_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_16_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "98d950f867485f3b7719bd544c4d4050374e7975b0020e97ec5937559fe801ca"
+    },
+    {
+      "module": "Budget95ChunksSliceR_17_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_17_2.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "c7061677b979b5a4cb7628503e160b2bc6bd17e790a0bfd81d71ec189f63d121"
+    },
+    {
+      "module": "Budget95ChunksSliceR_19_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_19_2.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "b89d6c90ca9363a28c6d258bdd6f6129c0190226ca826cd558bd9bca1cd05084"
+    },
+    {
+      "module": "Budget95ChunksSliceR_21_1",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_21_1.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "6871cb4c46521ee8eef0ae61fe0ecdb01b482fb5a243adeb9b9a4809ff13272e"
+    },
+    {
+      "module": "Budget95ChunksSliceR_22_2",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_22_2.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "0163148c6d0a2ef30c4f53892622c7dce7f8e08132923dc1dbe1d534c23a8154"
+    },
+    {
+      "module": "Budget95ChunksSliceR_24_0_18",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_24_0_18.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "d0b836cff74f744879a704750a30200a95bcafc3c0b286cea9f57a4288813868"
+    },
+    {
+      "module": "Budget95ChunksSliceR_24_18_11",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_24_18_11.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "32904dde99de26157bad77f8da73bb6fcc9bd939fe0fe3d2757a862271ad7e20"
+    },
+    {
+      "module": "Budget95ChunksSliceR_24_29_17",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_24_29_17.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "56178ba6aab0452e34edd61631643d8dc22f1080fc82b280d935e0f1e3aa217d"
+    },
+    {
+      "module": "Budget95ChunksSliceR_24_46_26",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksSliceR_24_46_26.lean",
+      "kind": "kernel_slice",
+      "status": "generated_not_checked",
+      "sha256": "43286cd2f5f7df0b51eda51b6178f55f72fba82ad5f0acf413218c56ce734340"
+    },
+    {
+      "module": "Budget95ChunksMergeR_24",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR_24.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "f901365b90864a8ea384dcff0f4b3066a90b7e1410e2c352071ac6b98b323148"
+    },
+    {
+      "module": "Budget95ChunksLiftR_24",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksLiftR_24.lean",
+      "kind": "expansion",
+      "status": "generated_not_checked",
+      "sha256": "daf295cd6ea5f38366b43c0472f90ef49ed029cd4efabdc7dc593a885d3cca9f"
+    },
+    {
+      "module": "Budget95ChunksMergeR",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksMergeR.lean",
+      "kind": "merge",
+      "status": "generated_not_checked",
+      "sha256": "b633db3c8da8f1a6ab514d5c317751f327d2a64bb195eb9accd3e63ac651474d"
+    },
+    {
+      "module": "Budget95ChunksAll",
+      "path": "/workspace/scratch/911358bbbac2/pnp-dec2/not-budget-compute/env-budget95-main-chunks/Budget95ChunksAll.lean",
+      "kind": "final",
+      "status": "generated_not_checked",
+      "sha256": "65a066e04343424827e4e28db1afa94ec7f6b8ad2d3dbf29889c54ddcd915ebc"
+    }
+  ],
+  "kernel_slices": [
+    {
+      "path": [],
+      "start": 0,
+      "count": 2,
+      "k": 9,
+      "calls": 554,
+      "candidates": 11765,
+      "module": "Budget95ChunksSliceR_0_2"
+    },
+    {
+      "path": [],
+      "start": 2,
+      "count": 2,
+      "k": 9,
+      "calls": 735,
+      "candidates": 15697,
+      "module": "Budget95ChunksSliceR_2_2"
+    },
+    {
+      "path": [],
+      "start": 4,
+      "count": 1,
+      "k": 9,
+      "calls": 316,
+      "candidates": 8456,
+      "module": "Budget95ChunksSliceR_4_1"
+    },
+    {
+      "path": [
+        5
+      ],
+      "start": 0,
+      "count": 13,
+      "k": 8,
+      "calls": 740,
+      "candidates": 13283,
+      "module": "Budget95ChunksSliceR_5_0_13"
+    },
+    {
+      "path": [
+        5
+      ],
+      "start": 13,
+      "count": 21,
+      "k": 8,
+      "calls": 470,
+      "candidates": 7576,
+      "module": "Budget95ChunksSliceR_5_13_21"
+    },
+    {
+      "path": [],
+      "start": 6,
+      "count": 1,
+      "k": 9,
+      "calls": 579,
+      "candidates": 13309,
+      "module": "Budget95ChunksSliceR_6_1"
+    },
+    {
+      "path": [
+        7
+      ],
+      "start": 0,
+      "count": 25,
+      "k": 8,
+      "calls": 742,
+      "candidates": 15197,
+      "module": "Budget95ChunksSliceR_7_0_25"
+    },
+    {
+      "path": [
+        7
+      ],
+      "start": 25,
+      "count": 9,
+      "k": 8,
+      "calls": 58,
+      "candidates": 1351,
+      "module": "Budget95ChunksSliceR_7_25_9"
+    },
+    {
+      "path": [],
+      "start": 8,
+      "count": 1,
+      "k": 9,
+      "calls": 524,
+      "candidates": 12180,
+      "module": "Budget95ChunksSliceR_8_1"
+    },
+    {
+      "path": [],
+      "start": 9,
+      "count": 1,
+      "k": 9,
+      "calls": 729,
+      "candidates": 18850,
+      "module": "Budget95ChunksSliceR_9_1"
+    },
+    {
+      "path": [
+        10
+      ],
+      "start": 0,
+      "count": 20,
+      "k": 8,
+      "calls": 748,
+      "candidates": 14008,
+      "module": "Budget95ChunksSliceR_10_0_20"
+    },
+    {
+      "path": [
+        10
+      ],
+      "start": 20,
+      "count": 14,
+      "k": 8,
+      "calls": 161,
+      "candidates": 2540,
+      "module": "Budget95ChunksSliceR_10_20_14"
+    },
+    {
+      "path": [],
+      "start": 11,
+      "count": 1,
+      "k": 9,
+      "calls": 581,
+      "candidates": 13357,
+      "module": "Budget95ChunksSliceR_11_1"
+    },
+    {
+      "path": [
+        12
+      ],
+      "start": 0,
+      "count": 13,
+      "k": 8,
+      "calls": 597,
+      "candidates": 11696,
+      "module": "Budget95ChunksSliceR_12_0_13"
+    },
+    {
+      "path": [
+        12
+      ],
+      "start": 13,
+      "count": 21,
+      "k": 8,
+      "calls": 461,
+      "candidates": 9088,
+      "module": "Budget95ChunksSliceR_12_13_21"
+    },
+    {
+      "path": [],
+      "start": 13,
+      "count": 1,
+      "k": 9,
+      "calls": 524,
+      "candidates": 12132,
+      "module": "Budget95ChunksSliceR_13_1"
+    },
+    {
+      "path": [],
+      "start": 14,
+      "count": 1,
+      "k": 9,
+      "calls": 730,
+      "candidates": 18850,
+      "module": "Budget95ChunksSliceR_14_1"
+    },
+    {
+      "path": [],
+      "start": 15,
+      "count": 1,
+      "k": 9,
+      "calls": 384,
+      "candidates": 7797,
+      "module": "Budget95ChunksSliceR_15_1"
+    },
+    {
+      "path": [],
+      "start": 16,
+      "count": 1,
+      "k": 9,
+      "calls": 571,
+      "candidates": 11550,
+      "module": "Budget95ChunksSliceR_16_1"
+    },
+    {
+      "path": [],
+      "start": 17,
+      "count": 2,
+      "k": 9,
+      "calls": 577,
+      "candidates": 13598,
+      "module": "Budget95ChunksSliceR_17_2"
+    },
+    {
+      "path": [],
+      "start": 19,
+      "count": 2,
+      "k": 9,
+      "calls": 663,
+      "candidates": 18291,
+      "module": "Budget95ChunksSliceR_19_2"
+    },
+    {
+      "path": [],
+      "start": 21,
+      "count": 1,
+      "k": 9,
+      "calls": 499,
+      "candidates": 13876,
+      "module": "Budget95ChunksSliceR_21_1"
+    },
+    {
+      "path": [],
+      "start": 22,
+      "count": 2,
+      "k": 9,
+      "calls": 672,
+      "candidates": 19671,
+      "module": "Budget95ChunksSliceR_22_2"
+    },
+    {
+      "path": [
+        24
+      ],
+      "start": 0,
+      "count": 18,
+      "k": 8,
+      "calls": 746,
+      "candidates": 26153,
+      "module": "Budget95ChunksSliceR_24_0_18"
+    },
+    {
+      "path": [
+        24
+      ],
+      "start": 18,
+      "count": 11,
+      "k": 8,
+      "calls": 601,
+      "candidates": 21680,
+      "module": "Budget95ChunksSliceR_24_18_11"
+    },
+    {
+      "path": [
+        24
+      ],
+      "start": 29,
+      "count": 17,
+      "k": 8,
+      "calls": 703,
+      "candidates": 24163,
+      "module": "Budget95ChunksSliceR_24_29_17"
+    },
+    {
+      "path": [
+        24
+      ],
+      "start": 46,
+      "count": 26,
+      "k": 8,
+      "calls": 363,
+      "candidates": 12971,
+      "module": "Budget95ChunksSliceR_24_46_26"
+    }
+  ],
+  "pending": [],
+  "notes": [
+    "All coverage uses actual Lean rootsNI/kidsN lists.",
+    "Native profiles affect scheduling only.",
+    "No numerical compilation was launched.",
+    "lowerBound retains explicit lane-certificate premises."
+  ]
+}

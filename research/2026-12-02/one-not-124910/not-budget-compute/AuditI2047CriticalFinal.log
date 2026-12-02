@@ -1,0 +1,2 @@
+'PEqualNP.Research.CriticalI2047.row5_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Research.CriticalI2047.row3_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
