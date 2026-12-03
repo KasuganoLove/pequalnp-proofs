@@ -4,6 +4,7 @@ import PEqualNP.Defs
 -- (PR 109187, building on L_meta_48133). The Table2 formula and 14-gate
 -- witness are due to foudress (PRs 88736 and 133928). The zero-NOT branch
 -- below constructs a monotone circuit at the selected minimum trace size.
+-- The two-stage partition is adapted from thoojos, PR 134851.
 namespace PEqualNP.Outside.L_meta_87063
 variable {R : ℕ → ℕ}
 def op (d : Bool) (a b : ℕ) : ℕ := bif d then a ||| b else a &&& b
@@ -3684,7 +3685,7 @@ def FULL : ℕ := 2 ^ NN - 1
 def TG : ℕ := bigNat_9
 def cutMasks : List ℕ := [0x5eb247d6fff91f5a1f5ab93b5afff85bffe1716ffc423b0760d7ffafff7ff0ebffd112bffa2317ff7ffaaaaaaaaaaaaaaaa, 0xa5f49ffe92fa7ff8fff88a7ff889faca27eb172ffd1ff8706e12a8a5917ff6097057ffbffafff7ff7ffcccccccccccccccc, 0xfff0c92a24ab24a8fffa1314a8fffa83ffea07625550b0770ec4262fff4466e22517ffa292fff4587fff0f0f0f0f0f0f0f0, 0xfff6124cc9337ffab130237ffaa63013ffeb720c995ffb000ed7ff891448a6ebffc4a22512fff7ff4a8ff00ff00ff00ff00, 0xfff6dffefff841c0c1c0037ffafffada1e002408e15ffb7760070c0e1870c6ebffd7ffbff8e60730730ffff0000ffff0000, 0xfff6dffefffb7ffafffab87800f80003e000404f015ffb776ed7ffafff7ff003e007c03e00f807c07c0ffffffff00000000, 0x1ffffffff80a7ffffffffc7ffff80a7e6049f8f9853fffefcdfbee87dd0ee8f9f782ffff745fffee4ee45555555555555555, 0x1ffffe341ffff8d0715077fb107ffff3ffffcf8f683fa37cfb9efffdfffd16df7fffd1a68b7a38d1ad1a3333333333333333, 0x136af3ffffffcffff9355fcffffaa55feaa57f89ffebfffaaf53fffd731fffb1fffeba4fffd745fffba10f0f0f0f0f0f0f0f, 0x10d99fffffffc86cdfffffc98cdfffffc66348ffffea6adfff32b34fffffff955a67ffffffd6a3b51fff00ff00ff00ff00ff, 0x11c79238f0e3ffffffffffcb83d383d27fffffffffea19c989ffffffffffff93461e8c3c61ffffffffff0000ffff0000ffff, 0x103f9207f01fc81fd01fd47fffffffffffffffffffea07c8991680fd01f80fffffffffffffffffffffff00000000ffffffff]
 def kz (Z : ℕ) : ℕ :=
-  (List.range 12).foldr (fun i x => bif Nat.testBit Z i then Nat.lor x (cutMasks.getD i 0) else x) 0
+  Nat.lor (bif Nat.testBit Z 13 then 0x1ffffe001000780070007478007000724001c889003f806cc99ac405840c00d96082c086005808c00c001111111111111111 else 0) ((List.range 12).foldr (fun i x => bif Nat.testBit Z i then Nat.lor x (cutMasks.getD i 0) else x) 0)
 def lz (Z : ℕ) : ℕ := Nat.land AA (Nat.xor (kz Z) FULL)
 def fz (Z : ℕ) : ℕ := Nat.land FPM (Nat.xor (kz Z) FULL)
 def mz (Z : ℕ) : ℕ := Nat.lor (Nat.lor (lz Z) (fz Z)) (Nat.shiftLeft (lz Z) NN)
@@ -6246,65 +6247,444 @@ theorem split2 (hc : coverB M = true) (E Q : List (ℕ × ℕ)) (Z K n t H ph : 
 
 end Split
 end BinarySearch
-def secondMasks : List ℕ := [0xf, 0xf0, 0xf00, 0xf000, 0xf0000, 0xf00000, 0xf000000, 0xf0000000, 0xf00000000, 0xf000000000, 0xf0000000000, 0xf00000000000, 0x7000000000000]
-lemma secondCover : BinarySearch.Split.coverB secondMasks = true := by decide +kernel
+-- The O(0,1) projection lets the kernel skip prefixes whose other paid signals
+-- can be rebuilt as binary gates on raw inputs. The two certified pieces cover this pair.
+def contained (z : ℕ) (e : ℕ × ℕ) : Bool := Nat.beq ((mz e.1) &&& mz z) (mz e.1) && !Nat.beq (mz e.1) (mz z)
+def knownFaces (z : ℕ) := acc3.filter (contained z)
+lemma knownFacesBounds (z : ℕ) : ∀ e ∈ knownFaces z, Imp [] e.1 e.2 := fun e he => ir e (List.mem_of_mem_filter he)
+def knownSigned (z : ℕ) := signedCuts1.filter (contained z)
+lemma knownSignedBounds (z : ℕ) : ∀ e ∈ knownSigned z, HasGrade 1 e := fun e he => signedBounds1 e (List.mem_of_mem_filter he)
+
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma secondLeaf0 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf = false := by decide +kernel
+lemma compoundO11 : okE [] (knownFaces 8192) (8192,11) = true := by decide +kernel
+
+theorem compoundOne {z h : ℕ} (low : Imp [] z h) (hp : pOk z (knownSigned z) = true) (cap : h + 1 ≤ 15)
+    (c : BinarySearch.chk [] (knownSigned z) z h 1 FF 1 = false) : HasGrade 1 (gradedRow 1 (z,h)) := by
+  have pn := hp
+  simp only [pOk,Bool.and_eq_true,Bool.not_eq_true',List.all_eq_true] at pn
+  obtain ⟨⟨p0,p1⟩,_⟩ := pn
+  have nb : ∀ {x y : ℕ}, Nat.beq x y = false → x ≠ y := fun h e => by rw [e,Nat.beq_refl] at h; simp at h
+  apply gradeFromFloor low (nb p0) (nb p1)
+  intro S sw hl
+  refine BinarySearch.rejectMinimum (Q := knownSigned z) (L := h+1) hp cap (by omega) (knownSignedBounds z) sw hl low [(FF,1)] ffull ?_
+  intro p hm
+  obtain rfl : p = (FF,1) := List.mem_singleton.1 hm
+  simpa using c
+lemma newOFloor : Imp [] 8192 11 := imp_okE (Or.inl rfl) compoundO11 (knownFacesBounds 8192)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma secondLeaf1 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
+lemma newOTest : BinarySearch.chk [] (knownSigned 8192) 8192 11 1 FF 1 = false := by decide +kernel
+lemma newOBound : HasGrade 1 (gradedRow 1 (8192,11)) := compoundOne newOFloor (by decide +kernel) (by decide) newOTest
+
+namespace BinarySearch
+def SafeGate (m T : ℕ) (cut : ℕ → ℕ → List W → Bool) : Prop := ∀ k t v (S : Finset ℕ), Rep v S →
+  ∀ k' ≤ k, Min Z0 m T k' t S → cut k t v = true → False
+end BinarySearch
+
+
+def inputSigs := rawP.map (fun a => a &&& mz 0)
+def pairSigs := inputSigs.flatMap fun a => inputSigs.flatMap (fun b => [a &&& b, a ||| b])
+def expensiveOr := (inputSigs.getD 0 0) ||| (inputSigs.getD 1 0)
+-- The candidate cut has a checked gate-count interpretation only when every nonraw survivor other than g costs one binary gate.
+def paidPairsCut (g : ℕ) (k t : ℕ) (v : List W) : Bool :=
+  decide (t = 1) && (v.any fun w => Nat.beq w.s g) &&
+    (let extra := (v.map W.s).filter fun a => !(Nat.beq a g || inputSigs.any (Nat.beq a))
+     decide (k + extra.length < 13) && extra.all fun a => pairSigs.any (Nat.beq a))
+namespace BinarySearch
+noncomputable def deepLook (cut : ℕ → ℕ → List W → Bool) (l m g K : Nat) (fuel : Nat) : Nat → Nat → Nat → List W → Bool :=
+  Nat.rec (motive := fun _ => Nat → Nat → Nat → List W → Bool) (fun _ _ _ _ => true)
+    (fun _ ih k t z v => bif cut k t v then false else Bool.rec (motive := fun _ => Bool) (tst (pos t) l (Nat.sub (Nat.succ k) t) v (fun y =>
+      Bool.rec (motive := fun _ => Bool) (mv (look l m g K) l m g k t z v y) true
+        (nodeO (max0 v) (ih (Nat.sub k 1) t) (pos t) l m g (Nat.sub (Nat.sub k t) y) v.length z v pairsS))) true (Nat.ble v.length 1)) fuel
+end BinarySearch
+noncomputable def deepRoot (H ph : ℕ) := BinarySearch.Split.chkG (fun l m g =>
+  BinarySearch.deepLook (paidPairsCut expensiveOr) l m g 13 13 12 1) [] signedCuts1 0 13 1 H ph
+noncomputable def deepLeaf (q : ℕ) := BinarySearch.Split.chkG (fun l m g z v =>
+  bif paidPairsCut expensiveOr 12 1 v then false else BinarySearch.Split.stepP (BinarySearch.Split.filt q)
+    (BinarySearch.deepLook (paidPairsCut expensiveOr) l m g 13 12 11 1) l m g 13 12 1 z v) [] signedCuts1 0 13 1 0x300000000000 0
+
+
+-- A surviving projected signal which is a binary operation on two original
+-- inputs can be restored with one binary step, without spending a NOT.
+lemma payRawPairs {n T q u : ℕ} (L : List ℕ) {B : Set ℕ}
+    (restore : ∀ x ∈ L, ∃ d a b, a ∈ B ∧ b ∈ B ∧ x = op d a b)
+    (run : Steps n T q u (B ∪ {x | x ∈ L})) : Steps n T (q + L.length) u B := by
+  induction L generalizing B with
+  | nil => simpa using run
+  | cons w ws ih =>
+    obtain ⟨d,a,b,ha,hb,eq⟩ := restore w (by simp)
+    have next : Steps n T q u (insert w B ∪ {x | x ∈ ws}) := run.widen (by
+      rintro x (hx | hx)
+      · exact Or.inl (Or.inr hx)
+      · change x ∈ w :: ws at hx
+        rcases List.mem_cons.1 hx with rfl | hx
+        · exact Or.inl (Or.inl rfl)
+        · exact Or.inr hx)
+    have paid := ih (B := insert w B) (fun x hx => by
+      obtain ⟨o,c,e,hc,he,hx⟩ := restore x (List.mem_cons_of_mem _ hx)
+      exact ⟨o,c,e,Or.inr hc,Or.inr he,hx⟩) next
+    rw [eq] at paid
+    simpa [Nat.add_assoc] using Steps.bi (d := d) ha hb paid
+
+lemma originProjects {z s : ℕ} (sub : mz z &&& mz 0 = mz z) (hs : s ∈ inputSigs) :
+    s &&& mz z ∈ C (mz z) (WZ [] z) := by
+  obtain ⟨a,ha,rfl⟩ := List.mem_map.1 hs
+  exact Or.inl ⟨a,by simpa [rawL] using ha,by change (a &&& mz 0) &&& mz z = _; rw [Nat.and_assoc,Nat.and_comm (mz 0),sub]⟩
+
+lemma pairProjects {z s : ℕ} (sub : mz z &&& mz 0 = mz z) (hs : s ∈ pairSigs) :
+    ∃ d a b, a ∈ C (mz z) (WZ [] z) ∧ b ∈ C (mz z) (WZ [] z) ∧ s &&& mz z = op d a b := by
+  obtain ⟨a,ha,hh⟩ := List.mem_flatMap.1 hs
+  obtain ⟨b,hb,hp⟩ := List.mem_flatMap.1 hh
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at hp
+  rcases hp with rfl | rfl
+  · exact ⟨false,_,_,originProjects sub ha,originProjects sub hb,by simp [op,Nat.and_assoc,Nat.and_left_comm,Nat.and_comm]⟩
+  · exact ⟨true,_,_,originProjects sub ha,originProjects sub hb,by exact Nat.and_or_distrib_right _ _ _⟩
+
+lemma paidCut_sound {g z : ℕ} (sub : mz z &&& mz 0 = mz z) (constant : Cst (mz z) g)
+    (p0 : tz z ≠ 0) (p1 : tz z ≠ mz z) (bound : HasGrade 1 (z,11)) :
+    BinarySearch.SafeGate (mz 0) (tz 0) (paidPairsCut g) := by
+  intro k t v S rep k' hk hm test
+  let extra := (v.map W.s).filter (fun s => !(Nat.beq s g || inputSigs.any (Nat.beq s)))
+  change (decide (t = 1) && v.any (fun w => Nat.beq w.s g) &&
+    (decide (k + extra.length < 13) && extra.all (fun s => pairSigs.any (Nat.beq s)))) = true at test
+  simp only [Bool.and_eq_true,decide_eq_true_eq,List.any_eq_true,List.all_eq_true] at test
+  obtain ⟨⟨rfl,w,hw,eqw⟩,hkextra,pairs⟩ := test
+  have gw : w.s = g := Nat.eq_of_beq_eq_true eqw
+  have free : 1 ≤ (S.filter (Cst (mz z))).card := Finset.card_pos.2
+    ⟨w.s,Finset.mem_filter.2 ⟨rep.mem.2 ⟨w,hw,rfl⟩,gw ▸ constant⟩⟩
+  have elt : ∀ y ∈ extra, y ∈ pairSigs := by
+    intro y hy
+    obtain ⟨a,ha,h⟩ := pairs y hy
+    exact Nat.eq_of_beq_eq_true h ▸ ha
+  have eqT := tz_sub sub
+  obtain ⟨q,u,hu,hq,steps⟩ := hm.projectCount sub (eqT ▸ p0) (eqT ▸ p1)
+  rw [eqT] at steps
+  let L := extra.map (fun a => a &&& mz z)
+  let B := C (mz z) (WZ [] z)
+  have remaining : Steps (mz z) (tz z) q u (B ∪ {x | x ∈ L}) := steps.widen (by
+    rintro x (⟨a,ha,rfl⟩ | hx)
+    · obtain ⟨w,hw,rfl⟩ := rep.mem.1 ha
+      by_cases hraw : w.s ∈ inputSigs
+      · exact Or.inl (originProjects sub hraw)
+      by_cases heq : w.s = g
+      · exact Or.inl (heq ▸ Cst_mem constant)
+      · apply Or.inr
+        change (w.s &&& mz z) ∈ (extra.map (fun a => a &&& mz z))
+        apply List.mem_map.2 ⟨w.s,?_,rfl⟩
+        apply List.mem_filter.2
+        refine ⟨List.mem_map.2 ⟨w,hw,rfl⟩,?_⟩
+        simp only [Bool.not_eq_true',Bool.or_eq_false_iff]
+        constructor
+        · exact Bool.eq_false_iff.2 fun hh => heq (Nat.eq_of_beq_eq_true hh) 
+        · cases h : inputSigs.any (Nat.beq w.s) with
+          | false => rfl
+          | true =>
+            obtain ⟨a,hai,e⟩ := List.any_eq_true.1 h
+            exact (hraw (Nat.eq_of_beq_eq_true e ▸ hai)).elim
+    · exact Or.inl (Or.inr hx))
+  have done := payRawPairs L (fun x hx => by
+    obtain ⟨y,hy,rfl⟩ := List.mem_map.1 hx
+    exact pairProjects sub (elt _ hy)) remaining
+  apply bound _ _ hu _ done
+  change q + L.length < 11 + u
+  simp only [L,List.length_map]
+  omega
+
+lemma orCut_valid : BinarySearch.SafeGate (mz 0) (tz 0) (paidPairsCut expensiveOr) :=
+  paidCut_sound (z:=8192) (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel) newOBound
+
+
+namespace BinarySearch
+section sound
+variable {P : List ℕ} {l m g T : ℕ} (X : Ctx P l m g T)
+include X
+theorem deepLook_safe (cut : ℕ → ℕ → List W → Bool) (safe : SafeGate m T cut) {R : ℕ → ℕ} (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K : ℕ} : ∀ (fuel k t z : ℕ) (v : List W) (S : Finset ℕ),
+    deepLook cut l m g K fuel k t z v = false → StOk P T l k t z v S → (∀ w ∈ v, w.r = R w.s) →
+      ∀ k' ≤ k, LiveGt R (max0 v) m T k' t S → NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ))) → False := by
+  intro fuel
+  induction fuel with
+  | zero => intro k t z v S h; simp [deepLook] at h
+  | succ fuel ih =>
+    intro k t z v S h hs hcod k' hk hl hmW
+    by_cases bad : cut k t v = true
+    · exact safe k t v S hs.rep k' hk ⟨hl.toZ0,hmW.mono (C_mono Set.subset_union_right)⟩ bad
+    have no : cut k t v = false := Bool.eq_false_iff.2 bad
+    simp only [deepLook, Nat.rec_add_one, no, Bool.cond_false] at h
+    change (Bool.rec (motive := fun _ => Bool) (tst (pos t) l (k + 1 - t) v (fun y => Bool.rec (motive := fun _ => Bool) (mv (look l m g K) l m g k t z v y) true
+        (nodeO (max0 v) (deepLook cut l m g K fuel (k - 1) t) (pos t) l m g (k - t - y) v.length z v pairsS))) true (Nat.ble v.length 1) : Bool) = false at h
+    rw [bR, pos_eq] at h
+    cases h0 : Nat.ble v.length 1 with
+    | true => rw [h0] at h; simp at h
+    | false =>
+      rw [h0, cond_false] at h
+      have hlen : 2 ≤ v.length := by
+        by_contra hc
+        rw [Nat.ble_eq_true_of_le (by omega)] at h0; simp at h0
+      have hmin : Min Z0 m T k' t S := ⟨hl.toZ0, hmW.mono (C_mono Set.subset_union_right)⟩
+      obtain ⟨y, hFy, hyk⟩ := tst_sound X hs hmin hk
+      have hy := (hFy _).symm.trans h
+      beta_reduce at hy
+      obtain ⟨hy1, hy2⟩ := or_false' X hy
+      refine one_sound X hR hR2 ih hs hcod hlen hk hl hmW hyk hy2 fun k0 d a b S1 hk' ha hb' hlt hb hl1 => ?_
+      subst hk'
+      obtain ⟨k, rfl⟩ : ∃ j, k = j + 1 := ⟨k - 1, by omega⟩
+      have hcard := hs.rep.card
+      exact nodeO_bi X hs hmin (by omega) rfl rfl (NK.sizeB hcard hmin hk hb hl1 hyk) hb hl1 hlt (fun h xs hp wa wc hwa hwc hax hcy hxs => by
+        subst hxs
+        have har : wa.r ≠ 0 := by rw [hcod wa hwa, hax]; exact ha
+        have hcr : wc.r ≠ 0 := by rw [hcod wc hwc, hcy]; exact hb'
+        exact pairs_any hp (fs_mem (List.mem_map_of_mem hwa) har) (fs_mem (List.mem_map_of_mem hwc) hcr) (fun e => hb.1 (by rw [← hax, ← hcy]; exact congrArg L_meta_87063.X.s e))) hy1
+lemma deepTop (cut : ℕ → ℕ → List W → Bool) (safe : SafeGate m T cut) (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K k t z : ℕ} {v : List W} {S : Finset ℕ} {M : List (ℕ × ℕ)}
+    (hM : mFull M = true) (h : ∀ p ∈ M, Split.topG (deepLook cut l m g K K (k-1) t) l m g K p.1 p.2 k t z v = false) (hs : StOk P T l k t z v S) (hcod : ∀ w ∈ v, w.r = R w.s)
+    (hmax0 : max0 v = 0)
+    {k' : ℕ} (hk : k' ≤ k) (hl : Live Z0 m T k' t S) (hmW : NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ)))) : False := by
+  simp only [mFull, Bool.and_eq_true, List.all_eq_true, List.mem_range, List.any_eq_true] at hM
+  obtain ⟨hM1, p0, hp0, hp1⟩ := hM
+  have un : ∀ p ∈ M, 2 ≤ v.length ∧ tst (pos' t) l (k + 1 - t) v (fun y =>
+      Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (mv (look l m g K) l m g k t z v y) (Nat.beq p.2 1)) true
+      (node (deepLook cut l m g K K (k - 1) t) (pos' t) l m g (k - t - y) v.length z v (fun h xs => pairsC p.1 h (fs xs)))) = false := by
+    intro p hp
+    have h := h p hp
+    change (Bool.rec (motive := fun _ => Bool) (tst (pos t) l (k + 1 - t) v (fun y =>
+      Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (mv (look l m g K) l m g k t z v y) (Nat.beq p.2 1)) true
+      (node (deepLook cut l m g K K (k - 1) t) (pos t) l m g (k - t - y) v.length z v (fun h xs => pairsC p.1 h (fs xs))))) true (Nat.ble v.length 1) : Bool) = false at h
+    rw [bR, pos_eq] at h
+    cases h0 : Nat.ble v.length 1 with
+    | true => rw [h0] at h; simp at h
+    | false =>
+      rw [h0, cond_false] at h
+      refine ⟨?_, h⟩
+      by_contra hc
+      rw [Nat.ble_eq_true_of_le (by omega)] at h0; simp at h0
+  have hmin : Min Z0 m T k' t S := ⟨hl, hmW.mono (C_mono Set.subset_union_right)⟩
+  obtain ⟨y, hFy, hyk⟩ := tst_sound X hs hmin hk
+  have un2 := fun p hp => (hFy _).symm.trans (un p hp).2
+  have hlgt : LiveGt R (max0 v) m T k' t S := by rw [hmax0]; exact hl.toGt0 hmin.2
+  refine one_sound X hR hR2 (K := K) (f := deepLook cut l m g K K) (deepLook_safe X cut safe hR hR2 (K := K) K) hs hcod (un p0 hp0).1 hk hlgt hmW hyk ?_ ?_
+  · have := (or_false' X (un2 p0 hp0)).2
+    rw [bR, hp1, cond_true] at this; exact this
+  · intro k0 d a b S1 hk' ha hb' _ hbi hl1
+    subst hk'
+    obtain ⟨k, rfl⟩ : ∃ j, k = j + 1 := ⟨k - 1, by omega⟩
+    have hcard := hs.rep.card
+    obtain ⟨p, hpM, hpb⟩ := hM1 ((a + b) % MM) (Nat.mod_lt _ (by decide))
+    rw [← hb_mod] at hpb
+    exact node_bi X hs hmin (by omega) rfl rfl (NK.sizeB hcard hmin hk hbi hl1 hyk) hbi hl1 (fun h xs hp wa wc hwa hwc hax hcy hxs => by
+      subst hxs
+      have har : wa.r ≠ 0 := by rw [hcod wa hwa, hax]; exact ha
+      have hcr : wc.r ≠ 0 := by rw [hcod wc hwc, hcy]; exact hb'
+      have hpw := pairsC_false hp
+      have : Std.Symm (fun u w : L_meta_87063.X => hb p.1 (u.s + w.s) = true → (h u w = false ∨ h w u = false)) :=
+        ⟨fun u w h e => (h (by rw [Nat.add_comm]; exact e)).symm⟩
+      exact (hpw.imp (S := fun u w => hb p.1 (u.s + w.s) = true → (h u w = false ∨ h w u = false)) fun h e => Or.inl (h e)).forall
+        (fs_mem (List.mem_map_of_mem hwa) har) (fs_mem (List.mem_map_of_mem hwc) hcr)
+        (fun e => hbi.1 (by rw [← hax, ← hcy]; exact congrArg L_meta_87063.X.s e)) (by change hb p.1 (wa.s + wc.s) = true; rw [hax, hcy]; exact hpb)) (or_false' X (un2 p hpM)).1
+end sound
+lemma rejectDeepS {Q : List (ℕ × ℕ)} {Z L k t : ℕ} {S : Finset ℕ}
+    (cut : ℕ → ℕ → List W → Bool) (safe : SafeGate (mz Z) (tz Z) cut)
+    (hp : pOk Z Q = true) (hL : L ≤ 15) (hk : k < L)
+    (hI : ∀ e ∈ Q, ∀ q u, u ≤ t → q < e.2 + u → ¬ Steps (mz e.1) (tz e.1) q u (C (mz e.1) (WZ [] e.1))) (hSW : (S : Set ℕ) ⊆ WZ [] Z)
+    (hl : Live Z0 (mz Z) (tz Z) k t S)
+    (lower : NoShort (mz Z) (tz Z) k t (C (mz Z) (WZ [] Z)))
+    (M : List (ℕ × ℕ)) (hMf : mFull M = true)
+    (hchk : ∀ p ∈ M, Split.chkG (fun l m g => deepLook cut l m g (L-1) (L-1) (L-1-1) t) [] Q Z (L-1) t p.1 p.2 = false) : False := by
+  classical
+  simp only [pOk, Bool.and_eq_true, Bool.not_eq_true', List.all_eq_true] at hp
+  obtain ⟨⟨hp0,hp1⟩, hp2⟩ := hp
+  have nb : ∀ {x y : ℕ}, Nat.beq x y = false → x ≠ y := fun h e => by rw [e, Nat.beq_refl] at h; simp at h
+  have hT : tz Z &&& mz Z = tz Z := by simp only [tz,nl,Nat.and_assoc,Nat.and_self]
+  have hE6 : ∀ e ∈ ([] : List (ℕ × ℕ)), e ∈ six := by simp
+  have hm : Min Z0 (mz Z) (tz Z) k t S := ⟨hl, lower.mono (C_mono hSW)⟩
+  have hbd : ∀ x ∈ S, x &&& mz Z = x := by
+    intro x hx
+    obtain ⟨w,_,rfl⟩ := hSW hx
+    rw [Nat.and_assoc,Nat.and_self]
+  obtain ⟨h0,h1⟩ := hm.proper hT (nb hp0) (nb hp1) hbd
+  have hproj : ∀ e ∈ Q, mz e.1 &&& mz Z = mz e.1 ∧ tz e.1 ≠ 0 ∧ tz e.1 ≠ mz e.1 := by
+    intro e he
+    obtain ⟨⟨a, b⟩, c⟩ := hp2 e he
+    exact ⟨Nat.eq_of_beq_eq_true a, nb b, nb c⟩
+  have hno : ∀ e ∈ Q, ∀ q u, u ≤ t → q < e.2 + u →
+      ¬ Steps (mz e.1) (tz Z &&& mz e.1) q u (C (mz e.1) (Im (mz e.1) S)) := by
+    intro e he q u hu hq hs
+    have h3 := (hproj e he).1
+    rw [tz_sub h3] at hs
+    exact hI e he q u hu hq (hs.widen (C_mono (Im_WZ h3 hSW)))
+  have htk := hm.size.2
+  have hpw : pwr [] Z = 0 ∨ pwr [] Z ∈ S := Or.inl rfl
+  obtain ⟨a1, a2, a3⟩ := avl_spec (PZ Q) (mz Z) (rawL [])
+  set v := (avl (PZ Q) (mz Z) (rawL [])).filter (fun w => decide (w.s ∈ S)) with hv
+  have hsub : v.Sublist (avl (PZ Q) (mz Z) (rawL [])) := List.filter_sublist
+  have hnd : (v.map W.s).Nodup := by
+    rw [List.Nodup, List.pairwise_map]
+    exact (a1.sublist hsub).imp fun h => Nat.ne_of_gt h
+  have hrep : Rep v S := by
+    refine ⟨hnd, Finset.ext fun x => ?_⟩
+    rw [List.mem_toFinset, List.mem_map]
+    constructor
+    · rintro ⟨w, hw, rfl⟩
+      rw [hv, List.mem_filter] at hw; simpa using hw.2
+    · intro hx
+      obtain ⟨w, hw, rfl⟩ := hSW hx
+      obtain ⟨w', hw', e⟩ := a3 w hw (fun e => h0 (e ▸ hx)) (fun e => h1 (e ▸ hx))
+      exact ⟨w', by rw [hv, List.mem_filter]; exact ⟨hw', by simpa [e] using hx⟩, e⟩
+  have hwok : ∀ w ∈ v, WOk (PZ Q) w := by
+    intro w hw
+    obtain ⟨x, _, rfl⟩ := a2 w (hsub.subset hw); exact mkW_ok _ _
+  have hcod : ∀ w ∈ v, w.r = RZ [] Z w.s := by
+    intro w hw
+    obtain ⟨x, hx, rfl⟩ := a2 w (hsub.subset hw)
+    have : x &&& mz Z ∈ WZ [] Z := ⟨x, hx, rfl⟩
+    change 3 = RZ [] Z (x &&& mz Z)
+    rw [RZ, if_pos this]
+  have hgood : ∀ w ∈ v, Good (lz Z) w.s := by
+    intro w hw
+    obtain ⟨x, hx, rfl⟩ := a2 w (hsub.subset hw); exact wire_good (rawL_sub hE6 hx) Z
+  have hPlen : (PZ Q).length = Q.length := by simp [PZ]
+  have hPget : ∀ j < (PZ Q).length, (PZ Q).getD j 0 = mz (Q.getD j (0, L - 1)).1 ∧ Q.getD j (0, L - 1) ∈ Q := by
+    intro j hj
+    rw [hPlen] at hj
+    simp [PZ, List.getD_eq_getElem?_getD, List.getElem?_map, List.getElem?_eq_getElem hj]
+  have X : Ctx (PZ Q) (lz Z) (mz Z) (pL (Q.map fun _ => 16)) (tz Z) := by
+    refine ⟨fun i hi => lz_lg Z i hi, fun j hj => ?_, ?_⟩
+    · obtain ⟨e1, e2⟩ := hPget j hj
+      have h3 := hproj _ e2
+      rw [e1, tz_sub h3.1]; exact h3
+    · rw [pL_pk, List.length_map, hPlen]
+      refine pk_congr fun j hj => ?_
+      rw [List.getD_eq_getElem?_getD, List.getElem?_map, List.getElem?_eq_getElem hj]; rfl
+  have hcl : Cl (PZ Q) (tz Z) (L - 1) t (fun j => L - 1 - t - (Q.getD j (0, L - 1 - t)).2) S := by
+    intro j hj q u hu hq
+    obtain ⟨e1,e2⟩ := hPget j hj
+    have memj : j < Q.length := by simpa [PZ] using hj
+    have eqj : Q.getD j (0,L-1-t) = Q.getD j (0,L-1) := by
+      simp [List.getD_eq_getElem?_getD,List.getElem?_eq_getElem memj]
+    change q + (L-1-t-(Q.getD j (0,L-1-t)).2) + t < L-1+u at hq
+    rw [eqj] at hq
+    rw [e1]
+    exact hno _ e2 q u hu (by omega)
+  have hle := cnt_le X hrep hwok hcl hm (by omega)
+  have hst : StOk (PZ Q) (tz Z) (lz Z) (L - 1) t (pL (Q.map fun e => 16 + (L - 1 - t - e.2)) - sumc v) v S := by
+    refine ⟨hrep, hwok, hgood, _, fun j _ => by omega, hcl, ?_⟩
+    rw [sumc_eq hwok, pk16, pk_sub]
+    intro j hj; have := hle j hj; omega
+  have hcov : ∀ i, (lz Z).testBit i = true → (0 : ℕ).testBit i = true ∨ (cov (pos t) (lz Z) v).testBit i = true := by
+    intro i hli
+    right
+    rw [cov_bit]
+    obtain ⟨⟨m1, m2, t1, t2⟩, _⟩ := lz_lg Z i hli
+    obtain ⟨w, hw, hs⟩ := hl.cov m1 m2 t1 t2
+    obtain ⟨w', hw', rfl⟩ := hrep.mem.1 hw
+    exact ⟨w', hw', by rw [sp_bit, hli, pos_eq, hs]; rfl⟩
+  have hsz := hm.size.1
+  have hcard := hrep.card
+  have hble : Nat.ble v.length (Nat.sub (Nat.succ (L - 1)) t) = true := Nat.ble_eq_true_of_le (by
+    change v.length ≤ L - 1 + 1 - t; omega)
+  have hhas : hasP (pwr [] Z) v = true := hasP_ok (hpw.imp id fun h => hrep.mem.1 h)
+  have all : ∀ p ∈ M, Split.topG (deepLook cut (lz Z) (mz Z) (pL (Q.map fun _ => 16)) (L-1) (L-1) (L-1-1) t) (lz Z) (mz Z) (pL (Q.map fun _ => 16)) (L - 1) p.1 p.2 (L - 1) t (pL (Q.map fun e => 16 + (L - 1 - t - e.2)) - sumc v) v = false := by
+    intro p hpM
+    have h2 := hchk p hpM
+    simp only [Split.chkG, frc_eq, st_eq] at h2
+    have h3 := anySub_false (by simp) h2 v hsub hcov
+    simp only [startv, bR, hhas, hble, Bool.cond_true] at h3
+    exact child_sound X (f := fun z r => Split.topG (deepLook cut (lz Z) (mz Z) (pL (Q.map fun _ => 16)) (L-1) (L-1) (L-1-1) t) (lz Z) (mz Z) _ (L - 1) p.1 p.2 (L - 1) t z r) (fun h => rfl) hst hm (by omega) h3
+  have hmax0 : max0 v = 0 := max0_zero fun w hw => by obtain ⟨x, _, rfl⟩ := a2 w (hsub.subset hw); simp [mkW]
+  refine deepTop X cut safe (RZ_R [] Z) (RZ_R2 [] Z) hMf all hst hcod hmax0 (by omega) hl ?_
+  intro q u hu hq hqt hs
+  rw [RZ_set] at hs
+  refine lower q u hu hq hqt (hs.widen ?_)
+  rintro x ((hx | hx) | hx)
+  · exact Or.inl hx
+  · exact Or.inl (hSW hx)
+  · exact Or.inr hx
+
+lemma rejectDeep {Q : List (ℕ × ℕ)} {Z L k t : ℕ} {S : Finset ℕ}
+    (cut : ℕ → ℕ → List W → Bool) (safe : SafeGate (mz Z) (tz Z) cut)
+    (hp : pOk Z Q = true) (hL : L ≤ 15) (hk : k < L)
+    (hI : ∀ e ∈ Q, ∀ q u, u ≤ t → q < e.2 + u → ¬ Steps (mz e.1) (tz e.1) q u (C (mz e.1) (WZ [] e.1))) (hSW : (S : Set ℕ) ⊆ WZ [] Z)
+    (hl : Live Z0 (mz Z) (tz Z) k t S)
+    (lower : ∀ j < k, ¬ Sol Z0 (mz Z) (tz Z) j (C (mz Z) (WZ [] Z)))
+    (M : List (ℕ × ℕ)) (hMf : mFull M = true)
+    (hchk : ∀ p ∈ M, Split.chkG (fun l m g => deepLook cut l m g (L-1) (L-1) (L-1-1) t) [] Q Z (L-1) t p.1 p.2 = false) : False :=
+  rejectDeepS cut safe hp hL hk hI hSW hl (NoShort.of_sol lower) M hMf hchk
+
+end BinarySearch
+
 set_option maxHeartbeats 0 in
-lemma secondLeaf2 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf00 = false := by decide +kernel
 set_option maxRecDepth 100000 in
+lemma measuredDeepHalf0 : deepLeaf 0x3ffffff = false := by decide +kernel
+
 set_option maxHeartbeats 0 in
-lemma secondLeaf3 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf000 = false := by decide +kernel
 set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma secondLeaf4 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf0000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma secondLeaf5 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf00000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma secondLeaf6 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma secondLeaf7 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf0000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma secondLeaf8 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf00000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma secondLeaf9 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf000000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma secondLeaf10 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf0000000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma secondLeaf11 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0xf00000000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma secondLeaf12 : BinarySearch.Split.chk2 [] signedCuts1 0 13 12 1 0x300000000000 0 0x7000000000000 = false := by decide +kernel
-theorem tested1_12a : BinarySearch.chk [] signedCuts1 0 13 1 0x300000000000 0 = false := by
-  apply BinarySearch.Split.split2 secondCover [] signedCuts1 0 13 12 1 0x300000000000 0 rfl
+lemma measuredDeepHalf1 : deepLeaf 0x7fffffc000000 = false := by decide +kernel
+
+
+open BinarySearch BinarySearch.Split
+
+def twoPieces : List ℕ := [0x3ffffff,0x7fffffc000000]
+lemma coverTwoPieces : coverB twoPieces = true := by decide +kernel
+lemma eachPiece : ∀ q ∈ twoPieces, deepLeaf q = false := by
+  intro q h
+  simp only [twoPieces,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl
+  · exact measuredDeepHalf0
+  · exact measuredDeepHalf1
+
+lemma deepPairClosed : deepRoot 0x300000000000 0 = false := by
+  have ne := cover_ne coverTwoPieces
+  unfold deepRoot
+  refine chkG_tr ne (F := fun q l m g z v => bif paidPairsCut expensiveOr 12 1 v then false else
+     stepP (filt q) (deepLook (paidPairsCut expensiveOr) l m g 13 12 11 1) l m g 13 12 1 z v) ?_ [] signedCuts1 0 13 1 0x300000000000 0 eachPiece
+  intro l m g z v
+  change Tr twoPieces (bif paidPairsCut expensiveOr 12 1 v then false else
+     stepP (fun h => h) (deepLook (paidPairsCut expensiveOr) l m g 13 12 11 1) l m g 13 12 1 z v) _
+  cases h : paidPairsCut expensiveOr 12 1 v with
+  | true => simpa only [h,Bool.cond_true] using (Tr.const ne false)
+  | false => simpa only [h,Bool.cond_false] using (stepP_tr coverTwoPieces (deepLook (paidPairsCut expensiveOr) l m g 13 12 11 1) l m g 13 12 1 z v)
+
+lemma rejectOneUsingCuts {k : ℕ} (hk : k < 14) {S : Finset ℕ}
+    (sw : (S : Set ℕ) ⊆ WZ [] 0) (hl : Live Z0 (mz 0) (tz 0) k 1 S)
+    (lower : ∀ j < k, ¬ Sol Z0 (mz 0) (tz 0) j (C (mz 0) (WZ [] 0)))
+    {M : List (ℕ × ℕ)} (coverage : mFull M = true) (all : ∀ p ∈ M, deepRoot p.1 p.2 = false) : False :=
+  BinarySearch.rejectDeep (Q := signedCuts1) (L := 14) (Z := 0) (paidPairsCut expensiveOr) orCut_valid
+    (by decide +kernel) (by decide) hk signedBounds1 sw hl lower M coverage all
+
+namespace BinarySearch.Split
+
+lemma nodeOPrefix {f F : ℕ → List W → Bool} (hf : ∀ z v, Tr [0] (f z v) (fun _ => F z v))
+    (thr : ℕ) (d : Bool) (l m g e n z : ℕ) (v : List W) :
+    Tr [0] (nodeO thr f d l m g e n z v pairsS) (fun _ => nodeO thr F d l m g e n z v pairsS) := by
+  have ne : ([0] : List ℕ) ≠ [] := by decide
+  have midS : Tr7 [0] (midO thr f m g e (Nat.pred n) z v) (fun _ => midO thr F m g e (Nat.pred n) z v) := by
+    intro a b da db s x y
+    exact Tr.ite _ (mid_tr ne hf _ _ _ _ _ _ _ _ _ _ _ _ _) (Tr.const ne false)
+  unfold nodeO
+  dsimp only
+  exact Tr.ite _ (pairsS_tr ne (pair_tr (f0_tr ne midS)) _)
+    (Tr.ite _ (pairsS_tr ne (pair_tr (f1_tr ne midS)) _) (pairsS_tr ne (pair_tr (f2_tr midS)) _))
+
+lemma deepPrefix (cut : ℕ → ℕ → List W → Bool) (l m g K n k t z : ℕ) (v : List W) :
+    Tr [0] (deepLook cut l m g K n k t z v) (fun _ => look1 l m g K n k t z v) := by
+  have ne : ([0] : List ℕ) ≠ [] := by decide
+  induction n generalizing k t z v with
+  | zero => exact Tr.const ne true
+  | succ n ih =>
+    cases bad : cut k t v with
+    | true => intro _; simp only [deepLook,Nat.rec_add_one,bad,Bool.cond_true]
+    | false =>
+      simp only [deepLook,Nat.rec_add_one,bad,Bool.cond_false]
+      refine Tr.ite _ (tst_tr ne (fun y => ?_) _ _ _ _) (Tr.const ne true)
+      refine Tr.orr (Tr.const ne _) (nodeOPrefix (fun z v => ih _ _ z v) _ _ _ _ _ _ _ _ _)
+
+end BinarySearch.Split
+
+lemma deepFromOld {H ph : ℕ} (h : BinarySearch.chk [] signedCuts1 0 13 1 H ph = false) : deepRoot H ph = false := by
+  apply BinarySearch.Split.chkG_tr (M:=[0]) (by decide) (F := fun _ l m g => BinarySearch.look1 l m g 13 13 12 1)
+    (fun l m g z v => BinarySearch.Split.deepPrefix (paidPairsCut expensiveOr) l m g 13 13 12 1 z v) [] signedCuts1 0 13 1 H ph
   intro q hq
-  simp only [secondMasks,List.mem_cons,List.not_mem_nil,or_false] at hq
-  rcases hq with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
-  · exact secondLeaf0
-  · exact secondLeaf1
-  · exact secondLeaf2
-  · exact secondLeaf3
-  · exact secondLeaf4
-  · exact secondLeaf5
-  · exact secondLeaf6
-  · exact secondLeaf7
-  · exact secondLeaf8
-  · exact secondLeaf9
-  · exact secondLeaf10
-  · exact secondLeaf11
-  · exact secondLeaf12
+  exact h
+
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem tested1_12b : BinarySearch.chk [] signedCuts1 0 13 1 0xc00000000000 0 = false := by decide +kernel
@@ -6313,25 +6693,25 @@ set_option maxHeartbeats 0 in
 theorem tested1_13 : BinarySearch.chk [] signedCuts1 0 13 1 0x7000000000000 0 = false := by decide +kernel
 def strata1 : List (ℕ × ℕ) := [(0x0, 1), (0xf, 0), (0xf0, 0), (0xf00, 0), (0xf000, 0), (0xf0000, 0), (0xf00000, 0), (0xf000000, 0), (0xf0000000, 0), (0xf00000000, 0), (0xf000000000, 0), (0xf0000000000, 0), (0x300000000000, 0), (0xc00000000000, 0), (0x7000000000000, 0)]
 lemma exhaust1 : mFull strata1 = true := by decide +kernel
-lemma each1 : ∀ p ∈ strata1, BinarySearch.chk [] signedCuts1 0 13 1 p.1 p.2 = false := by
+lemma each1 : ∀ p ∈ strata1, deepRoot p.1 p.2 = false := by
   intro p hp
   simp only [strata1,List.mem_cons,List.not_mem_nil,or_false] at hp
   rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
-  · exact tested1_0
-  · exact tested1_1
-  · exact tested1_2
-  · exact tested1_3
-  · exact tested1_4
-  · exact tested1_5
-  · exact tested1_6
-  · exact tested1_7
-  · exact tested1_8
-  · exact tested1_9
-  · exact tested1_10
-  · exact tested1_11
-  · exact tested1_12a
-  · exact tested1_12b
-  · exact tested1_13
+  · exact deepFromOld tested1_0
+  · exact deepFromOld tested1_1
+  · exact deepFromOld tested1_2
+  · exact deepFromOld tested1_3
+  · exact deepFromOld tested1_4
+  · exact deepFromOld tested1_5
+  · exact deepFromOld tested1_6
+  · exact deepFromOld tested1_7
+  · exact deepFromOld tested1_8
+  · exact deepFromOld tested1_9
+  · exact deepFromOld tested1_10
+  · exact deepFromOld tested1_11
+  · exact deepPairClosed
+  · exact deepFromOld tested1_12b
+  · exact deepFromOld tested1_13
 lemma gradeStep {z b t : ℕ} (ht : 1 ≤ t) (h0 : tz z ≠ 0) (h1 : tz z ≠ mz z)
     (hb : HasGrade t (z, b)) (hprev : HasGrade (t - 1) (z, b + 1))
     (no : ∀ S : Finset ℕ, (S : Set ℕ) ⊆ WZ [] z → Live Z0 (mz z) (tz z) (b + t) t S → False) :
@@ -6538,16 +6918,57 @@ theorem rejectImprovedTwo {k : ℕ} (hk : k < 14) {S : Finset ℕ}
   BinarySearch.rejectMinimum (Q := upTwo2Tab) (L := 14) (Z := 0) (by decide +kernel) (by decide)
     hk upTwo2Bound sw hl hmin improvedTwoMasks improvedTwoExhaust improvedTwoEach
 
+-- Advance the three-NOT projection grades using the certified two-NOT table.
+def upThree0 := c0.map (gradedRow 3)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested3_0 : BinarySearch.chk [] signedCuts3 0 13 3 0x7ffffffffffff 1 = false := by decide +kernel
-def strata3 : List (ℕ × ℕ) := [(0x7ffffffffffff, 1)]
-lemma exhaust3 : mFull strata3 = true := by decide +kernel
-lemma each3 : ∀ p ∈ strata3, BinarySearch.chk [] signedCuts3 0 13 3 p.1 p.2 = false := by
-  intro p hp
-  simp only [strata3,List.mem_cons,List.not_mem_nil,or_false] at hp
-  rcases hp with rfl
-  · exact tested3_0
+lemma upThree0In : upThree0.all (fun e => signedCuts3.any (fun x => Nat.beq x.1 e.1 && Nat.beq x.2 e.2)) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma upThree0Prev : upThree0.all (fun e => upTwo2Tab.any (fun x => Nat.beq x.1 e.1 && Nat.ble (e.2+1) x.2)) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma upThree0Check : upThree0.all (gradeUpTest 3 signedCuts3) = true := by decide +kernel
+lemma upThree0Grade : ∀ e ∈ upThree0.map (fun x => (x.1,x.2+1)), HasGrade 3 e := addGradeUp (by decide) (subGrades signedBounds3 upThree0In) (subGradesUp upTwo2Bound upThree0Prev) signedBounds3 upThree0Check
+def upThree0Tab := upThree0.map (fun x => (x.1,x.2+1)) ++ signedCuts3.filter (fun x => !upThree0.any (fun y => Nat.beq x.1 y.1))
+lemma upThree0Bound : ∀ e ∈ upThree0Tab, HasGrade 3 e := joinGradesRaw upThree0Grade (fun e he => signedBounds3 e (List.mem_of_mem_filter he))
+def upThree1 := c1.map (gradedRow 3)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma upThree1In : upThree1.all (fun e => upThree0Tab.any (fun x => Nat.beq x.1 e.1 && Nat.beq x.2 e.2)) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma upThree1Prev : upThree1.all (fun e => upTwo2Tab.any (fun x => Nat.beq x.1 e.1 && Nat.ble (e.2+1) x.2)) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma upThree1Check : upThree1.all (gradeUpTest 3 upThree0Tab) = true := by decide +kernel
+lemma upThree1Grade : ∀ e ∈ upThree1.map (fun x => (x.1,x.2+1)), HasGrade 3 e := addGradeUp (by decide) (subGrades upThree0Bound upThree1In) (subGradesUp upTwo2Bound upThree1Prev) upThree0Bound upThree1Check
+def upThree1Tab := upThree1.map (fun x => (x.1,x.2+1)) ++ upThree0Tab.filter (fun x => !upThree1.any (fun y => Nat.beq x.1 y.1))
+lemma upThree1Bound : ∀ e ∈ upThree1Tab, HasGrade 3 e := joinGradesRaw upThree1Grade (fun e he => upThree0Bound e (List.mem_of_mem_filter he))
+def upThree2 := c2.map (gradedRow 3)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma upThree2In : upThree2.all (fun e => upThree1Tab.any (fun x => Nat.beq x.1 e.1 && Nat.beq x.2 e.2)) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma upThree2Prev : upThree2.all (fun e => upTwo2Tab.any (fun x => Nat.beq x.1 e.1 && Nat.ble (e.2+1) x.2)) = true := by decide +kernel
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma upThree2Check : upThree2.all (gradeUpTest 3 upThree1Tab) = true := by decide +kernel
+lemma upThree2Grade : ∀ e ∈ upThree2.map (fun x => (x.1,x.2+1)), HasGrade 3 e := addGradeUp (by decide) (subGrades upThree1Bound upThree2In) (subGradesUp upTwo2Bound upThree2Prev) upThree1Bound upThree2Check
+def upThree2Tab := upThree2.map (fun x => (x.1,x.2+1)) ++ upThree1Tab.filter (fun x => !upThree2.any (fun y => Nat.beq x.1 y.1))
+lemma upThree2Bound : ∀ e ∈ upThree2Tab, HasGrade 3 e := joinGradesRaw upThree2Grade (fun e he => upThree1Bound e (List.mem_of_mem_filter he))
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma improvedThree : BinarySearch.chk [] upThree2Tab 0 13 3 FF 1 = false := by decide +kernel
+lemma rejectImprovedThree {k : ℕ} (hk : k < 14) {S : Finset ℕ} (sw : (S : Set ℕ) ⊆ WZ [] 0)
+    (hl : Live Z0 (mz 0) (tz 0) k 3 S) (lower : ∀ j < k, ¬ Sol Z0 (mz 0) (tz 0) j (C (mz 0) (WZ [] 0))) : False := by
+  apply BinarySearch.rejectMinimum (Q := upThree2Tab) (Z := 0) (L := 14) (by decide +kernel) (by decide) hk upThree2Bound sw hl lower [(FF,1)] ffull
+  intro pair hp
+  obtain rfl := List.mem_singleton.1 hp
+  exact improvedThree
+
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem tested4_0 : chk [] rt 0 13 4 0x7ffffffffffff 1 = false := by decide +kernel
@@ -7010,9 +7431,9 @@ theorem solve : ∀ s : ℕ, PEqualNP.MetaComplexity.HasCircuitSize 6 (fun x : F
     · exfalso
       have tpos : 1 ≤ t := by omega
       interval_cases t
-      · exact BinarySearch.rejectMinimum (L := 14) (Z := 0) (by decide +kernel) (by decide) cap signedBounds1 sw hl hm strata1 exhaust1 each1
+      · exact rejectOneUsingCuts cap sw hl hm exhaust1 each1
       · exact rejectImprovedTwo cap sw hl hm
-      · exact BinarySearch.rejectMinimum (L := 14) (Z := 0) (by decide +kernel) (by decide) cap signedBounds3 sw hl hm strata3 exhaust3 each3
+      · exact rejectImprovedThree cap sw hl hm
       · exact imp_of_live (Q := rt) (Z := 0) (L := 14) (Or.inl rfl) root_p (by decide) ir cap (fun a ha => Or.inl (sw ha)) hl hm (Or.inr ⟨strata4,exhaust4,each4⟩)
       · exact imp_of_live (Q := rt) (Z := 0) (L := 14) (Or.inl rfl) root_p (by decide) ir cap (fun a ha => Or.inl (sw ha)) hl hm (Or.inr ⟨strata5,exhaust5,each5⟩)
       · exact imp_of_live (Q := rt) (Z := 0) (L := 14) (Or.inl rfl) root_p (by decide) ir cap (fun a ha => Or.inl (sw ha)) hl hm (Or.inr ⟨strata6,exhaust6,each6⟩)
