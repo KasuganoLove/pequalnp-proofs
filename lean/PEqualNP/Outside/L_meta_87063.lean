@@ -6332,122 +6332,212 @@ lemma each1 : ∀ p ∈ strata1, BinarySearch.chk [] signedCuts1 0 13 1 p.1 p.2 
   · exact tested1_12a
   · exact tested1_12b
   · exact tested1_13
+lemma gradeStep {z b t : ℕ} (ht : 1 ≤ t) (h0 : tz z ≠ 0) (h1 : tz z ≠ mz z)
+    (hb : HasGrade t (z, b)) (hprev : HasGrade (t - 1) (z, b + 1))
+    (no : ∀ S : Finset ℕ, (S : Set ℕ) ⊆ WZ [] z → Live Z0 (mz z) (tz z) (b + t) t S → False) :
+    HasGrade t (z, b + 1) := by
+  intro q u hu hq steps
+  change q < b + 1 + u at hq
+  change Steps (mz z) (tz z) q u (C (mz z) (WZ [] z)) at steps
+  by_cases hu' : u ≤ t - 1
+  · exact hprev q u hu' hq steps
+  · have eu : u = t := by omega
+    subst u
+    by_cases hqb : q < b + t
+    · exact hb q t le_rfl hqb steps
+    · have eq : q = b + t := by omega
+      subst q
+      obtain ⟨k, v, S, hk, hv, hc, hS, hl⟩ := steps.liveCount
+      by_cases hv' : v ≤ t - 1
+      · exact hprev k v hv' (by omega) (hl.steps.widen hS)
+      · have ev : v = t := by omega
+        subst v
+        by_cases hkb : k < b + t
+        · exact hb k t le_rfl hkb (hl.steps.widen hS)
+        · have ek : k = b + t := by omega
+          subst k
+          have hns : NoShort (mz z) (tz z) (b + t) t (C (mz z) (WZ [] z)) := by
+            intro q' u' hu1 hq1 hqt hs'
+            by_cases hlt : u' ≤ t - 1
+            · exact hprev q' u' hlt (by omega) hs'
+            · have : u' = t := by omega
+              subst u'
+              exact hb q' t le_rfl hq1 hs'
+          have hm : Min Z0 (mz z) (tz z) (b + t) t S :=
+            ⟨hl, hns.mono (by rintro x (hx | hx); exact hS hx; exact Or.inr hx)⟩
+          have hbd : ∀ x ∈ S, x &&& mz z = x := by
+            intro x hx
+            rcases hS hx with ⟨w, _, rfl⟩ | c
+            · rw [Nat.and_assoc, Nat.and_self]
+            · simp at c; rcases c with rfl | rfl <;> simp
+          obtain ⟨ha, hb0⟩ := hm.proper (by simp only [tz, nl, Nat.and_assoc, Nat.and_self]) h0 h1 hbd
+          refine no S (fun x hx => ?_) hl
+          rcases hS hx with h | c
+          · exact h
+          · simp at c; rcases c with rfl | rfl
+            · exact absurd hx ha
+            · exact absurd hx hb0
+
+noncomputable def gradeUpTest (t : ℕ) (cur : List (ℕ × ℕ)) (e : ℕ × ℕ) : Bool :=
+  let Q := pr cur e.1
+  pOk e.1 Q && (e.2 + t + 1 ≤ 15) && !BinarySearch.chk [] Q e.1 (e.2 + t) t FF 1
+
+lemma checkedGradeUp {t : ℕ} {cur : List (ℕ × ℕ)} {e : ℕ × ℕ} (ht : 1 ≤ t)
+    (hb : HasGrade t e) (hprev : HasGrade (t - 1) (e.1, e.2 + 1))
+    (hcur : ∀ x ∈ cur, HasGrade t x)
+    (tested : gradeUpTest t cur e = true) : HasGrade t (e.1, e.2 + 1) := by
+  rcases e with ⟨z, b⟩
+  let Q := pr cur z
+  change pOk z Q && decide (b + t + 1 ≤ 15) && !BinarySearch.chk [] Q z (b + t) t FF 1 = true at tested
+  simp only [Bool.and_eq_true, decide_eq_true_eq, Bool.not_eq_true'] at tested
+  obtain ⟨⟨hp, hlim⟩, chk⟩ := tested
+  have pn := hp
+  simp only [pOk, Bool.and_eq_true, Bool.not_eq_true', List.all_eq_true] at pn
+  obtain ⟨⟨p0, p1⟩, _⟩ := pn
+  have nb : ∀ {x y : ℕ}, Nat.beq x y = false → x ≠ y := fun h e => by rw [e, Nat.beq_refl] at h; simp at h
+  apply gradeStep ht (nb p0) (nb p1) hb hprev
+  intro S sw hl
+  have hns : NoShort (mz z) (tz z) (b + t) t (C (mz z) (WZ [] z)) := by
+    intro q' u' hu1 hq1 hqt hs'
+    by_cases hlt : u' ≤ t - 1
+    · exact hprev q' u' hlt (by omega) hs'
+    · have : u' = t := by omega
+      subst u'
+      exact hb q' t le_rfl hq1 hs'
+  refine BinarySearch.rejectMinimumS (Q := Q) (L := b + t + 1) hp hlim (by omega) ?_ sw hl hns [(FF, 1)] ffull ?_
+  · intro x hx
+    exact hcur x (List.mem_of_mem_filter hx)
+  · intro p hp
+    simp only [List.mem_singleton] at hp
+    subst p
+    simpa using chk
+
+lemma addGradeUp {t : ℕ} {cur group : List (ℕ × ℕ)} (ht : 1 ≤ t)
+    (hb : ∀ e ∈ group, HasGrade t e)
+    (hprev : ∀ e ∈ group, HasGrade (t - 1) (e.1, e.2 + 1))
+    (hcur : ∀ x ∈ cur, HasGrade t x)
+    (checks : group.all (gradeUpTest t cur) = true) :
+    ∀ e ∈ group.map (fun x => (x.1, x.2 + 1)), HasGrade t e := by
+  intro e he
+  obtain ⟨x, hx, rfl⟩ := List.mem_map.1 he
+  exact checkedGradeUp ht (hb x hx) (hprev x hx) hcur (List.all_eq_true.1 checks x hx)
+
+lemma joinGradesRaw {t : ℕ} {a b : List (ℕ × ℕ)}
+    (h1 : ∀ e ∈ a, HasGrade t e) (h2 : ∀ e ∈ b, HasGrade t e) :
+    ∀ e ∈ a ++ b, HasGrade t e :=
+  fun e he => (List.mem_append.1 he).elim (h1 e) (h2 e)
+
+lemma subGrades {t : ℕ} {sub sup : List (ℕ × ℕ)}
+    (hsup : ∀ e ∈ sup, HasGrade t e)
+    (hsub : sub.all (fun e => sup.any (fun x => Nat.beq x.1 e.1 && Nat.beq x.2 e.2)) = true) :
+    ∀ e ∈ sub, HasGrade t e := by
+  intro e he
+  have h1 := List.all_eq_true.1 hsub e he
+  rw [List.any_eq_true] at h1
+  obtain ⟨x, hx, h2⟩ := h1
+  simp only [Bool.and_eq_true] at h2
+  have e1 : x.1 = e.1 := Nat.eq_of_beq_eq_true h2.1
+  have e2 : x.2 = e.2 := Nat.eq_of_beq_eq_true h2.2
+  have : x = e := Prod.ext e1 e2
+  exact this ▸ hsup x hx
+
+lemma subGradesUp {t : ℕ} {sub sup : List (ℕ × ℕ)}
+    (hsup : ∀ e ∈ sup, HasGrade t e)
+    (hsub : sub.all (fun e => sup.any (fun x => Nat.beq x.1 e.1 && Nat.ble (e.2 + 1) x.2)) = true) :
+    ∀ e ∈ sub, HasGrade t (e.1, e.2 + 1) := by
+  intro e he
+  have h1 := List.all_eq_true.1 hsub e he
+  rw [List.any_eq_true] at h1
+  obtain ⟨x, hx, h2⟩ := h1
+  simp only [Bool.and_eq_true] at h2
+  have e1 : x.1 = e.1 := Nat.eq_of_beq_eq_true h2.1
+  have e2 : e.2 + 1 ≤ x.2 := Nat.le_of_ble_eq_true h2.2
+  intro q u hu hq st
+  exact hsup x hx q u hu (by change q < x.2 + u; change q < e.2 + 1 + u at hq; omega) (by rwa [e1])
+
+-- The advancing cofactor grades follow sheganinans's signed-grade construction in PR 109187.
+def upTwo0 := c0.map (gradedRow 2)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_0 : BinarySearch.chk [] signedCuts2 0 13 2 0x0 1 = false := by decide +kernel
+lemma upTwo0In : upTwo0.all (fun e => signedCuts2.any (fun x => Nat.beq x.1 e.1 && Nat.beq x.2 e.2)) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_1 : BinarySearch.chk [] signedCuts2 0 13 2 0xf 0 = false := by decide +kernel
+lemma upTwo0Prev : upTwo0.all (fun e => signedCuts1.any (fun x => Nat.beq x.1 e.1 && Nat.ble (e.2+1) x.2)) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_2 : BinarySearch.chk [] signedCuts2 0 13 2 0xf0 0 = false := by decide +kernel
+lemma upTwo0Check : upTwo0.all (gradeUpTest 2 signedCuts2) = true := by decide +kernel
+lemma upTwo0Grade : ∀ e ∈ upTwo0.map (fun x => (x.1,x.2+1)), HasGrade 2 e := addGradeUp (by decide) (subGrades signedBounds2 upTwo0In) (subGradesUp signedBounds1 upTwo0Prev) signedBounds2 upTwo0Check
+def upTwo0Tab := upTwo0.map (fun x => (x.1,x.2+1)) ++ signedCuts2.filter (fun x => !upTwo0.any (fun y => Nat.beq x.1 y.1))
+lemma upTwo0Bound : ∀ e ∈ upTwo0Tab, HasGrade 2 e := joinGradesRaw upTwo0Grade (fun e he => signedBounds2 e (List.mem_of_mem_filter he))
+def upTwo1 := c1.map (gradedRow 2)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_3 : BinarySearch.chk [] signedCuts2 0 13 2 0xf00 0 = false := by decide +kernel
+lemma upTwo1In : upTwo1.all (fun e => upTwo0Tab.any (fun x => Nat.beq x.1 e.1 && Nat.beq x.2 e.2)) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_4 : BinarySearch.chk [] signedCuts2 0 13 2 0xf000 0 = false := by decide +kernel
+lemma upTwo1Prev : upTwo1.all (fun e => signedCuts1.any (fun x => Nat.beq x.1 e.1 && Nat.ble (e.2+1) x.2)) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_5 : BinarySearch.chk [] signedCuts2 0 13 2 0xf0000 0 = false := by decide +kernel
+lemma upTwo1Check : upTwo1.all (gradeUpTest 2 upTwo0Tab) = true := by decide +kernel
+lemma upTwo1Grade : ∀ e ∈ upTwo1.map (fun x => (x.1,x.2+1)), HasGrade 2 e := addGradeUp (by decide) (subGrades upTwo0Bound upTwo1In) (subGradesUp signedBounds1 upTwo1Prev) upTwo0Bound upTwo1Check
+def upTwo1Tab := upTwo1.map (fun x => (x.1,x.2+1)) ++ upTwo0Tab.filter (fun x => !upTwo1.any (fun y => Nat.beq x.1 y.1))
+lemma upTwo1Bound : ∀ e ∈ upTwo1Tab, HasGrade 2 e := joinGradesRaw upTwo1Grade (fun e he => upTwo0Bound e (List.mem_of_mem_filter he))
+def upTwo2 := c2.map (gradedRow 2)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_6 : BinarySearch.chk [] signedCuts2 0 13 2 0xf00000 0 = false := by decide +kernel
+lemma upTwo2In : upTwo2.all (fun e => upTwo1Tab.any (fun x => Nat.beq x.1 e.1 && Nat.beq x.2 e.2)) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_7 : BinarySearch.chk [] signedCuts2 0 13 2 0xf000000 0 = false := by decide +kernel
+lemma upTwo2Prev : upTwo2.all (fun e => signedCuts1.any (fun x => Nat.beq x.1 e.1 && Nat.ble (e.2+1) x.2)) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_8 : BinarySearch.chk [] signedCuts2 0 13 2 0xf0000000 0 = false := by decide +kernel
+lemma upTwo2Check : upTwo2.all (gradeUpTest 2 upTwo1Tab) = true := by decide +kernel
+lemma upTwo2Grade : ∀ e ∈ upTwo2.map (fun x => (x.1,x.2+1)), HasGrade 2 e := addGradeUp (by decide) (subGrades upTwo1Bound upTwo2In) (subGradesUp signedBounds1 upTwo2Prev) upTwo1Bound upTwo2Check
+def upTwo2Tab := upTwo2.map (fun x => (x.1,x.2+1)) ++ upTwo1Tab.filter (fun x => !upTwo2.any (fun y => Nat.beq x.1 y.1))
+lemma upTwo2Bound : ∀ e ∈ upTwo2Tab, HasGrade 2 e := joinGradesRaw upTwo2Grade (fun e he => upTwo1Bound e (List.mem_of_mem_filter he))
+
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_9 : BinarySearch.chk [] signedCuts2 0 13 2 0xf00000000 0 = false := by decide +kernel
+lemma leanBudgetProbe : BinarySearch.chk [] upTwo2Tab 0 13 2 0xf00000000000 0 = false := by decide +kernel
+
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_10 : BinarySearch.chk [] signedCuts2 0 13 2 0xf000000000 0 = false := by decide +kernel
+lemma improvedTwoGroup0 : BinarySearch.chk [] upTwo2Tab 0 13 2 0x0 1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem tested2_11 : BinarySearch.chk [] signedCuts2 0 13 2 0xf0000000000 0 = false := by decide +kernel
+lemma improvedTwoGroup1 : BinarySearch.chk [] upTwo2Tab 0 13 2 0x1fff 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma tested2_12Second0 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf = false := by decide +kernel
+lemma improvedTwoGroup2 : BinarySearch.chk [] upTwo2Tab 0 13 2 0x3ffe000 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma tested2_12Second1 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf0 = false := by decide +kernel
+lemma improvedTwoGroup3 : BinarySearch.chk [] upTwo2Tab 0 13 2 0x7ffc000000 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma tested2_12Second2 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf00 = false := by decide +kernel
+lemma improvedTwoGroup4 : BinarySearch.chk [] upTwo2Tab 0 13 2 0xf8000000000 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma tested2_12Second3 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma tested2_12Second4 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf0000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma tested2_12Second5 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf00000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma tested2_12Second6 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma tested2_12Second7 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf0000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma tested2_12Second8 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf00000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma tested2_12Second9 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf000000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma tested2_12Second10 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf0000000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma tested2_12Second11 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0xf00000000000 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma tested2_12Second12 : BinarySearch.Split.chk2 [] signedCuts2 0 13 12 2 0xf00000000000 0 0x7000000000000 = false := by decide +kernel
-theorem tested2_12 : BinarySearch.chk [] signedCuts2 0 13 2 0xf00000000000 0 = false := by
-  apply BinarySearch.Split.split2 secondCover [] signedCuts2 0 13 12 2 0xf00000000000 0 rfl
-  intro q hq
-  simp only [secondMasks,List.mem_cons,List.not_mem_nil,or_false] at hq
-  rcases hq with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
-  · exact tested2_12Second0
-  · exact tested2_12Second1
-  · exact tested2_12Second2
-  · exact tested2_12Second3
-  · exact tested2_12Second4
-  · exact tested2_12Second5
-  · exact tested2_12Second6
-  · exact tested2_12Second7
-  · exact tested2_12Second8
-  · exact tested2_12Second9
-  · exact tested2_12Second10
-  · exact tested2_12Second11
-  · exact tested2_12Second12
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-theorem tested2_13 : BinarySearch.chk [] signedCuts2 0 13 2 0x7000000000000 0 = false := by decide +kernel
-def strata2 : List (ℕ × ℕ) := [(0x0, 1), (0xf, 0), (0xf0, 0), (0xf00, 0), (0xf000, 0), (0xf0000, 0), (0xf00000, 0), (0xf000000, 0), (0xf0000000, 0), (0xf00000000, 0), (0xf000000000, 0), (0xf0000000000, 0), (0xf00000000000, 0), (0x7000000000000, 0)]
-lemma exhaust2 : mFull strata2 = true := by decide +kernel
-lemma each2 : ∀ p ∈ strata2, BinarySearch.chk [] signedCuts2 0 13 2 p.1 p.2 = false := by
+lemma improvedTwoGroup6 : BinarySearch.chk [] upTwo2Tab 0 13 2 0x7000000000000 0 = false := by decide +kernel
+def improvedTwoMasks : List (ℕ × ℕ) := [(0x0, 1), (0x1fff, 0), (0x3ffe000, 0), (0x7ffc000000, 0), (0xf8000000000, 0), (0xf00000000000, 0), (0x7000000000000, 0)]
+lemma improvedTwoExhaust : mFull improvedTwoMasks = true := by decide +kernel
+lemma improvedTwoEach : ∀ p ∈ improvedTwoMasks, BinarySearch.chk [] upTwo2Tab 0 13 2 p.1 p.2 = false := by
   intro p hp
-  simp only [strata2,List.mem_cons,List.not_mem_nil,or_false] at hp
-  rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
-  · exact tested2_0
-  · exact tested2_1
-  · exact tested2_2
-  · exact tested2_3
-  · exact tested2_4
-  · exact tested2_5
-  · exact tested2_6
-  · exact tested2_7
-  · exact tested2_8
-  · exact tested2_9
-  · exact tested2_10
-  · exact tested2_11
-  · exact tested2_12
-  · exact tested2_13
+  simp only [improvedTwoMasks,List.mem_cons,List.not_mem_nil,or_false] at hp
+  rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact improvedTwoGroup0
+  · exact improvedTwoGroup1
+  · exact improvedTwoGroup2
+  · exact improvedTwoGroup3
+  · exact improvedTwoGroup4
+  · exact leanBudgetProbe
+  · exact improvedTwoGroup6
+
+theorem rejectImprovedTwo {k : ℕ} (hk : k < 14) {S : Finset ℕ}
+    (sw : (S : Set ℕ) ⊆ WZ [] 0) (hl : Live Z0 (mz 0) (tz 0) k 2 S)
+    (hmin : ∀ j < k, ¬ Sol Z0 (mz 0) (tz 0) j (C (mz 0) (WZ [] 0))) : False :=
+  BinarySearch.rejectMinimum (Q := upTwo2Tab) (L := 14) (Z := 0) (by decide +kernel) (by decide)
+    hk upTwo2Bound sw hl hmin improvedTwoMasks improvedTwoExhaust improvedTwoEach
+
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem tested3_0 : BinarySearch.chk [] signedCuts3 0 13 3 0x7ffffffffffff 1 = false := by decide +kernel
@@ -6921,7 +7011,7 @@ theorem solve : ∀ s : ℕ, PEqualNP.MetaComplexity.HasCircuitSize 6 (fun x : F
       have tpos : 1 ≤ t := by omega
       interval_cases t
       · exact BinarySearch.rejectMinimum (L := 14) (Z := 0) (by decide +kernel) (by decide) cap signedBounds1 sw hl hm strata1 exhaust1 each1
-      · exact BinarySearch.rejectMinimum (L := 14) (Z := 0) (by decide +kernel) (by decide) cap signedBounds2 sw hl hm strata2 exhaust2 each2
+      · exact rejectImprovedTwo cap sw hl hm
       · exact BinarySearch.rejectMinimum (L := 14) (Z := 0) (by decide +kernel) (by decide) cap signedBounds3 sw hl hm strata3 exhaust3 each3
       · exact imp_of_live (Q := rt) (Z := 0) (L := 14) (Or.inl rfl) root_p (by decide) ir cap (fun a ha => Or.inl (sw ha)) hl hm (Or.inr ⟨strata4,exhaust4,each4⟩)
       · exact imp_of_live (Q := rt) (Z := 0) (L := 14) (Or.inl rfl) root_p (by decide) ir cap (fun a ha => Or.inl (sw ha)) hl hm (Or.inr ⟨strata5,exhaust5,each5⟩)
