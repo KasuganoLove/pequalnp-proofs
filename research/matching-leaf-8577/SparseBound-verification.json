@@ -1,0 +1,32 @@
+{
+  "declarations": [
+    "Sparse8577.posted_sparse",
+    "Sparse8577.bounded_shore",
+    "Sparse8577.first_two_extra",
+    "Sparse8577.cycle_forces_three",
+    "Isolated8577.pre_OR",
+    "Isolated8577.refund",
+    "Padding8577.posted_iff_full"
+  ],
+  "modules": {
+    "SparseBound": "716b0b067e5be31d7b1819dc9f083218ed651e227263bdd9b0c49994731ce4a2",
+    "TwoBranchRows": "fd68e48355280232e4400881bae559497c4db566e4634e0008dba739e9d5e1e8",
+    "IsolatedEdge": "9c330a80b1692db428df3686a4cada0b1f98c2046d3deb43ea43323fbbc504fe",
+    "FullEquivalence": "c45fb1cbd31b64b6274931bc7dedf972a8a0bd09c987d6b2a8f5e1eea193bf49",
+    "GraphPadding": "33de4b09906849ca21687ed5eb8f8208a31851f27be06d4392787340a8928a4f",
+    "CircuitPadding": "b8c390dd8d395079a62dae9d068618add468e55dad5432a4b2ee2ca91a42159e",
+    "Equivalent": "88c878e882c2edabf552df074c3225ee4f80a93e06d26ca3ad26a601f5994057",
+    "PathGraph": "4d7e84138ea42acd94f7d597c120635bb21b3039c86f6c62819beee4c12645d8",
+    "PathCircuit": "53ef6843c67884433680bcae0867b354ae29472467f41844609332dad4fd314b"
+  },
+  "export": {
+    "exit": 0,
+    "seconds": 4.49
+  },
+  "kernel": {
+    "exit": 0,
+    "seconds": 5.75
+  },
+  "export_bytes": 55004997,
+  "export_sha256": "c5f7db3bc417294363ca21be3309ee8f1294d669682dcf10e51c5e344a9ee9fe"
+}

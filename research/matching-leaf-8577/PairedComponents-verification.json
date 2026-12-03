@@ -1,0 +1,56 @@
+{
+  "scope": "Local full-basis and posted AO2 lower bounds for the declared family; arbitrary square-free matched leaf graphs remain open.",
+  "roots": [
+    "Pendant8577.refund",
+    "Pendant8577.isolate_refund",
+    "Pendant8577.closed_budget",
+    "Pendant8577.posted_cycle_extensions",
+    "Pendant8577.peel_existing"
+  ],
+  "inputs": {
+    "PendantPair": {
+      "source_sha256": "f46f9020e9bd82367f7a6b1b992de10675419ce81fa10bbc612d9a34e038e452",
+      "olean_sha256": "e9b3e08780a01a6313daead15569b20a6c720fe1b88a64a4f9732dd525c7dd6d"
+    },
+    "PairedCycle": {
+      "source_sha256": "f23ab243dfc63b2fbd6eb38085eaa68716264191c2d1932804a9ea416f084a9d",
+      "olean_sha256": "1286cea99844237cbffbc01ef1b413ea9471fac99f7f3d843dd3b1cdcea0f6b0"
+    },
+    "PairedRelabel": {
+      "source_sha256": "571fe0f448734ddc5e9a300ec460decc884964ca130177c96ad1a19729779840",
+      "olean_sha256": "14495300588eb8e2a62d35fa718123d40a0a8f5b3e3ee68ac8ca45772e2c32e0"
+    },
+    "PairedComponents": {
+      "source_sha256": "00bfe43fc9c14a7e207e5f77470855d6d5b4ad539692c4e637d2db850ae1c7fd",
+      "olean_sha256": "083557862d1bf65a993c44738c51755e932329d2291482e64edb4c354696fcec"
+    },
+    "DegreeTwoPeel": {
+      "source_sha256": "445c5ec1b9abcc735a46e814c2898e28637cadd1ec25af822ba8897aa8bf799a",
+      "olean_sha256": "bcbb16818a8e9fad1355662139cb4f4b2a4a411bb9d2c9ad766b268cc2dfdf9d"
+    },
+    "PendantLib": {
+      "source_sha256": "6f882dc0b4eff61c4474c058ff55b9d8dc4616fb200918165f31b7e589a677f2",
+      "olean_sha256": "8131b5ab0f8f2378f84e211e87d55cd52829ec71bee022cf279996b816f2714e"
+    },
+    "GraphPadding": {
+      "source_sha256": "33de4b09906849ca21687ed5eb8f8208a31851f27be06d4392787340a8928a4f",
+      "olean_sha256": "7e0b06a1d926aeae7bacd0d82da5892c506db3b25e7118e8352f000f1b28ea83"
+    },
+    "IsolatedEdge": {
+      "source_sha256": "9c330a80b1692db428df3686a4cada0b1f98c2046d3deb43ea43323fbbc504fe",
+      "olean_sha256": "6eedb261a5a802418a37461b0c86db9ff7c71fca1e1052c349e053685f376a19"
+    }
+  },
+  "stage": "verified",
+  "export": {
+    "exit": 0,
+    "seconds": 4.13,
+    "bytes": 42861582,
+    "sha256": "811701f0f8a15790a00ed97bc9b59c42ba91e7bc4e05f8d881130fcc41ebdeb0"
+  },
+  "kernel": {
+    "exit": 0,
+    "seconds": 5.8
+  },
+  "finished_utc": "2026-12-03T06:43:08.156391+00:00"
+}
