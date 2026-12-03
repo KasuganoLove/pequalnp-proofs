@@ -1,0 +1,46 @@
+{
+  "declarations": [
+    "Boundary18862.posted_iff_boundary",
+    "Boundary18862.needs_nonclause_join",
+    "Boundary18862.shared_clause_floor",
+    "Boundary18862.reps_count",
+    "Boundary18862.repr_iff",
+    "Terminal18862.full_operand",
+    "Terminal18862.minimum_factor",
+    "Boundary18862.OrFactor.partner_iff",
+    "Boundary18862.OrFactor.posted_mixed",
+    "Boundary18862.OrFactor.pure_lines",
+    "Boundary18862.OrFactor.pure_points",
+    "Boundary18862.OrFactor.mixed_guard_size",
+    "Boundary18862.OrFactor.mixed_redundant",
+    "Boundary18862.OrFactor.six_attained",
+    "Boundary18862.OrFactor.four_attained",
+    "Boundary18862.OrFactor.unique_exception",
+    "Boundary18862.OrFactor.repair_iff",
+    "Boundary18862.OrFactor.posted_or_terminal_iff"
+  ],
+  "modules": {
+    "Posted18862": "0427cc03f0b5358d11303ada5389141104b95a918b61b5b5d2789edfaef4ed8d",
+    "ExactClauseBound": "706078ce426a2049f0b6a7b77b77cdc59e0ef5171091a18b94b6b666351333d2",
+    "NegativeCount": "0eba5655fe74a9cffc148e583ddaac19cdb9a8f7309ea1ee683dd997688a0b0b",
+    "ClauseCircuit": "18c9a98f93615f91a906185a6f515bc5464591b5f0dd101305bc991adee02983",
+    "FourPoints": "80c6fc8cf9ea9599a75273faf8eb39c0614c23160e98920803e188a80145ca97",
+    "Boundary": "e2d992f5279e626df5dc08f0f46be52420cbc68d48c53cbda851061f72c8a636",
+    "FullSupport": "3c839523409b832e1465e90f00bf88a4bdb494ed883fb8e2a3e5f983eebe1a22",
+    "MinimumFactor": "df328a976a514cd3cb5d25644ba7143930ba1fdd72a951da552d94a73914defb",
+    "GuardGeometry": "67ff154be6ed2133c4e42aad82fa7fdc0537aff2ca3e1675d6c8be90c3e4c5f0",
+    "OrFactor": "9e55d14f7c0877d545c66697f47b00057e1e211f9b90d66cdc2ade4dc506eef9",
+    "OrFactorBoundary": "6c2e31a5bc069dddcdfe653bfed1c97efdb142ae4e92db8629d7f1a1128bf1ce",
+    "GuardSharp": "71543287f9e43f4750f216d808dd7bc0479b6b9f616f2f89ce3e9cb9d83522dc"
+  },
+  "export": {
+    "exit": 0,
+    "seconds": 3.73
+  },
+  "kernel": {
+    "exit": 0,
+    "seconds": 47.76
+  },
+  "export_bytes": 27135389,
+  "export_sha256": "326158eeb4df3f6f1f88eb88743e2592eccd01b7e0facf05117f1ff28720295a"
+}

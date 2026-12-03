@@ -1,0 +1,18 @@
+{
+  "declarations": [
+    "Boundary18862.OrFactor.one_of_704"
+  ],
+  "modules": {
+    "OneException704": "cfaa171a3a46b04ec4b1aabfe456a36e0dcbb7c9c1748da89144875c5017656e"
+  },
+  "export": {
+    "exit": 0,
+    "seconds": 3.61
+  },
+  "kernel": {
+    "exit": 0,
+    "seconds": 26.96
+  },
+  "export_bytes": 24675150,
+  "export_sha256": "0a4b0d6589b8b380e42b05a51db6cf74f127d8a8776f0eae9a049dc86f65dddb"
+}
