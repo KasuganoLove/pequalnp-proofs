@@ -1,0 +1,25 @@
+{
+  "declarations": [
+    "ColdBridge2082.witness_of_terminal_and",
+    "ColdBridge2082.lower_if_posted"
+  ],
+  "modules": {
+    "ColdBridge": "1068bb652ec7e38f38c3a6a3d5c6c4d9b8ea6ffc7ebc62e002dc6996dee62753",
+    "ColdAppend": "4c0728bc5e40453491e30a2112290c9e6f9f96bc0e9b26d1295e3283cb0e50a0",
+    "ColdFlag": "4ee005d3249ff78eb679d5bb5420a9bfec09a8d73f85b37faac479b0a1db8d15",
+    "ColdPhysical": "96ce9f43db3153aa04fd9c298bdd22b90b2a136fa8726a39a5582c986bc866e5",
+    "FlagTransport": "571eb3a5cd3a8681c6e36c0c9303172f2bd25001f067f598ee319b7aab635efa",
+    "PlaneRelabel2071": "39323d42e616382917cd1310020874d356a7afcf202fc9c74220e2d2de8f442f",
+    "Trace2621": "4a797bdf7e1c624881d79ba502222b425db2ab22896c325e85feeefd7020df18"
+  },
+  "export": {
+    "exit": 0,
+    "seconds": 3.24
+  },
+  "kernel": {
+    "exit": 0,
+    "seconds": 2.12
+  },
+  "export_bytes": 20924624,
+  "export_sha256": "2015a59be611b2c7fafcdc7a77ef26f45b9bc71a1be4e249eced8f45cebbe2d0"
+}

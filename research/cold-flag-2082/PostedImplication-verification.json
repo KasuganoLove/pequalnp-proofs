@@ -1,0 +1,28 @@
+{
+  "declarations": [
+    "PostedImplication2082.posted_transfer"
+  ],
+  "modules": {
+    "PostedImplication": "96da3bb377227ade529a46207b012d4f4fa98f0a38debded84dd71f9dc88abd5",
+    "ColdBridge": "1068bb652ec7e38f38c3a6a3d5c6c4d9b8ea6ffc7ebc62e002dc6996dee62753",
+    "ColdAppend": "4c0728bc5e40453491e30a2112290c9e6f9f96bc0e9b26d1295e3283cb0e50a0",
+    "ColdFlag": "4ee005d3249ff78eb679d5bb5420a9bfec09a8d73f85b37faac479b0a1db8d15",
+    "ColdPhysical": "96ce9f43db3153aa04fd9c298bdd22b90b2a136fa8726a39a5582c986bc866e5",
+    "FlagTransport": "571eb3a5cd3a8681c6e36c0c9303172f2bd25001f067f598ee319b7aab635efa",
+    "PlaneRelabel2071": "39323d42e616382917cd1310020874d356a7afcf202fc9c74220e2d2de8f442f",
+    "Trace2621": "4a797bdf7e1c624881d79ba502222b425db2ab22896c325e85feeefd7020df18",
+    "PlaneCoordinates": "212ec611d0ccfe854b0155982ba49122e49519e27bdb3e7c285b2f35f0ea8b2b",
+    "SetList": "ff54965e06deff16c539f94d63ea0431c5c9ade069457ab8c51f87be9f0eac23",
+    "SmallBudget": "3409565055b407ae06f7c8192040011b7dbb22bad16b510555cbfece501bb2bd"
+  },
+  "export": {
+    "exit": 0,
+    "seconds": 5.05
+  },
+  "kernel": {
+    "exit": 0,
+    "seconds": 4.08
+  },
+  "export_bytes": 22731327,
+  "export_sha256": "5d16f248147e977b385a92f7101980142e5c0c11ba76a1b90c46006e00488a23"
+}
